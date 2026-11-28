@@ -17,12 +17,30 @@
 // turns those lines into H2 subheadings. Articles missing anh still
 // render (placeholder cover), but new articles must not omit it.
 window.TIN_TUC = {
-  capNhat: "Saturday, November 28, 2026 — evening edition",
+  capNhat: "Sunday, November 29, 2026 — morning edition",
   nhom: [
     {
       id: "thi-truong-chinh-sach",
       ten: "📊 Vehicle Market & Policy",
       tin: [
+        {
+          tieuDe: "BYD sold more EVs in one month than the US did all quarter: 305,743 battery electrics in October as exports do the heavy lifting",
+          anh: ["https://thumb.wikimedia.org/wikipedia/commons/thumb/3/34/BYD_Seal_IAA_2023_1X7A0026.jpg/960px-BYD_Seal_IAA_2023_1X7A0026.jpg", "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/ff/BYD_Seal_IAA_2023_1X7A0371.jpg/960px-BYD_Seal_IAA_2023_1X7A0371.jpg", "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b7/BYD_Atto_3_1X7A6454.jpg/960px-BYD_Atto_3_1X7A6454.jpg", "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/10/BYD_Atto_3_1X7A6494.jpg/960px-BYD_Atto_3_1X7A6494.jpg", "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1f/BYD_Seal_U_IAA_2023_1X7A0045.jpg/960px-BYD_Seal_U_IAA_2023_1X7A0045.jpg"],
+          baiViet: [
+            "## A record month built abroad",
+            "BYD sold 490,168 new energy vehicles in October 2026, up 11% from a year earlier and the company's best month of the year — its sixth consecutive month of growth. The engine was pure battery power: BYD delivered a record 305,743 battery-electric passenger cars, up 37.4% year on year, the first time the company has crossed 300,000 fully electric cars in a single month and its third straight monthly record for electrics. Plug-in hybrids moved the other way, falling 17.2% to 177,382 units, so electrics made up 63% of BYD's passenger-car sales in October, against 51% a year earlier. Through the first ten months of the year BYD has sold 3,621,744 new energy vehicles, still 2.2% behind the same period of 2025 — but the gap has narrowed from almost 4% after nine months.",
+            "## Exports, not the home market, are the growth story",
+            "The headline growth came entirely from outside China. BYD exported 170,194 vehicles in October, up 102.8% from a year earlier — about 35% of everything it sold in the month — while domestic sales fell 10.6% to 319,974 amid the price war raging in its home market. Overseas shipments for January to October reached 1,513,154 units, up 93.8% and already past the 1.5 million annual export target BYD set for itself. The comparison that travelled furthest came from Electrek: BYD sold more battery-electric cars in October alone than the entire United States managed in the whole third quarter. And the mix keeps tilting electric — battery cars were 63% of BYD's passenger sales in October, against 51% a year earlier — as the company pushes into Europe, South-East Asia and Central and South America.",
+            "## The road to two million",
+            "The open question is whether BYD can keep the export engine running fast enough to hit the target its management has now set: close to 2 million vehicles shipped overseas in 2026. Getting there would need exports of about 243,000 vehicles a month in November and December, against 170,194 in October — and October's export figure actually slipped 5.8% from September, the second monthly fall in a row, after a record 189,466 in August. The third consecutive monthly record for battery electrics shows the product side is healthy; the constraint is logistics, tariffs and how fast new markets can absorb the cars. If the pace holds, BYD ends 2026 as a company that sells more cars abroad than many legacy carmakers sell in total — and the centre of gravity of the global EV industry shifts a little further from Detroit and Wolfsburg towards Shenzhen."
+          ],
+          nguon: [
+            { ten: "Electrek", link: "https://electrek.co/2026/11/02/byd-sold-more-evs-last-month-than-the-us-did-all-quarter/" },
+            { ten: "electrive", link: "https://www.electrive.com/2026/11/02/byd-achieves-over-300000-bev-sales-in-a-single-month-for-the-first-time/" },
+            { ten: "EV Magazine", link: "https://www.evmagazine.eu/byd-october-2026-bev-sales-pass-300000-month-first-time" }
+          ],
+          gio: "Morning, Nov 29"
+        },
         {
           tieuDe: "America's used EVs are booming while new sales crawl back: October posts the first yearly gain of 2026",
           anh: ["https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5c/Tesla_Model_Y_%282025%29_MYLE_Festival_2025_DSC_9565.jpg/960px-Tesla_Model_Y_%282025%29_MYLE_Festival_2025_DSC_9565.jpg", "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/48/Tesla_Model_Y_2025_at_Santana_Row_dllu_01.jpg/960px-Tesla_Model_Y_2025_at_Santana_Row_dllu_01.jpg", "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ed/Tesla_Model_3_%282023%29_1X7A1678.jpg/960px-Tesla_Model_3_%282023%29_1X7A1678.jpg", "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b5/Electric_vehicle_charging_stations_in_Stuttgart_1X7A6287.jpg/960px-Electric_vehicle_charging_stations_in_Stuttgart_1X7A6287.jpg", "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c6/Tesla_Model_3_charging%2C_Windsor%2C_Ontario%2C_2025-05-31.jpg/960px-Tesla_Model_3_charging%2C_Windsor%2C_Ontario%2C_2025-05-31.jpg"],
@@ -59,24 +77,6 @@ window.TIN_TUC = {
           gio: "Morning, Nov 28"
         },
 
-        {
-          tieuDe: "Europe's electric shift accelerates: BEVs take 29.8% of EU sales in October as Tesla rebounds 83.5% and BYD outsells it three to one",
-          anh: ["https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e7/Tesla_Model_Y_Premium_%28Facelift%29_%E2%80%93_f_05052026.jpg/960px-Tesla_Model_Y_Premium_%28Facelift%29_%E2%80%93_f_05052026.jpg", "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3d/2024_Tesla_Model_Y_RWD_front.jpg/960px-2024_Tesla_Model_Y_RWD_front.jpg", "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/55/2024_Tesla_Model_Y_RWD_rear.jpg/960px-2024_Tesla_Model_Y_RWD_rear.jpg", "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3e/BYD_Atto_3_1X7A6491.jpg/960px-BYD_Atto_3_1X7A6491.jpg", "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/41/BYD_Atto_3_Evo_IMG_6380.jpg/960px-BYD_Atto_3_Evo_IMG_6380.jpg"],
-          baiViet: [
-            "## Battery-electrics near 30% of the EU market",
-            "Battery-electric cars took 29.8% of all new car registrations in the European Union in October 2026, up from 18.9% a year earlier, according to ACEA, the European carmakers' association, which published the figures on November 24. BEV volumes rose 61.4% year on year to 279,799 units in the EU, and 56.1% to 352,026 across the wider region including the UK, Norway, Iceland and Switzerland. Total registrations in that wider region rose 3.4% to 1.13 million cars, with electrified vehicles — battery-electric, hybrid and plug-in hybrid combined — taking a record 75.5% share. Through the first ten months of the year, more than 2.2 million BEVs have been registered in the EU, lifting their share to 23.4% from 16.4% in the same period of 2025. Hybrids remain the single most popular powertrain at a 36% share, while petrol and diesel combined have fallen from 36.5% to 27.7% of the market.",
-            "## Tesla recovers, but BYD is now three times bigger",
-            "Tesla's European recovery gathered pace in October, with EU registrations up 83.5% year on year to 10,166 cars, and 12,116 across the wider region including the UK and EFTA, up 76.6%. Year to date, Tesla has registered 272,846 vehicles across Europe, up 51.1%, with its market share climbing from 1.6% to 2.3% — a sharp rebound from the collapse it suffered in 2025. But the American maker is increasingly dwarfed by its Chinese rival: BYD registered 30,974 cars in the EU in October, up 128.1%, more than three times Tesla's total, and 38,755 across the wider region, up 118.9%. Chery grew even faster, up 184.7% to 21,458 cars, and SAIC, which sells under the MG brand, rose 25.6%. Six Chinese carmakers — Chery, BYD, Geely, SAIC, Leapmotor and Xpeng — lifted their combined share of the wider European market to 14.8% from 9% a year earlier, with plug-in hybrid registrations up 182% to 52,467 as makers shipped hybrids into the EU ahead of its quota on Chinese hybrid imports.",
-            "## Europe's legacy makers keep losing ground",
-            "The growth is flowing to Tesla and the Chinese brands rather than to Europe's own manufacturers. Across the EU, EFTA and the UK, Volkswagen registrations fell 7.6% in October, Renault fell 9.8% and Stellantis fell 8%, cutting their combined share to 47.2% from 53.2% a year earlier. Stellantis alone registered 144,785 cars in the region, with its share dropping from 14.4% to 12.8%. The Model Y, Europe's best-selling car in September, dropped to 31st in the overall model ranking in October with 8,309 registrations, behind the Skoda Elroq, Renault 5 and BMW iX1 among electrics — a reminder that Tesla's quarterly delivery pattern still produces wild monthly swings. The ACEA data lands as EU lawmakers weigh a looser 2035 target for ending combustion-engine sales, and with a hybrid import cap taking effect on December 1. For Europe's legacy makers, the question is no longer whether the market is electrifying — it is whether they can win a share of it back from the brands now setting the pace."
-          ],
-          nguon: [
-            { ten: "Drive Tesla Canada (ACEA)", link: "https://driveteslacanada.ca/news/tesla-acea-october-2026-registrations/" },
-            { ten: "EuropeSays", link: "https://www.europesays.com/europe/189375/" },
-            { ten: "Pollar News (ACEA)", link: "https://pollar.news/en/event/europe-car-market-evs-surge" }
-          ],
-          gio: "Evening, Nov 27"
-        },
 
 
 
@@ -88,6 +88,24 @@ window.TIN_TUC = {
       id: "cong-nghe-mau-moi",
       ten: "🔋 Technology & New Models",
       tin: [
+        {
+          tieuDe: "Semi-solid is shipping while solid-state waits: SVOLT's 100 kWh Dragon Armor pack enters mass production",
+          anh: ["https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ea/Lithium-Ion_Battery_for_BMW_i3_-_Battery_Pack.JPG/960px-Lithium-Ion_Battery_for_BMW_i3_-_Battery_Pack.JPG", "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b8/Nissan_Leaf_battery_pack_DC_03_2011_1629.jpg/960px-Nissan_Leaf_battery_pack_DC_03_2011_1629.jpg", "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d4/SOR_bus_EBN_11._Traction_batteries._Spielvogel_2014.JPG/960px-SOR_bus_EBN_11._Traction_batteries._Spielvogel_2014.JPG", "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e5/2010-_Battery_prices_for_electric_vehicles.svg/960px-2010-_Battery_prices_for_electric_vehicles.svg.png", "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0a/Main_net_trade_flows_for_EV_batteries%2C_2021.png/960px-Main_net_trade_flows_for_EV_batteries%2C_2021.png"],
+          baiViet: [
+            "## What rolled off the line",
+            "On October 26, the first batch of SVOLT's Dragon Armor battery packs rolled off the production line in Changzhou, China — a 100 kWh semi-solid-state pack on a 900-volt architecture that supports 6C charging, which the company says can add 500 km of range in 12 minutes. SVOLT, the battery maker spun out of Great Wall Motor and the world's ninth-largest by EV battery installations over the first eight months of 2026, with 11.27 GWh fitted, also claims a cycle life beyond 3,000 full charges, dual-sided liquid cooling and an underside built up in six armoured layers rated at three times China's impact standard. Chairman Yang Hongxin announced the start of production in a video on Weibo, saying the pack already carries nominations from multiple carmakers — though he named none of them, and no vehicle has been confirmed to carry it. CarNewsChina expects Great Wall's own Wey V8X to be among the first.",
+            "## Semi-solid, not solid-state",
+            "The distinction matters, because the two terms are routinely blurred. A semi-solid cell is a hybrid: part liquid electrolyte, part solid. A true all-solid-state cell replaces the liquid entirely — and no production car sold anywhere today has one. SVOLT is explicit that its path runs semi-solid first and all-solid-state second, calling the hybrid a mainstream technology over time rather than a stepping stone. The company says the Dragon Armor pack's energy density is around 300 Wh/kg, roughly level with the best high-nickel NMC cells and well above current LFP, though only one publication has carried that figure. It also says costs will sit on par with conventional liquid-electrolyte lithium-ion packs, and it plans a full-scale shift of its ternary cells to the hybrid solid-liquid technology by the end of 2027, with a third generation in 2028. Its own officials add the caution that pure solid-state batteries remain distant from mass production.",
+            "## Claims to treat with care",
+            "Mass production is the milestone here, not the headline charging figure — and the two should be weighed differently. The 12-minute claim comes from the company with no published test conditions, no batch size and no named customer, and it depends on charging infrastructure that barely exists at scale; the long-term durability of hybrid semi-solid cells is still being proven in real cars. Even the schedule is mixed: SVOLT said in May it would start large-scale production in September, and the first packs arrived in late October — months late against the spring promise, but years early against the 2027 date it was quoting in mid-2025. What is not in doubt is the direction of travel: the first 100 kWh semi-solid pack is now a series product, not a laboratory sample, and the company that made it is already talking about the next generation. The race is no longer about who can demonstrate a solid-state cell — it is about who can ship a better battery at the same price, and SVOLT has just put a real one on the line."
+          ],
+          nguon: [
+            { ten: "Batteries News", link: "https://batteriesnews.com/gwms-svolt-began-mass-production-of-100-kwh-semi-solid-batteries/" },
+            { ten: "BrightVolt", link: "https://brightvolt.net/semi-solid-state-batteries-mass-production/" },
+            { ten: "The CODEW", link: "https://www.thecodew.com/2026/11/electric-vehicle-watch-november-3.html" }
+          ],
+          gio: "Morning, Nov 29"
+        },
         {
           tieuDe: "Solid-state batteries: November's reality check — QuantumScape's 1,000-cycle cell, China's new yardstick, and a 2030s wait for ordinary cars",
           anh: ["https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c1/Toyota_bZ4X%2C_Auto_2024%2C_Zurich_%28PANA0765%29.jpg/960px-Toyota_bZ4X%2C_Auto_2024%2C_Zurich_%28PANA0765%29.jpg", "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ea/Toyota_bZ4X_Automesse_Ludwigsburg_2022_1X7A5895.jpg/960px-Toyota_bZ4X_Automesse_Ludwigsburg_2022_1X7A5895.jpg", "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8d/Tesla_Gigafactory_1_-_December_2019.jpg/960px-Tesla_Gigafactory_1_-_December_2019.jpg", "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d1/Tesla%27s_Gigafactory_on_2017-08-08_by_Planet_Labs.jpg/960px-Tesla%27s_Gigafactory_on_2017-08-08_by_Planet_Labs.jpg", "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/83/Subaru_Solterra_1X7A2482.jpg/960px-Subaru_Solterra_1X7A2482.jpg"],
@@ -105,24 +123,6 @@ window.TIN_TUC = {
             { ten: "Deeperer", link: "https://deeperer.com/pdf/r/solid-state-batteries-for-evs-mass-production-readiness" }
           ],
           gio: "Evening, Nov 28"
-        },
-        {
-          tieuDe: "Xiaomi's EVs are coming to Europe in 2027 — Germany, Italy, Spain and Sweden first, as the 1,154 kW SU7 Ultra goes global",
-          anh: ["https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fc/%28CHN-Shanghai%29_Private_Xiaomi_SU7_%E6%B2%AAA7WE106_2024-11-24.jpg/960px-%28CHN-Shanghai%29_Private_Xiaomi_SU7_%E6%B2%AAA7WE106_2024-11-24.jpg", "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/77/Xiaomi_SU7_001.jpg/960px-Xiaomi_SU7_001.jpg", "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ab/Xiaomi_SU7_005.jpg/960px-Xiaomi_SU7_005.jpg", "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/82/Xiaomi_SU7_006.jpg/960px-Xiaomi_SU7_006.jpg", "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f2/Xiaomi_SU7_009.jpg/960px-Xiaomi_SU7_009.jpg"],
-          baiViet: [
-            "## Four countries first, Germany confirmed",
-            "Xiaomi plans to start selling its electric cars in Europe in 2027, and it will test its cars in Sweden, Germany, Spain and Italy first, group president Lu Weibing said on the company's earnings call on November 24, according to ITHome via CarNewsChina. Germany is confirmed as a launch market. The announcement marks the smartphone maker's first serious push into the world's most competitive EV market, barely two and a half years after it delivered its first car in China. Xiaomi Auto has already shown it can scale fast at home — the SU7 sedan became one of China's best-selling EVs within months of launch — and the European plan puts it on a collision course with the same Chinese rivals already fighting for share there: BYD, which registered more than three times as many cars as Tesla in the EU in October, Chery, Geely and Xpeng.",
-            "## The SU7 Ultra leads the charge abroad",
-            "Xiaomi is officially selling its electric cars outside China for the first time, starting in the United Arab Emirates. Leading the lineup is the SU7 Ultra, with around 1,154 kW of power, a 0–100 km/h time of under two seconds, and a top speed of 349 km/h — figures that put it in the same conversation as the fastest production EVs on the planet. The Ultra is a halo car rather than a volume play, but it is doing the job halo cars do: it has made Xiaomi a name European buyers already recognise before a single car has been sold on the continent. The company is also broadening its range at home, launching the SkyNomad in China in four variants — an extended-range SUV from the equivalent of around €25,000, offering up to 505 km of electric CLTC range, seven seats or an integrated pop-up camper roof.",
-            "## A crowded field awaits",
-            "Xiaomi will not arrive in an empty market. Nio has set its big night for December 19 in Wuhan, where it will unveil the all-new ET5 Touring, now a mid-to-large station wagon, and for 2027 the Zeekr 7X gains a 900-volt architecture, three battery sizes and up to 802 km of CLTC range, with the new Chinese version launching on November 27. Meanwhile Europe's own manufacturers are under pressure from every direction — Volkswagen is weighing plant closures after a €5.86 billion quarterly loss, and the EU's hybrid import cap takes effect on December 1. Xiaomi's advantage is that it arrives with a brand European consumers already know from phones, a car that has already proved itself at home, and a price ladder that runs from a €25,000 family SUV to a 1,154 kW flagship. The test in 2027 will be whether that is enough to win over buyers who, so far, have rewarded BYD's scale and Tesla's charging network above all else."
-          ],
-          nguon: [
-            { ten: "EV News Desk", link: "https://evnewsdesk.com/topics/cars/" },
-            { ten: "Latest EV News", link: "https://www.latestevnews.com/news/trending" },
-            { ten: "Soogev News", link: "https://www.soogev.com/news/?cat=launch&lang=en" }
-          ],
-          gio: "Morning, Nov 28"
         },
 
 
