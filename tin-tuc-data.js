@@ -17,12 +17,30 @@
 // turns those lines into H2 subheadings. Articles missing anh still
 // render (placeholder cover), but new articles must not omit it.
 window.TIN_TUC = {
-  capNhat: "Sunday, November 29, 2026 — morning edition",
+  capNhat: "Sunday, November 29, 2026 — evening edition",
   nhom: [
     {
       id: "thi-truong-chinh-sach",
       ten: "📊 Vehicle Market & Policy",
       tin: [
+        {
+          tieuDe: "Eight of the world's ten best-selling EV brands are now Chinese: global NEV sales hit 5.79 million in Q3 as electrics take a record share",
+          anh: ["https://thumb.wikimedia.org/wikipedia/commons/thumb/3/34/BYD_Seal_IAA_2023_1X7A0026.jpg/960px-BYD_Seal_IAA_2023_1X7A0026.jpg", "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/48/Tesla_Model_Y_2025_at_Santana_Row_dllu_01.jpg/960px-Tesla_Model_Y_2025_at_Santana_Row_dllu_01.jpg", "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b7/BYD_Atto_3_1X7A6454.jpg/960px-BYD_Atto_3_1X7A6454.jpg", "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ed/Tesla_Model_3_%282023%29_1X7A1678.jpg/960px-Tesla_Model_3_%282023%29_1X7A1678.jpg", "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b5/Electric_vehicle_charging_stations_in_Stuttgart_1X7A6287.jpg/960px-Electric_vehicle_charging_stations_in_Stuttgart_1X7A6287.jpg"],
+          baiViet: [
+            "## A record quarter, led by pure electrics",
+            "Global sales of new energy vehicles — battery electrics, plug-in hybrids and fuel-cell vehicles — reached 5.79 million units in the third quarter of 2026, up 7.6% from a year earlier, according to market research firm TrendForce. The quarter belonged to pure battery electrics, which kept growing while plug-in hybrid demand weakened and conventional hybrids held steady. Counting hybrids as well, electrified vehicles of all kinds took 35.2% of global car sales in the quarter, a record for a single three-month period. TrendForce now forecasts 22.49 million NEVs sold worldwide in 2026, up 9.5% on the year — close to the International Energy Agency's outlook of 23 million electric cars, or about 28% of all new cars sold.",
+            "## BYD first, Tesla second, and a Chinese top ten",
+            "BYD kept its crown as the world's biggest battery-electric brand with a 15.5% share of the global BEV market in the third quarter, ahead of Tesla at 11.1%, while Leapmotor held third place at 6.1% on the back of new launches and growing export demand. The concentration is accelerating: the ten largest BEV brands together took 57.1% of the market, up from 52.5% in the second quarter. The most striking figure in the Seoul Economic Daily's reading of the data is the nationality of the winners — eight of the ten best-selling EV brands in the world are now Chinese, with only Tesla and Kia breaking the line-up. BYD's dominance extends to plug-in hybrids too, where it held a commanding 30.4% share, with Chinese brands occupying second through fourth place as well.",
+            "## The export engine reaches South Korea",
+            "The Chinese advance is no longer confined to the home market. In South Korea, 112,417 Chinese-made passenger EVs were newly registered in the first nine months of 2026, 2.2 times the 51,535 registered in the same period last year, according to the Korea Automobile Importers and Distributors Association. BYD alone registered 20,137 vehicles in Korea over the same period, up 578.7% year on year, as Chinese brands win on value for money in a market long dominated by Hyundai and Kia. The pattern repeats the story of BYD's October, when exports of 170,194 vehicles — up 103% on the year — did all of the company's growing. The question for 2027 is whether legacy carmakers in Europe, Japan and the United States can defend their home markets against a wave of Chinese electrics that is now arriving with scale, price and product range all at once."
+          ],
+          nguon: [
+            { ten: "TrendForce", link: "https://www.trendforce.com/presscenter/news/20261126-13324.html" },
+            { ten: "Seoul Economic Daily", link: "https://en.sedaily.com/business/2026/11/29/chinese-brands-take-8-of-top-10-spots-in-global-ev-sales" },
+            { ten: "GreentechLead", link: "https://greentechlead.com/electric-vehicle/global-ev-sales-rise-7-6-to-5-79-million-in-q3-2026-as-byd-leads-tesla-and-leapmotor-56809" }
+          ],
+          gio: "Afternoon, Nov 29"
+        },
         {
           tieuDe: "BYD sold more EVs in one month than the US did all quarter: 305,743 battery electrics in October as exports do the heavy lifting",
           anh: ["https://thumb.wikimedia.org/wikipedia/commons/thumb/3/34/BYD_Seal_IAA_2023_1X7A0026.jpg/960px-BYD_Seal_IAA_2023_1X7A0026.jpg", "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/ff/BYD_Seal_IAA_2023_1X7A0371.jpg/960px-BYD_Seal_IAA_2023_1X7A0371.jpg", "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b7/BYD_Atto_3_1X7A6454.jpg/960px-BYD_Atto_3_1X7A6454.jpg", "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/10/BYD_Atto_3_1X7A6494.jpg/960px-BYD_Atto_3_1X7A6494.jpg", "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1f/BYD_Seal_U_IAA_2023_1X7A0045.jpg/960px-BYD_Seal_U_IAA_2023_1X7A0045.jpg"],
@@ -59,23 +77,6 @@ window.TIN_TUC = {
           ],
           gio: "Evening, Nov 28"
         },
-        {
-          tieuDe: "Volkswagen's electric reckoning: €5.86bn quarterly loss, the ID. Golf paused, and up to 100,000 jobs on the line",
-          anh: ["https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bc/Volkswagen_ID._Buzz_1X7A1610.jpg/960px-Volkswagen_ID._Buzz_1X7A1610.jpg", "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4f/Volkswagen_ID._Buzz_1X7A6263.jpg/960px-Volkswagen_ID._Buzz_1X7A6263.jpg", "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0a/Volkswagen_ID._Buzz_1X7A6264.jpg/960px-Volkswagen_ID._Buzz_1X7A6264.jpg", "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5a/Volkswagen_ID._Buzz_Cargo_1X7A7460.jpg/960px-Volkswagen_ID._Buzz_Cargo_1X7A7460.jpg", "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a5/Volkswagen_Golf_VIII_GTI_Clubsport_45_IMG_4884.jpg/960px-Volkswagen_Golf_VIII_GTI_Clubsport_45_IMG_4884.jpg"],
-          baiViet: [
-            "## A €5.86 billion quarter and a paused Golf",
-            "Volkswagen Group posted a €5.86 billion operating loss in the third quarter of 2026, driven mostly by a €6.4 billion non-cash writedown on Porsche, and in October it paused development of the electric ID. Golf. Its chief financial officer has said plainly that electric cars earn less than the petrol cars they replace — a blunt admission from Europe's largest carmaker that its EV pivot is still not paying for itself. The restructuring now under consideration is on a scale the German car industry has not seen in decades: Volkswagen is weighing up to 100,000 job cuts and the closure of four German plants — Hanover, Zwickau, Emden and Audi's Neckarsulm — three of which currently build ID. models. The ID. Buzz, the retro electric van meant to be a halo product, has struggled at a roughly $60,000 starting price with a 234-mile range, and two recalls halted its sales for two months; Volkswagen has sold about 30,000 of them globally against a Hanover plant built for 130,000 a year.",
-            "## China is where the bet went worst",
-            "Nowhere has Volkswagen's electric bet gone worse than in China, once its profit engine. Deliveries there peaked at 4.2 million in 2019 and have fallen to 2.7 million in 2025, dropping the brand to third place behind BYD and Geely. The response has been to stop competing on its own terms: the ID. Unyx 08, co-developed with Xpeng, runs on that company's G9 platform and software rather than anything built in-house — an admission that Volkswagen's Cariad software division could not close the gap fast enough. Buyers have not followed: the Unyx 08 averaged 267 sales a month from April to August 2026, about 7% of its original target, according to Reuters. In the United States the picture is just as mixed, and the Scout Motors direct-sales plan now faces a class-action dealer lawsuit even as its Traveler and Terra models have reached 212,000 reservations.",
-            "## The product story still has a pulse",
-            "Yet Volkswagen is running a second story at the same time, and it is a product story rather than a financial one. The company has filed a European trademark for ID. UP, an entry-level electric city car expected at roughly €20,000 on the MEB+ platform, and it has teased a fully electric GTI hot hatch — the first in the nameplate's 50-year history — with its chief executive calling early drives of the ID.2-based car 'mind-blowing' ahead of a launch timed to the Golf GTI's 50th anniversary. The brand is also retiring the ID naming scheme in favour of traditional model names. And there is one rare bright spot on trade: its China-built Cupra Tavascan became the first vehicle to win a European Union exemption from the bloc's 20.7% additional tariff on Chinese-made EVs, a deal Chinese automakers are now trying to copy for their own models. For a group weighing plant closures and a paused Golf, the question is whether the product pipeline — a €20,000 city car and an electric GTI — can arrive fast enough to justify the pain of the restructuring around it."
-          ],
-          nguon: [
-            { ten: "EVXL", link: "https://evxl.co/make/volkswagen/" },
-            { ten: "The EV Briefing (TBB)", link: "https://tbb.ceo/ev/e/23" }
-          ],
-          gio: "Morning, Nov 28"
-        },
 
 
 
@@ -88,6 +89,24 @@ window.TIN_TUC = {
       id: "cong-nghe-mau-moi",
       ten: "🔋 Technology & New Models",
       tin: [
+        {
+          tieuDe: "The first 1,000-volt family SUV is here: Dongfeng and Huawei's Epicland X9 EV charges 10–80% in 14 minutes and matches its petrol-twin price",
+          anh: ["https://thumb.wikimedia.org/wikipedia/commons/thumb/9/91/Aito_M9_001.jpg/960px-Aito_M9_001.jpg", "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d7/Aito_M9_003.jpg/960px-Aito_M9_003.jpg", "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9d/Aito_M9_004.jpg/960px-Aito_M9_004.jpg", "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3f/Aito_M9_006.jpg/960px-Aito_M9_006.jpg", "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ee/Aito_M9_007.jpg/960px-Aito_M9_007.jpg"],
+          baiViet: [
+            "## A 1,000-volt platform, priced like the range-extender",
+            "Dongfeng and Huawei's Epicland brand launched the all-electric X9 at the Guangzhou auto show on November 27, and the headline is the price: the six-seat SUV costs exactly the same as its range-extender twin. The rear-wheel-drive X9 EV Max+ opened at a limited-time 279,800 yuan (about $41,710), with the all-wheel-drive Ultra+ at 319,800 yuan (about $47,680). For the same money, the EV trades the range extender's engine for a much larger battery — a 102 kWh CATL lithium iron phosphate pack, good for 705 km of CLTC range in rear-drive form and 650 km in the dual-motor version. The range-extender X9, by comparison, carries a 74.29 kWh battery with up to 465 km of electric range and 1,570 km combined. It is the first time a Chinese brand has offered a pure electric flagship at exact price parity with its own range-extended sibling.",
+            "## Charging 25% faster than an 800-volt car",
+            "The technology underneath is what Epicland calls Tianqing Zhidian, a full-domain 1,000-volt platform that makes the X9 the first 1,000-volt car to use Huawei's Qiankun technology. On a 600-amp ultra-fast charger the battery goes from 10% to 70% in as little as 11 minutes 28 seconds, and from 10% to 80% in 14 minutes — about 25% faster than a typical 800-volt car, according to the company. A boost module reuses the motor windings so the car can also charge at older 500-volt and 750-volt stations, a practical concession while 1,000-volt chargers remain scarce. The powertrain is equally new: the world's first mass-produced 1,000-volt coaxial electric drive, lining up motor, reducer and output shaft on one axis, with a self-developed 1,500-volt silicon carbide module rated to withstand 1,900 volts and 94.03% efficiency on the CLTC cycle. The rear-drive car uses a single 300 kW motor (402 hp); the Ultra+ adds a 150 kW front motor for 450 kW (603 hp) combined, reaching 100 km/h in 4.8 seconds.",
+            "## Four lidars and Huawei's full driver-assistance stack",
+            "Every version carries four lidars, including an 896-line main unit, plus Huawei's Qiankun ADS 5 driver assistance, dual-chamber air suspension and Huawei's Chitu digital chassis platform — with a 14-degree dual-way rear-wheel steering system for manoeuvrability in a car of this size. The launch caps a fast start for the brand: the range-extender X9 took 9,157 firm orders in its first 24 hours after the September launch, and mass deliveries began on October 18. Epicland says more is coming — a battery-swap version built with Huawei Qiankun and CATL, which would make it the first Qiankun partner to offer range-extender, electric and swap versions of the same model. The X9 is sold only in China so far, with no export dates announced, but the 1,000-volt benchmark it sets will be watched closely in Europe: if a family SUV can charge in 14 minutes at the price of its own hybrid twin, the argument for the range extender starts to look thin."
+          ],
+          nguon: [
+            { ten: "Gasgoo", link: "https://autonews.gasgoo.com/articles/news/epicland-launches-x9-ev-limited-time-price-starts-at-279800-yuan-2126541602755375104" },
+            { ten: "CarNewsChina", link: "https://carnewschina.com/2026/11/27/dongfengs-epicland-x9-bev-version-launched-in-china-102-kwh-lfp-battery-starting-at-41800-usd/" },
+            { ten: "GlobalChinaEV", link: "https://www.globalchinaev.com/post/epicland-x9-ev-launches-at-its-range-extender-twins-279800-cny-on-1000v" }
+          ],
+          gio: "Afternoon, Nov 29"
+        },
         {
           tieuDe: "Semi-solid is shipping while solid-state waits: SVOLT's 100 kWh Dragon Armor pack enters mass production",
           anh: ["https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ea/Lithium-Ion_Battery_for_BMW_i3_-_Battery_Pack.JPG/960px-Lithium-Ion_Battery_for_BMW_i3_-_Battery_Pack.JPG", "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b8/Nissan_Leaf_battery_pack_DC_03_2011_1629.jpg/960px-Nissan_Leaf_battery_pack_DC_03_2011_1629.jpg", "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d4/SOR_bus_EBN_11._Traction_batteries._Spielvogel_2014.JPG/960px-SOR_bus_EBN_11._Traction_batteries._Spielvogel_2014.JPG", "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e5/2010-_Battery_prices_for_electric_vehicles.svg/960px-2010-_Battery_prices_for_electric_vehicles.svg.png", "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0a/Main_net_trade_flows_for_EV_batteries%2C_2021.png/960px-Main_net_trade_flows_for_EV_batteries%2C_2021.png"],
@@ -105,24 +124,6 @@ window.TIN_TUC = {
             { ten: "The CODEW", link: "https://www.thecodew.com/2026/11/electric-vehicle-watch-november-3.html" }
           ],
           gio: "Morning, Nov 29"
-        },
-        {
-          tieuDe: "Solid-state batteries: November's reality check — QuantumScape's 1,000-cycle cell, China's new yardstick, and a 2030s wait for ordinary cars",
-          anh: ["https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c1/Toyota_bZ4X%2C_Auto_2024%2C_Zurich_%28PANA0765%29.jpg/960px-Toyota_bZ4X%2C_Auto_2024%2C_Zurich_%28PANA0765%29.jpg", "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ea/Toyota_bZ4X_Automesse_Ludwigsburg_2022_1X7A5895.jpg/960px-Toyota_bZ4X_Automesse_Ludwigsburg_2022_1X7A5895.jpg", "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8d/Tesla_Gigafactory_1_-_December_2019.jpg/960px-Tesla_Gigafactory_1_-_December_2019.jpg", "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d1/Tesla%27s_Gigafactory_on_2017-08-08_by_Planet_Labs.jpg/960px-Tesla%27s_Gigafactory_on_2017-08-08_by_Planet_Labs.jpg", "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/83/Subaru_Solterra_1X7A2482.jpg/960px-Subaru_Solterra_1X7A2482.jpg"],
-          baiViet: [
-            "## Still zero solid-state EVs in customers' hands",
-            "November 2026 brought two developments that change how every solid-state battery headline should be read — and neither of them puts a solid-state car in a driveway. First, QuantumScape unveiled Osprey, its new all-solid-state cell design, on November 11: the first time the company has shown a full solid cell — ceramic separator paired with a solid sulfide cathode — cycling 1,000 times to about 80% capacity at ordinary atmospheric pressure. It is the most concrete lab result in the field so far, but it was demonstrated on small two-layer test cells, not a car pack, and the company opened its Eagle Line pilot production line only in February 2026. Second, China put a number on the word itself: the national standard GB/T 43568-2026, in force since July 1, now defines 'all-solid-state' as holding under 5% liquid electrolyte by mass. Anything wetter is a semi-solid or mixed liquid-solid cell — a distinction that matters, because semi-solid cells are already on sale in China, with SAIC's MG4 reported as the first mass-produced semi-solid EV at 100,000 units in eight months. No production EV sold anywhere today has a true solid-state battery, and none will for at least another year.",
-            "## Who is actually closest",
-            "The timelines of the main players have converged on 2027 — but the milestones behind that date are not equivalent. Toyota still targets its first solid-state EV for 2027–28, on premium Lexus models first, with a projected range of around 1,000 km and a 10% to 80% charge in about 10 minutes; its own statements say the first cell supply covers only a couple of thousand vehicles, with full-scale production aimed at 2030, and its sulfide electrolyte pilot plant with Idemitsu is still under construction. Samsung SDI has confirmed mass production in the second half of 2027, but its first commercial use is likely humanoid robots, not cars, with customer samples under evaluation since September 2026. CATL showed 500 Wh/kg solid-state cells in a 20 Ah format in November, with small-scale production planned for 2027 and mass-market adoption not before 2030 in its chief executive's own words — and its chairman has suggested first applications will be limited to high-end cars priced at or above 250,000 yuan. BYD says it will start fitting all-solid-state batteries in vehicles in 2027, with large-scale production from 2030. Dongfeng is moving fastest on the ground: its 350 Wh/kg cell goes into vehicles this quarter, with 100 demonstration cars by the end of the year and 50,000 vehicles planned for 2027. Honda's demonstration line in Sakura, Japan, is already producing cells, with commercial deployment aimed at 2028.",
-            "## The cost gap is the real bottleneck",
-            "The obstacle is mostly manufacturing, not the basic idea. Sulfide electrolytes react with moisture and need controlled dry factories; solid layers can crack as the battery expands and shrinks over thousands of cycles; a pilot line can make good cells by the hundred, but a car plant needs millions with very few rejects. And the cost gap is stark: Fastmarkets reports lithium iron phosphate (LFP) cells at $54.63 per kWh and NCM-811 cells at $66.89 per kWh in China, against a provisional benchmark of $85 per kWh for solid-state cells just to count as a proof of concept — about 1.6 times the LFP price, and only a threshold to prove the idea, not the price at which cars would be sold. First-generation factory costs are likely to be higher still while yields are low, which is why the first solid-state cars will be priced like luxury models. The realistic timeline, as the evidence now stands, is three stages: semi-solid cells on sale and pilot lines for all-solid-state cells in 2026; the first all-solid-state cars in small numbers, mostly premium models, in 2027–29; and larger volumes only in 2030–33, if yields rise and costs fall toward the upper end of mainstream cells. Cheap LFP batteries already meet most buyers' needs, so solid-state cells must get much cheaper before a budget carmaker has a reason to switch — and lithium-ion keeps getting cheaper, so the target keeps moving."
-          ],
-          nguon: [
-            { ten: "Horizon Test Lab", link: "https://horizontestlab.com/en/solid-state-batteries-mass-market-electric-cars/" },
-            { ten: "Tamammart", link: "https://tamammart.com/solid-state-ev-battery/" },
-            { ten: "Deeperer", link: "https://deeperer.com/pdf/r/solid-state-batteries-for-evs-mass-production-readiness" }
-          ],
-          gio: "Evening, Nov 28"
         },
 
 
