@@ -17,12 +17,30 @@
 // turns those lines into H2 subheadings. Articles missing anh still
 // render (placeholder cover), but new articles must not omit it.
 window.TIN_TUC = {
-  capNhat: "Sunday, November 29, 2026 — evening edition",
+  capNhat: "Monday, November 30, 2026 — morning edition",
   nhom: [
     {
       id: "thi-truong-chinh-sach",
       ten: "📊 Vehicle Market & Policy",
       tin: [
+        {
+          tieuDe: "Electrics pass petrol and diesel combined in the EU: BEVs hit 29.8% in October as Chinese brands take 14.8% of the market",
+          anh: ["https://thumb.wikimedia.org/wikipedia/commons/thumb/3/34/BYD_Seal_IAA_2023_1X7A0026.jpg/960px-BYD_Seal_IAA_2023_1X7A0026.jpg", "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/48/Tesla_Model_Y_2025_at_Santana_Row_dllu_01.jpg/960px-Tesla_Model_Y_2025_at_Santana_Row_dllu_01.jpg", "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b7/BYD_Atto_3_1X7A6454.jpg/960px-BYD_Atto_3_1X7A6454.jpg", "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ed/Tesla_Model_3_%282023%29_1X7A1678.jpg/960px-Tesla_Model_3_%282023%29_1X7A1678.jpg", "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b5/Electric_vehicle_charging_stations_in_Stuttgart_1X7A6287.jpg/960px-Electric_vehicle_charging_stations_in_Stuttgart_1X7A6287.jpg"],
+          baiViet: [
+            "## A milestone month for battery power",
+            "Battery-electric cars took 29.8% of new-car registrations in the European Union in October 2026, up from 18.9% a year earlier, according to data published by the European Automobile Manufacturers' Association (ACEA) on 24 November. Pure electrics registered 279,799 cars in the EU, up 61.4% year on year, and across the wider EU, EFTA and UK region volumes rose 56.1% to 352,026. Counting hybrids as well, electrified vehicles of every kind took a record 75.5% of the wider region's market — the highest share anywhere in the world, including China. Petrol registrations fell 28.3% and diesel 30.2%, leaving the two fuels combined with just 21.8% of the market. Total registrations in the EU rose 2.6% to 939,447, and 1.13 million across the EU, EFTA and the UK, up 3.4%.",
+            "## The growth is flowing to Chinese brands — and to Tesla",
+            "The most striking feature of the October figures is who is winning the electric surge. Six Chinese carmakers — Chery, BYD, Geely, SAIC, Leapmotor and Xpeng — lifted their combined share of the EU, EFTA and UK market to 14.8%, up from 9% a year earlier. Leapmotor registrations rose 246.4%, Xpeng 165.3% and Chery 150.8%. Within the EU alone, BYD registered 30,974 cars, up 128.1%, more than doubling its year-to-date share to 2.5%. Tesla, recovering from a collapse in 2025, also grew sharply: EU registrations rose 83.5% to 10,166 units, with national gains of 248% in Sweden, 271% in Spain and 131% in Norway. Over the first ten months of 2026, battery electrics reached 2.21 million registrations in the EU, a 23.4% share against 16.4% a year earlier.",
+            "## Europe's legacy makers are losing ground at home",
+            "The electric boom is not lifting all carmakers equally. Across the EU, EFTA and the UK, Volkswagen registrations fell 7.6% in October, Renault 9.8% and Stellantis 8%, cutting the three groups' combined share to 47.2% from 53.2% a year earlier. In Norway, Chinese brands captured a record 22.5% of new-car registrations, and in Denmark and Italy Tesla's share trailed BYD, Leapmotor and MG. The ACEA data lands as EU lawmakers weigh a looser 2035 target for ending combustion-engine sales, a debate that now runs against a market reality: in Europe's biggest markets, buyers are already choosing electric faster than the rules require. The question for 2027 is whether the legacy groups can defend their home turf with new electric models, or whether the next wave of growth belongs to the challengers."
+          ],
+          nguon: [
+            { ten: "Europe Says", link: "https://www.europesays.com/europe/189375/" },
+            { ten: "Finway", link: "https://finway.com.ua/en/chinese-brands-and-tesla-boost/" },
+            { ten: "Auto Journal Africa", link: "https://autojournal.africa/tesla-registrations-surge-across-europe-as-chinese-electric-carmakers-gain-ground/" }
+          ],
+          gio: "Morning, Nov 30"
+        },
         {
           tieuDe: "Eight of the world's ten best-selling EV brands are now Chinese: global NEV sales hit 5.79 million in Q3 as electrics take a record share",
           anh: ["https://thumb.wikimedia.org/wikipedia/commons/thumb/3/34/BYD_Seal_IAA_2023_1X7A0026.jpg/960px-BYD_Seal_IAA_2023_1X7A0026.jpg", "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/48/Tesla_Model_Y_2025_at_Santana_Row_dllu_01.jpg/960px-Tesla_Model_Y_2025_at_Santana_Row_dllu_01.jpg", "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b7/BYD_Atto_3_1X7A6454.jpg/960px-BYD_Atto_3_1X7A6454.jpg", "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ed/Tesla_Model_3_%282023%29_1X7A1678.jpg/960px-Tesla_Model_3_%282023%29_1X7A1678.jpg", "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b5/Electric_vehicle_charging_stations_in_Stuttgart_1X7A6287.jpg/960px-Electric_vehicle_charging_stations_in_Stuttgart_1X7A6287.jpg"],
@@ -59,24 +77,6 @@ window.TIN_TUC = {
           ],
           gio: "Morning, Nov 29"
         },
-        {
-          tieuDe: "America's used EVs are booming while new sales crawl back: October posts the first yearly gain of 2026",
-          anh: ["https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5c/Tesla_Model_Y_%282025%29_MYLE_Festival_2025_DSC_9565.jpg/960px-Tesla_Model_Y_%282025%29_MYLE_Festival_2025_DSC_9565.jpg", "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/48/Tesla_Model_Y_2025_at_Santana_Row_dllu_01.jpg/960px-Tesla_Model_Y_2025_at_Santana_Row_dllu_01.jpg", "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ed/Tesla_Model_3_%282023%29_1X7A1678.jpg/960px-Tesla_Model_3_%282023%29_1X7A1678.jpg", "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b5/Electric_vehicle_charging_stations_in_Stuttgart_1X7A6287.jpg/960px-Electric_vehicle_charging_stations_in_Stuttgart_1X7A6287.jpg", "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c6/Tesla_Model_3_charging%2C_Windsor%2C_Ontario%2C_2025-05-31.jpg/960px-Tesla_Model_3_charging%2C_Windsor%2C_Ontario%2C_2025-05-31.jpg"],
-          baiViet: [
-            "## The first yearly gain of 2026 — but only just",
-            "New electric vehicle sales in the United States reached an estimated 83,262 units in October 2026, up 3% from a year earlier, according to Cox Automotive's October EV Market Monitor — the first year-over-year increase of the year, and the first clean read on demand since the federal tax credit disappeared. The $7,500 credit for new EVs and the $4,000 credit for used ones ended for vehicles acquired after September 30, 2025, under the One Big Beautiful Bill Act, and the market has spent the year digesting that loss: buyers rushed to claim the credit in the third quarter of 2025, when 437,000 EVs sold, then demand fell to about 216,000 units in the first quarter of 2026. October's modest gain, even as sales slipped 3.9% from September, suggests the market is stabilising rather than collapsing — though EVs still took only 6.2% of all new-vehicle sales, slightly down from 6.3% a year earlier. Tesla dominated the month with 47,850 units, 57.5% of all EV sales, and its Model Y remained the best-selling EV at 36,366 units, up 9.4% from September and nearly 44% of the EV market on its own.",
-            "## The real growth is in used EVs",
-            "Where the market is genuinely moving is second-hand. Used EV sales jumped 73.2% year over year — and 4.7% from September — to an estimated 48,678 units, taking 3.3% of all used-vehicle sales, up from 2% a year ago. The surge is being fed by a growing wave of off-lease vehicles entering the market, and by prices that have fallen close to petrol cars: the average used EV listing price slipped to $36,582, down 0.5% from September and 1.9% from a year earlier. Tesla remained the leading used EV brand, followed by Chevrolet, Ford, Hyundai and BMW, though sales trends varied by model — the Model 3, Model Y and Ford Mustang Mach-E declined, while the Chevrolet Equinox EV and Blazer EV, Kia EV6, Nissan Leaf and Volkswagen ID.4 posted notable gains. New EVs, by contrast, are getting dearer: the average transaction price rose to $56,220, up 1% from September, with the premium over petrol and hybrid vehicles narrowing only slightly to $5,306. Manufacturers are filling part of the gap themselves — average incentives rose to $6,375 per vehicle, or 11.3% of the transaction price, up from $5,949 a year earlier.",
-            "## Inventories are piling up — for everyone",
-            "The other October signal is supply. New EV days' supply rose 21% from September to 85 days, while petrol and hybrid vehicles sat at 89 days, narrowing a gap that was 12 days in September to about four. Used EV supply reached 38 days, still well below the 47 days for used petrol and hybrid cars. Honda had the leanest new EV supply at 38 days, Volkswagen the highest, Hyundai posted the largest monthly increase, and Nissan's supply fell 24 days to 76. Cox Automotive's verdict is that October offered an early look at post-credit demand, and the share held roughly steady as inventory increased. What happens next depends on the usual suspects — inflation, fuel prices and consumer confidence — but also on something more structural: whether cheaper EVs and bigger incentives can keep buyers coming now that the federal government has stopped paying $7,500 of the bill. For now, the American EV story has split in two — a new-car market treading water, and a used market growing at more than 70% a year."
-          ],
-          nguon: [
-            { ten: "CBT News (Cox Automotive)", link: "https://www.cbtnews.com/used-ev-sales-surge-first-annual-gain-of-2026/" },
-            { ten: "Drive Edition", link: "https://driveedition.com/articles/new-ev-sales-rise-3-in-october-2026-despite-federal-tax-credit-expiration" },
-            { ten: "Canadian Auto Dealer", link: "https://canadianautodealer.ca/2026/11/u-s-used-ev-sales-surge-as-new-market-struggles/" }
-          ],
-          gio: "Evening, Nov 28"
-        },
 
 
 
@@ -89,6 +89,24 @@ window.TIN_TUC = {
       id: "cong-nghe-mau-moi",
       ten: "🔋 Technology & New Models",
       tin: [
+        {
+          tieuDe: "BMW's longest-range electric car ever: the new i3 sedan promises 639 miles at Guangzhou, as China's biggest auto show goes two-thirds electric",
+          anh: ["https://thumb.wikimedia.org/wikipedia/commons/thumb/7/72/BMW_i3_und_Opel_Ampera_an_einer_Ladestation_in_Den_Burg.jpg/960px-BMW_i3_und_Opel_Ampera_an_einer_Ladestation_in_Den_Burg.jpg", "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3a/D%C3%BClmen%2C_Hausd%C3%BClmen%2C_Sandstra%C3%9Fe%2C_BMW_i3_--_2016_--_1748-54.jpg/960px-D%C3%BClmen%2C_Hausd%C3%BClmen%2C_Sandstra%C3%9Fe%2C_BMW_i3_--_2016_--_1748-54.jpg", "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/04/Nottuln%2C_Stevertal%2C_BMW_i3_--_2019_--_7518.jpg/960px-Nottuln%2C_Stevertal%2C_BMW_i3_--_2019_--_7518.jpg", "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/98/Nottuln%2C_Stevertal%2C_BMW_i3_--_2019_--_7520.jpg/960px-Nottuln%2C_Stevertal%2C_BMW_i3_--_2019_--_7520.jpg", "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/50/Xiaomi_SU7_For_Guangzhou_Auto_Show_2025.jpg/960px-Xiaomi_SU7_For_Guangzhou_Auto_Show_2025.jpg"],
+          baiViet: [
+            "## A 639-mile sedan on BMW's new electric platform",
+            "BMW launched its long-wheelbase i3 electric sedan at the Guangzhou Auto Show in China on 27 November, with a CLTC-rated range of up to 639 miles — about 1,028 kilometres — the longest range the company has ever claimed for an electric car. Deliveries are scheduled to begin in January 2027, with three versions at launch. The i3 is built on BMW's Neue Klasse electric platform and uses the company's sixth-generation eDrive system, the same hardware family as the new iX3. The entry 30L uses a 77 kWh lithium iron phosphate battery supplied by CATL, the mid-range 40L switches to an 86.9 kWh ternary lithium battery, also from CATL, rated at 498 miles, and the flagship 50L gets a 113.4 kWh ternary pack from EVE Energy that delivers the headline 639-mile figure.",
+            "## A show where electrics dominate the floor",
+            "The i3 arrived at a show that has itself gone mostly electric. The 2026 Guangzhou Auto Show opened on 27 November at the Canton Fair Complex and runs to 6 December, with 1,106 vehicles on display — 707 of them new-energy models, or 63.9% of the total, and 115 global debuts. BYD's third-generation Tang EV and the new BMW iX3 were priced just before the doors opened, on 24 and 25 November, while the show floor carried launches from Zeekr — the 2027 7X with a new 85 kWh battery slotted between its 75 and 103 kWh packs, up to 802 km on CLTC — and BYD's luxury arm Yangwang, whose Altior limousine claims 1,000 km of CLTC range and a 10 to 97 percent charge in nine minutes. Leapmotor's Lafa 5 hatchback, AITO's new M7 with Huawei's ADS 5 driver-assistance system, and Dongfeng's eπ EP7 sedan, offering up to 710 km and a battery-swap version, filled out a first day in which almost every headline car was a plug-in.",
+            "## Read the range figures with care",
+            "The numbers deserve one caveat that applies to every car in this report: CLTC is China's official test cycle and is considerably more generous than the EPA ratings used in the United States or the WLTP cycle used in Europe, so the same car would score materially lower on either of those scales. Even discounted for that, the direction is clear — battery sizes above 100 kWh, 800 and 900-volt architectures and sub-15-minute fast charging are moving from flagship experiments into family sedans and SUVs priced for the mainstream Chinese market. For European and American buyers, the Guangzhou launches are a preview of the hardware that will arrive in their showrooms over the next two years, at prices their domestic carmakers will struggle to match."
+          ],
+          nguon: [
+            { ten: "Interesting Engineering", link: "https://interestingengineering.com/transportation/bmw-rolls-out-a-new-i3-sedan-in-china" },
+            { ten: "Gasgoo", link: "https://autonews.gasgoo.com/articles/news/a-complete-guide-to-key-new-models-at-the-2026-guangzhou-auto-show-launches-pre-sales-and-debuts-2126558824345305089" },
+            { ten: "Electric Future", link: "https://electricfuture.org/2026/11/28/guangzhou-auto-show-2026-evs/" }
+          ],
+          gio: "Morning, Nov 30"
+        },
         {
           tieuDe: "The first 1,000-volt family SUV is here: Dongfeng and Huawei's Epicland X9 EV charges 10–80% in 14 minutes and matches its petrol-twin price",
           anh: ["https://thumb.wikimedia.org/wikipedia/commons/thumb/9/91/Aito_M9_001.jpg/960px-Aito_M9_001.jpg", "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d7/Aito_M9_003.jpg/960px-Aito_M9_003.jpg", "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9d/Aito_M9_004.jpg/960px-Aito_M9_004.jpg", "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3f/Aito_M9_006.jpg/960px-Aito_M9_006.jpg", "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ee/Aito_M9_007.jpg/960px-Aito_M9_007.jpg"],
@@ -106,24 +124,6 @@ window.TIN_TUC = {
             { ten: "GlobalChinaEV", link: "https://www.globalchinaev.com/post/epicland-x9-ev-launches-at-its-range-extender-twins-279800-cny-on-1000v" }
           ],
           gio: "Afternoon, Nov 29"
-        },
-        {
-          tieuDe: "Semi-solid is shipping while solid-state waits: SVOLT's 100 kWh Dragon Armor pack enters mass production",
-          anh: ["https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ea/Lithium-Ion_Battery_for_BMW_i3_-_Battery_Pack.JPG/960px-Lithium-Ion_Battery_for_BMW_i3_-_Battery_Pack.JPG", "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b8/Nissan_Leaf_battery_pack_DC_03_2011_1629.jpg/960px-Nissan_Leaf_battery_pack_DC_03_2011_1629.jpg", "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d4/SOR_bus_EBN_11._Traction_batteries._Spielvogel_2014.JPG/960px-SOR_bus_EBN_11._Traction_batteries._Spielvogel_2014.JPG", "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e5/2010-_Battery_prices_for_electric_vehicles.svg/960px-2010-_Battery_prices_for_electric_vehicles.svg.png", "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0a/Main_net_trade_flows_for_EV_batteries%2C_2021.png/960px-Main_net_trade_flows_for_EV_batteries%2C_2021.png"],
-          baiViet: [
-            "## What rolled off the line",
-            "On October 26, the first batch of SVOLT's Dragon Armor battery packs rolled off the production line in Changzhou, China — a 100 kWh semi-solid-state pack on a 900-volt architecture that supports 6C charging, which the company says can add 500 km of range in 12 minutes. SVOLT, the battery maker spun out of Great Wall Motor and the world's ninth-largest by EV battery installations over the first eight months of 2026, with 11.27 GWh fitted, also claims a cycle life beyond 3,000 full charges, dual-sided liquid cooling and an underside built up in six armoured layers rated at three times China's impact standard. Chairman Yang Hongxin announced the start of production in a video on Weibo, saying the pack already carries nominations from multiple carmakers — though he named none of them, and no vehicle has been confirmed to carry it. CarNewsChina expects Great Wall's own Wey V8X to be among the first.",
-            "## Semi-solid, not solid-state",
-            "The distinction matters, because the two terms are routinely blurred. A semi-solid cell is a hybrid: part liquid electrolyte, part solid. A true all-solid-state cell replaces the liquid entirely — and no production car sold anywhere today has one. SVOLT is explicit that its path runs semi-solid first and all-solid-state second, calling the hybrid a mainstream technology over time rather than a stepping stone. The company says the Dragon Armor pack's energy density is around 300 Wh/kg, roughly level with the best high-nickel NMC cells and well above current LFP, though only one publication has carried that figure. It also says costs will sit on par with conventional liquid-electrolyte lithium-ion packs, and it plans a full-scale shift of its ternary cells to the hybrid solid-liquid technology by the end of 2027, with a third generation in 2028. Its own officials add the caution that pure solid-state batteries remain distant from mass production.",
-            "## Claims to treat with care",
-            "Mass production is the milestone here, not the headline charging figure — and the two should be weighed differently. The 12-minute claim comes from the company with no published test conditions, no batch size and no named customer, and it depends on charging infrastructure that barely exists at scale; the long-term durability of hybrid semi-solid cells is still being proven in real cars. Even the schedule is mixed: SVOLT said in May it would start large-scale production in September, and the first packs arrived in late October — months late against the spring promise, but years early against the 2027 date it was quoting in mid-2025. What is not in doubt is the direction of travel: the first 100 kWh semi-solid pack is now a series product, not a laboratory sample, and the company that made it is already talking about the next generation. The race is no longer about who can demonstrate a solid-state cell — it is about who can ship a better battery at the same price, and SVOLT has just put a real one on the line."
-          ],
-          nguon: [
-            { ten: "Batteries News", link: "https://batteriesnews.com/gwms-svolt-began-mass-production-of-100-kwh-semi-solid-batteries/" },
-            { ten: "BrightVolt", link: "https://brightvolt.net/semi-solid-state-batteries-mass-production/" },
-            { ten: "The CODEW", link: "https://www.thecodew.com/2026/11/electric-vehicle-watch-november-3.html" }
-          ],
-          gio: "Morning, Nov 29"
         },
 
 
