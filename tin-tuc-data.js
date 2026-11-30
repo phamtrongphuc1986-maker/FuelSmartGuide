@@ -17,12 +17,30 @@
 // turns those lines into H2 subheadings. Articles missing anh still
 // render (placeholder cover), but new articles must not omit it.
 window.TIN_TUC = {
-  capNhat: "Monday, November 30, 2026 — evening edition",
+  capNhat: "Tuesday, December 1, 2026 — morning edition",
   nhom: [
     {
       id: "thi-truong-chinh-sach",
       ten: "📊 Vehicle Market & Policy",
       tin: [
+        {
+          tieuDe: "BYD brings China's price war to Europe: discounts of up to 50% in Germany as registrations more than double",
+          anh: ["https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1f/BYD_Seal_U_IAA_2023_1X7A0045.jpg/960px-BYD_Seal_U_IAA_2023_1X7A0045.jpg", "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0d/BYD_Seal%2C_IAA_Open_Space_2023%2C_Munich_%28P1120203%29.jpg/960px-BYD_Seal%2C_IAA_Open_Space_2023%2C_Munich_%28P1120203%29.jpg", "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/44/BYD_Dolphin_IAA_2023_1X7A0634.jpg/960px-BYD_Dolphin_IAA_2023_1X7A0634.jpg", "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9f/BYD_Dolphin_%28Global_version%29_IMG_9507.jpg/960px-BYD_Dolphin_%28Global_version%29_IMG_9507.jpg", "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a0/BYD_Tang_L_EV_IAA_2025_DSC_2306.jpg/960px-BYD_Tang_L_EV_IAA_2025_DSC_2306.jpg"],
+          baiViet: [
+            "## A Black Friday fire sale across ten models",
+            "BYD spent most of November turning the month into an ongoing fire sale in Germany, cutting prices on ten electric and plug-in hybrid models by up to 40% before government incentives — and by nearly half once the maximum state subsidy is counted. The entry-level Dolphin Surf Active, listed at €23,490, was discounted by €3,500 to €19,990, and buyers qualifying for the full €6,000 state grant could drive one away for €13,990 — a 40% reduction. The biggest cuts fell on the plug-in hybrid Seal 6 DM-i Touring: its Comfort trim carries a €19,500 BYD bonus off the €49,990 list price, taking it to €30,490 at signing and to €25,990 with the maximum €4,500 plug-in hybrid subsidy. The flagship Tang SUV dropped by €21,100 plus the €6,000 grant, from €75,000 to €47,900. BYD also listed 0% financing on some models, adding another lever in a market where interest rates remain high.",
+            "## The subsidy fine print matters",
+            "The headline discounts of almost 50% depend on buyers collecting the maximum state subsidy, which Germany's new EV grant — administered by the Federal Office for Economic Affairs and Export Control (BAFA) — reserves for private buyers with household incomes of €45,000 or less and at least two children. Buyers who do not qualify still get substantial cuts of 15% to 50% from BYD itself. The Black Weeks campaign ran from November 1 to November 28, and BYD's own documents show the same bonus amounts continuing under an E-Bonus scheme running from December 1 to December 31, so the aggressive pricing is not a one-weekend stunt. One social media post calling the cuts a declaration of war on the German auto industry went viral over the weekend — and the comparison with local rivals is stark: the discounted Seal 6 DM-i Touring at €25,990 undercuts a similarly sized Volkswagen Passat Business eHybrid, listed at €58,790 in Germany.",
+            "## Scale first, margin later",
+            "The price offensive comes from a position of momentum rather than weakness. BYD registered 322,818 vehicles in the EU, EFTA and the UK in the first ten months of 2026, up 132.7% on the same period last year, according to the European Automobile Manufacturers' Association — and its European market share more than doubled to 2.8% through October. The company is already preparing local production in Hungary and is reportedly in talks to acquire Ineos's plant in France, which would add around 140,000 units of annual capacity. For European incumbents, the message is that China's domestic price war has now fully arrived on their home turf: BYD is willing to trade margin for volume while its brand is still being built, and with local factories on the way, the pricing pressure is unlikely to be temporary."
+          ],
+          nguon: [
+            { ten: "InsideEVs", link: "https://insideevs.com/news/817276/byd-price-war-europe-50/" },
+            { ten: "Electrek", link: "https://electrek.co/2026/11/30/byd-turns-up-heat-black-friday-slashing-prices-nearly-50-heart-of-europe/?extended-comments=1" },
+            { ten: "Automotive News", link: "http://www.AutoNews.com/byd/ane-byd-price-cut-germany-1130/" }
+          ],
+          gio: "Morning, Dec 1"
+        },
         {
           tieuDe: "Volkswagen's China comeback gathers speed: a record 32,000 NEVs expected in November, nearly five times last year's volume",
           anh: ["https://thumb.wikimedia.org/wikipedia/commons/thumb/3/33/Volkswagen_ID.4_1X7A0360.jpg/960px-Volkswagen_ID.4_1X7A0360.jpg", "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1c/Volkswagen_ID.5_GTX_1X7A0318.jpg/960px-Volkswagen_ID.5_GTX_1X7A0318.jpg", "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0a/Volkswagen_ID._Buzz_1X7A6264.jpg/960px-Volkswagen_ID._Buzz_1X7A6264.jpg", "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/eb/Volkswagen_ID.7_Tourer_IMG_4198.jpg/960px-Volkswagen_ID.7_Tourer_IMG_4198.jpg", "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b5/Electric_vehicle_charging_stations_in_Stuttgart_1X7A6287.jpg/960px-Electric_vehicle_charging_stations_in_Stuttgart_1X7A6287.jpg"],
@@ -59,24 +77,6 @@ window.TIN_TUC = {
           ],
           gio: "Morning, Nov 30"
         },
-        {
-          tieuDe: "Eight of the world's ten best-selling EV brands are now Chinese: global NEV sales hit 5.79 million in Q3 as electrics take a record share",
-          anh: ["https://thumb.wikimedia.org/wikipedia/commons/thumb/3/34/BYD_Seal_IAA_2023_1X7A0026.jpg/960px-BYD_Seal_IAA_2023_1X7A0026.jpg", "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/48/Tesla_Model_Y_2025_at_Santana_Row_dllu_01.jpg/960px-Tesla_Model_Y_2025_at_Santana_Row_dllu_01.jpg", "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b7/BYD_Atto_3_1X7A6454.jpg/960px-BYD_Atto_3_1X7A6454.jpg", "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ed/Tesla_Model_3_%282023%29_1X7A1678.jpg/960px-Tesla_Model_3_%282023%29_1X7A1678.jpg", "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b5/Electric_vehicle_charging_stations_in_Stuttgart_1X7A6287.jpg/960px-Electric_vehicle_charging_stations_in_Stuttgart_1X7A6287.jpg"],
-          baiViet: [
-            "## A record quarter, led by pure electrics",
-            "Global sales of new energy vehicles — battery electrics, plug-in hybrids and fuel-cell vehicles — reached 5.79 million units in the third quarter of 2026, up 7.6% from a year earlier, according to market research firm TrendForce. The quarter belonged to pure battery electrics, which kept growing while plug-in hybrid demand weakened and conventional hybrids held steady. Counting hybrids as well, electrified vehicles of all kinds took 35.2% of global car sales in the quarter, a record for a single three-month period. TrendForce now forecasts 22.49 million NEVs sold worldwide in 2026, up 9.5% on the year — close to the International Energy Agency's outlook of 23 million electric cars, or about 28% of all new cars sold.",
-            "## BYD first, Tesla second, and a Chinese top ten",
-            "BYD kept its crown as the world's biggest battery-electric brand with a 15.5% share of the global BEV market in the third quarter, ahead of Tesla at 11.1%, while Leapmotor held third place at 6.1% on the back of new launches and growing export demand. The concentration is accelerating: the ten largest BEV brands together took 57.1% of the market, up from 52.5% in the second quarter. The most striking figure in the Seoul Economic Daily's reading of the data is the nationality of the winners — eight of the ten best-selling EV brands in the world are now Chinese, with only Tesla and Kia breaking the line-up. BYD's dominance extends to plug-in hybrids too, where it held a commanding 30.4% share, with Chinese brands occupying second through fourth place as well.",
-            "## The export engine reaches South Korea",
-            "The Chinese advance is no longer confined to the home market. In South Korea, 112,417 Chinese-made passenger EVs were newly registered in the first nine months of 2026, 2.2 times the 51,535 registered in the same period last year, according to the Korea Automobile Importers and Distributors Association. BYD alone registered 20,137 vehicles in Korea over the same period, up 578.7% year on year, as Chinese brands win on value for money in a market long dominated by Hyundai and Kia. The pattern repeats the story of BYD's October, when exports of 170,194 vehicles — up 103% on the year — did all of the company's growing. The question for 2027 is whether legacy carmakers in Europe, Japan and the United States can defend their home markets against a wave of Chinese electrics that is now arriving with scale, price and product range all at once."
-          ],
-          nguon: [
-            { ten: "TrendForce", link: "https://www.trendforce.com/presscenter/news/20261126-13324.html" },
-            { ten: "Seoul Economic Daily", link: "https://en.sedaily.com/business/2026/11/29/chinese-brands-take-8-of-top-10-spots-in-global-ev-sales" },
-            { ten: "GreentechLead", link: "https://greentechlead.com/electric-vehicle/global-ev-sales-rise-7-6-to-5-79-million-in-q3-2026-as-byd-leads-tesla-and-leapmotor-56809" }
-          ],
-          gio: "Afternoon, Nov 29"
-        },
 
 
 
@@ -89,6 +89,24 @@ window.TIN_TUC = {
       id: "cong-nghe-mau-moi",
       ten: "🔋 Technology & New Models",
       tin: [
+        {
+          tieuDe: "Euro 7 is live: EV batteries must now keep 80% of their capacity for five years — and drivers get a health readout",
+          anh: ["https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3d/Cologne_Germany_Electric-Car-Charging-Point-at-TUV-Rheinland-02.jpg/960px-Cologne_Germany_Electric-Car-Charging-Point-at-TUV-Rheinland-02.jpg", "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6b/Electric_Car_recharging.jpg/960px-Electric_Car_recharging.jpg", "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1a/Electric_car_charging_station_in_Begumpet%2C_Hyderabad.jpg/960px-Electric_car_charging_station_in_Begumpet%2C_Hyderabad.jpg", "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ea/Lithium-Ion_Battery_for_BMW_i3_-_Battery_Pack.JPG/960px-Lithium-Ion_Battery_for_BMW_i3_-_Battery_Pack.JPG", "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b8/Nissan_Leaf_battery_pack_DC_03_2011_1629.jpg/960px-Nissan_Leaf_battery_pack_DC_03_2011_1629.jpg"],
+          baiViet: [
+            "## The first durability floor for EV batteries",
+            "The Euro 7 emissions standard began applying to newly approved passenger cars and light vans in the European Union on November 29, and for the first time it sets minimum durability requirements for traction batteries. Batteries in electric cars and plug-in hybrids must retain at least 80% of their original certified usable energy after five years or 100,000 kilometres, whichever comes first, and at least 72% after eight years or 160,000 km. Light commercial vans get lower thresholds of 75% and 67% at the same ages and mileages. The rules apply to entirely new models first; cars approved before November 29 can generally stay on sale under the previous rules until November 29, 2027, when Euro 7 extends to all new registrations. Low-volume manufacturers have until July 1, 2030, and the standard reaches trucks and buses in May 2028 for new type approvals and May 2029 for all registrations. The UK has said it will adopt the standard on the same timetable.",
+            "## A battery health figure every driver can check",
+            "Euro 7 does more than set the thresholds — it forces transparency. Manufacturers must fit a standardised battery state-of-health monitor, and the EU calls the underlying figure the state of certified energy (SOCE): it must be available on an in-car display, buried no deeper than five screens in the infotainment. Every vehicle also gets a digital Environmental Vehicle Passport recording its emissions, consumption, electric range and battery durability, with the data to remain available for at least 20 years from production. For used-car buyers, that is the real change: instead of guessing how much life a second-hand EV's pack has left, they get a common, cross-brand measure — addressing one of the biggest sources of uncertainty in the second-hand market. The EU sets no minimum for range retention or for capacity beyond the eight-year mark, so a battery can legally fade further after year eight.",
+            "## Brakes and tyres join the exhaust pipe",
+            "Despite the name, Euro 7 leaves exhaust emission limits essentially where Euro 6 put them — member states weakened the European Commission's original 2022 proposal — and its most consequential changes instead fall on electrified vehicles and on pollution that has nothing to do with combustion. Brake particle emissions are capped at 3 mg/km (PM10) for pure electric vehicles and 7 mg/km for hybrids and fuel-cell vehicles, while tyre wear limits are expected to be phased in from 2028. Nothing changes for cars already on the road: Euro 7 does not apply retroactively, so existing owners need no upgrade. But for anyone buying a new EV in Europe from now on, the battery is no longer a black box — its minimum lifespan is written into law, and its health is a number the driver can read on the dashboard."
+          ],
+          nguon: [
+            { ten: "InsideEVs", link: "https://insideevs.com/news/817194/euro-7-standard-electric-vehicles/" },
+            { ten: "electrive", link: "https://www.electrive.com/2026/11/30/euro-7-rules-now-cover-ev-battery-durability-brake-and-tyre-wear/" },
+            { ten: "EVSHIFT", link: "https://www.evshift.com/547912/euro-7-takes-effect-with-first-ev-battery-durability-rules/" }
+          ],
+          gio: "Morning, Dec 1"
+        },
         {
           tieuDe: "BMW's iX4 is rolling off the line: 828 km of range and 400 kW charging as the coupe SUV heads for a March 2027 launch",
           anh: ["https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8e/BMW_iX3_NA5_IAA_2025_DSC_1684.jpg/960px-BMW_iX3_NA5_IAA_2025_DSC_1684.jpg", "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ed/BMW_iX3%2C_IAA_Summit_2025%2C_Munich_%2820250908-P1049823%29.jpg/960px-BMW_iX3%2C_IAA_Summit_2025%2C_Munich_%2820250908-P1049823%29.jpg", "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d4/BMW_i4_1X7A6838.jpg/960px-BMW_i4_1X7A6838.jpg", "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9b/BMW_i4_M50_1X7A7379.jpg/960px-BMW_i4_M50_1X7A7379.jpg", "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b5/Electric_vehicle_charging_stations_in_Stuttgart_1X7A6287.jpg/960px-Electric_vehicle_charging_stations_in_Stuttgart_1X7A6287.jpg"],
@@ -106,24 +124,6 @@ window.TIN_TUC = {
             { ten: "GlobalData", link: "https://www.globaldata.com/newsletter/details/bmw-starts-series-production-of-the-ix4_200227?newsletterdate=2026-11-25&hubspotcategory=gd-auto-prospects-daily&utm_source=website&utm_content=other_daily_news_articles&utm_medium=top_navigation&utm_campaign=type2_automotive" }
           ],
           gio: "Evening, Nov 30"
-        },
-        {
-          tieuDe: "BMW's longest-range electric car ever: the new i3 sedan promises 639 miles at Guangzhou, as China's biggest auto show goes two-thirds electric",
-          anh: ["https://thumb.wikimedia.org/wikipedia/commons/thumb/7/72/BMW_i3_und_Opel_Ampera_an_einer_Ladestation_in_Den_Burg.jpg/960px-BMW_i3_und_Opel_Ampera_an_einer_Ladestation_in_Den_Burg.jpg", "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3a/D%C3%BClmen%2C_Hausd%C3%BClmen%2C_Sandstra%C3%9Fe%2C_BMW_i3_--_2016_--_1748-54.jpg/960px-D%C3%BClmen%2C_Hausd%C3%BClmen%2C_Sandstra%C3%9Fe%2C_BMW_i3_--_2016_--_1748-54.jpg", "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/04/Nottuln%2C_Stevertal%2C_BMW_i3_--_2019_--_7518.jpg/960px-Nottuln%2C_Stevertal%2C_BMW_i3_--_2019_--_7518.jpg", "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/98/Nottuln%2C_Stevertal%2C_BMW_i3_--_2019_--_7520.jpg/960px-Nottuln%2C_Stevertal%2C_BMW_i3_--_2019_--_7520.jpg", "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/50/Xiaomi_SU7_For_Guangzhou_Auto_Show_2025.jpg/960px-Xiaomi_SU7_For_Guangzhou_Auto_Show_2025.jpg"],
-          baiViet: [
-            "## A 639-mile sedan on BMW's new electric platform",
-            "BMW launched its long-wheelbase i3 electric sedan at the Guangzhou Auto Show in China on 27 November, with a CLTC-rated range of up to 639 miles — about 1,028 kilometres — the longest range the company has ever claimed for an electric car. Deliveries are scheduled to begin in January 2027, with three versions at launch. The i3 is built on BMW's Neue Klasse electric platform and uses the company's sixth-generation eDrive system, the same hardware family as the new iX3. The entry 30L uses a 77 kWh lithium iron phosphate battery supplied by CATL, the mid-range 40L switches to an 86.9 kWh ternary lithium battery, also from CATL, rated at 498 miles, and the flagship 50L gets a 113.4 kWh ternary pack from EVE Energy that delivers the headline 639-mile figure.",
-            "## A show where electrics dominate the floor",
-            "The i3 arrived at a show that has itself gone mostly electric. The 2026 Guangzhou Auto Show opened on 27 November at the Canton Fair Complex and runs to 6 December, with 1,106 vehicles on display — 707 of them new-energy models, or 63.9% of the total, and 115 global debuts. BYD's third-generation Tang EV and the new BMW iX3 were priced just before the doors opened, on 24 and 25 November, while the show floor carried launches from Zeekr — the 2027 7X with a new 85 kWh battery slotted between its 75 and 103 kWh packs, up to 802 km on CLTC — and BYD's luxury arm Yangwang, whose Altior limousine claims 1,000 km of CLTC range and a 10 to 97 percent charge in nine minutes. Leapmotor's Lafa 5 hatchback, AITO's new M7 with Huawei's ADS 5 driver-assistance system, and Dongfeng's eπ EP7 sedan, offering up to 710 km and a battery-swap version, filled out a first day in which almost every headline car was a plug-in.",
-            "## Read the range figures with care",
-            "The numbers deserve one caveat that applies to every car in this report: CLTC is China's official test cycle and is considerably more generous than the EPA ratings used in the United States or the WLTP cycle used in Europe, so the same car would score materially lower on either of those scales. Even discounted for that, the direction is clear — battery sizes above 100 kWh, 800 and 900-volt architectures and sub-15-minute fast charging are moving from flagship experiments into family sedans and SUVs priced for the mainstream Chinese market. For European and American buyers, the Guangzhou launches are a preview of the hardware that will arrive in their showrooms over the next two years, at prices their domestic carmakers will struggle to match."
-          ],
-          nguon: [
-            { ten: "Interesting Engineering", link: "https://interestingengineering.com/transportation/bmw-rolls-out-a-new-i3-sedan-in-china" },
-            { ten: "Gasgoo", link: "https://autonews.gasgoo.com/articles/news/a-complete-guide-to-key-new-models-at-the-2026-guangzhou-auto-show-launches-pre-sales-and-debuts-2126558824345305089" },
-            { ten: "Electric Future", link: "https://electricfuture.org/2026/11/28/guangzhou-auto-show-2026-evs/" }
-          ],
-          gio: "Morning, Nov 30"
         },
 
 
