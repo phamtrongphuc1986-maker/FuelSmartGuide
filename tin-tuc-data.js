@@ -17,12 +17,30 @@
 // turns those lines into H2 subheadings. Articles missing anh still
 // render (placeholder cover), but new articles must not omit it.
 window.TIN_TUC = {
-  capNhat: "Monday, November 30, 2026 — morning edition",
+  capNhat: "Monday, November 30, 2026 — evening edition",
   nhom: [
     {
       id: "thi-truong-chinh-sach",
       ten: "📊 Vehicle Market & Policy",
       tin: [
+        {
+          tieuDe: "Volkswagen's China comeback gathers speed: a record 32,000 NEVs expected in November, nearly five times last year's volume",
+          anh: ["https://thumb.wikimedia.org/wikipedia/commons/thumb/3/33/Volkswagen_ID.4_1X7A0360.jpg/960px-Volkswagen_ID.4_1X7A0360.jpg", "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1c/Volkswagen_ID.5_GTX_1X7A0318.jpg/960px-Volkswagen_ID.5_GTX_1X7A0318.jpg", "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0a/Volkswagen_ID._Buzz_1X7A6264.jpg/960px-Volkswagen_ID._Buzz_1X7A6264.jpg", "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/eb/Volkswagen_ID.7_Tourer_IMG_4198.jpg/960px-Volkswagen_ID.7_Tourer_IMG_4198.jpg", "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b5/Electric_vehicle_charging_stations_in_Stuttgart_1X7A6287.jpg/960px-Electric_vehicle_charging_stations_in_Stuttgart_1X7A6287.jpg"],
+          baiViet: [
+            "## A second straight record month",
+            "Volkswagen expects to deliver a record 32,000 new energy vehicles in China in November 2026, its chief executive for the Volkswagen brand in China, Robert Cisek, said on 27 November at the opening of the Guangzhou Auto Show. That would be a 365% increase on a year earlier and a second consecutive monthly record, after October deliveries of more than 28,000 NEVs — up 346.9% year on year — lifted the brand from 30th into the top 15 among new energy brands in China. The figure is Volkswagen's own forecast, and full-month industry retail data has not yet been published, but the direction is unmistakable: a brand the industry had written off in China's electric race is suddenly growing faster than almost anyone else in the market.",
+            "## Three new models are doing the heavy lifting",
+            "The surge is concentrated in three freshly launched models built through Volkswagen's three Chinese joint ventures. FAW-Volkswagen's ID. AURA T6 electric SUV delivered more than 12,000 units in October, topping China's mid-size new energy SUV segment, and cumulative orders have passed 53,000 this year — about two-thirds of buyers are new to the brand. SAIC Volkswagen's ID. ERA 5S plug-in hybrid sedan delivered 7,100 units in October, while its ID. ERA 8X range-extender SUV, launched on 12 October, passed 15,000 orders and reached its 10,000th delivery on 26 November, just 45 days after going on sale. The ID. ERA 5X compact electric SUV, launched on 12 November at 99,900 yuan (about $13,900), gathered more than 10,000 orders within two weeks. Volkswagen has launched 12 new energy models in China this year and is showing 14 electrified vehicles at Guangzhou, its largest electric line-up at any auto show.",
+            "## The target: China's top ten by 2027",
+            "Cisek used the Guangzhou stage to set a bolder ambition: Volkswagen aims to rank among China's ten best-selling NEV brands by 2027, when new energy models are scheduled to make up more than half of its Chinese line-up, rising to over 75% electrified sales by 2030. The new models run on China-developed hardware — the CMP platform and CEA electronic architecture, co-developed with XPeng — and the ID. AURA L5 sedan arriving in December will be among the first cars on Volkswagen's in-house VEGA technology set, which will underpin six launches over the next 18 months. The context is sobering, though: the wider Chinese market slowed in November, with retail sales down 13% between 1 and 22 November, and at 32,000 units Volkswagen still sits far behind BYD and Tesla in absolute volume. The question for 2027 is whether two record months are the start of a real comeback — or a spike built on launch-year demand."
+          ],
+          nguon: [
+            { ten: "CarNewsChina", link: "https://carnewschina.com/2026/11/27/vw-china-ceo-we-expect-to-deliver-a-record-breaking-32000-electric-cars-in-november-reach-top-10-nev-brands-by-2027/" },
+            { ten: "RetailNews Asia", link: "https://retailnews.asia/volkswagen-targets-record-32000-china-nev-deliveries" },
+            { ten: "GlobalChinaEV", link: "https://www.globalchinaev.com/post/volkswagen-eyes-a-record-32000-china-nev-deliveries-in-november-up-from-28000" }
+          ],
+          gio: "Evening, Nov 30"
+        },
         {
           tieuDe: "Electrics pass petrol and diesel combined in the EU: BEVs hit 29.8% in October as Chinese brands take 14.8% of the market",
           anh: ["https://thumb.wikimedia.org/wikipedia/commons/thumb/3/34/BYD_Seal_IAA_2023_1X7A0026.jpg/960px-BYD_Seal_IAA_2023_1X7A0026.jpg", "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/48/Tesla_Model_Y_2025_at_Santana_Row_dllu_01.jpg/960px-Tesla_Model_Y_2025_at_Santana_Row_dllu_01.jpg", "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b7/BYD_Atto_3_1X7A6454.jpg/960px-BYD_Atto_3_1X7A6454.jpg", "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ed/Tesla_Model_3_%282023%29_1X7A1678.jpg/960px-Tesla_Model_3_%282023%29_1X7A1678.jpg", "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b5/Electric_vehicle_charging_stations_in_Stuttgart_1X7A6287.jpg/960px-Electric_vehicle_charging_stations_in_Stuttgart_1X7A6287.jpg"],
@@ -59,24 +77,6 @@ window.TIN_TUC = {
           ],
           gio: "Afternoon, Nov 29"
         },
-        {
-          tieuDe: "BYD sold more EVs in one month than the US did all quarter: 305,743 battery electrics in October as exports do the heavy lifting",
-          anh: ["https://thumb.wikimedia.org/wikipedia/commons/thumb/3/34/BYD_Seal_IAA_2023_1X7A0026.jpg/960px-BYD_Seal_IAA_2023_1X7A0026.jpg", "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/ff/BYD_Seal_IAA_2023_1X7A0371.jpg/960px-BYD_Seal_IAA_2023_1X7A0371.jpg", "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b7/BYD_Atto_3_1X7A6454.jpg/960px-BYD_Atto_3_1X7A6454.jpg", "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/10/BYD_Atto_3_1X7A6494.jpg/960px-BYD_Atto_3_1X7A6494.jpg", "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1f/BYD_Seal_U_IAA_2023_1X7A0045.jpg/960px-BYD_Seal_U_IAA_2023_1X7A0045.jpg"],
-          baiViet: [
-            "## A record month built abroad",
-            "BYD sold 490,168 new energy vehicles in October 2026, up 11% from a year earlier and the company's best month of the year — its sixth consecutive month of growth. The engine was pure battery power: BYD delivered a record 305,743 battery-electric passenger cars, up 37.4% year on year, the first time the company has crossed 300,000 fully electric cars in a single month and its third straight monthly record for electrics. Plug-in hybrids moved the other way, falling 17.2% to 177,382 units, so electrics made up 63% of BYD's passenger-car sales in October, against 51% a year earlier. Through the first ten months of the year BYD has sold 3,621,744 new energy vehicles, still 2.2% behind the same period of 2025 — but the gap has narrowed from almost 4% after nine months.",
-            "## Exports, not the home market, are the growth story",
-            "The headline growth came entirely from outside China. BYD exported 170,194 vehicles in October, up 102.8% from a year earlier — about 35% of everything it sold in the month — while domestic sales fell 10.6% to 319,974 amid the price war raging in its home market. Overseas shipments for January to October reached 1,513,154 units, up 93.8% and already past the 1.5 million annual export target BYD set for itself. The comparison that travelled furthest came from Electrek: BYD sold more battery-electric cars in October alone than the entire United States managed in the whole third quarter. And the mix keeps tilting electric — battery cars were 63% of BYD's passenger sales in October, against 51% a year earlier — as the company pushes into Europe, South-East Asia and Central and South America.",
-            "## The road to two million",
-            "The open question is whether BYD can keep the export engine running fast enough to hit the target its management has now set: close to 2 million vehicles shipped overseas in 2026. Getting there would need exports of about 243,000 vehicles a month in November and December, against 170,194 in October — and October's export figure actually slipped 5.8% from September, the second monthly fall in a row, after a record 189,466 in August. The third consecutive monthly record for battery electrics shows the product side is healthy; the constraint is logistics, tariffs and how fast new markets can absorb the cars. If the pace holds, BYD ends 2026 as a company that sells more cars abroad than many legacy carmakers sell in total — and the centre of gravity of the global EV industry shifts a little further from Detroit and Wolfsburg towards Shenzhen."
-          ],
-          nguon: [
-            { ten: "Electrek", link: "https://electrek.co/2026/11/02/byd-sold-more-evs-last-month-than-the-us-did-all-quarter/" },
-            { ten: "electrive", link: "https://www.electrive.com/2026/11/02/byd-achieves-over-300000-bev-sales-in-a-single-month-for-the-first-time/" },
-            { ten: "EV Magazine", link: "https://www.evmagazine.eu/byd-october-2026-bev-sales-pass-300000-month-first-time" }
-          ],
-          gio: "Morning, Nov 29"
-        },
 
 
 
@@ -89,6 +89,24 @@ window.TIN_TUC = {
       id: "cong-nghe-mau-moi",
       ten: "🔋 Technology & New Models",
       tin: [
+        {
+          tieuDe: "BMW's iX4 is rolling off the line: 828 km of range and 400 kW charging as the coupe SUV heads for a March 2027 launch",
+          anh: ["https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8e/BMW_iX3_NA5_IAA_2025_DSC_1684.jpg/960px-BMW_iX3_NA5_IAA_2025_DSC_1684.jpg", "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ed/BMW_iX3%2C_IAA_Summit_2025%2C_Munich_%2820250908-P1049823%29.jpg/960px-BMW_iX3%2C_IAA_Summit_2025%2C_Munich_%2820250908-P1049823%29.jpg", "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d4/BMW_i4_1X7A6838.jpg/960px-BMW_i4_1X7A6838.jpg", "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9b/BMW_i4_M50_1X7A7379.jpg/960px-BMW_i4_M50_1X7A7379.jpg", "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b5/Electric_vehicle_charging_stations_in_Stuttgart_1X7A6287.jpg/960px-Electric_vehicle_charging_stations_in_Stuttgart_1X7A6287.jpg"],
+          baiViet: [
+            "## Series production starts in Debrecen",
+            "BMW Group Plant Debrecen in Hungary has started series production of the all-electric BMW iX4, the company announced in late November. The coupe-styled SUV is the second Neue Klasse model built at the plant after the iX3, which reached its 50,000th unit before the site moved to round-the-clock, three-shift production in September. Remarkably, Debrecen began building an entirely new model less than two months after introducing the 24-hour schedule — a sign of how fast BMW is ramping output to meet demand that has run ahead of its own forecasts. The plant, with more than 5,000 employees, is now the production hub for BMW's next generation of fully electric vehicles.",
+            "## 828 km of range, 387 km in ten minutes",
+            "The iX4 will reach dealers in March 2027 in two all-wheel-drive versions, with a third to follow. The iX4 50 xDrive offers up to 828 kilometres of WLTP range — about 514 miles, or an estimated 428 miles on the US EPA cycle — while the iX4 40 xDrive is rated at up to 638 km. Built on sixth-generation BMW eDrive technology with cylindrical battery cells and an 800-volt system, the 50 xDrive accepts up to 400 kW of DC fast charging, adding enough energy for up to 387 km of range in just ten minutes, with a 10–80% charge taking about 21 minutes. The 50 xDrive produces 468 hp and sprints from 0 to 60 mph in 4.7 seconds, and a range-topping M60 xDrive with up to 777 km of WLTP range will join the line-up shortly after launch. Pricing starts at €70,900 in Europe and $66,300 in the United States.",
+            "## Neue Klasse is now BMW's electric core",
+            "Inside, the iX4 carries the Neue Klasse cabin treatment: a 17.9-inch infotainment screen and BMW's Panoramic Vision, a 42-inch display spanning the base of the windshield. The iX4 is the third Neue Klasse model overall after the iX3 and the new i3 sedan, and its production start caps a year in which BMW's electric line-up has shifted decisively toward the new platform. The challenge now is commercial: the iX4 enters a premium electric SUV segment where Chinese rivals are cutting prices aggressively and Tesla is discounting, and its €70,900 starting price sits well above the volume end of the market. Whether the combination of 828 km of range and 400 kW charging is enough to pull buyers from cheaper competitors will be decided in showrooms from March."
+          ],
+          nguon: [
+            { ten: "Electrek", link: "https://electrek.co/2026/11/23/bmws-ix4-promises-428-miles-range-and-ultra-fast-charging/" },
+            { ten: "electrive", link: "https://www.electrive.com/2026/11/23/bmw-ix4-rolls-off-production-line-alongside-ix3-in-debrecen/" },
+            { ten: "GlobalData", link: "https://www.globaldata.com/newsletter/details/bmw-starts-series-production-of-the-ix4_200227?newsletterdate=2026-11-25&hubspotcategory=gd-auto-prospects-daily&utm_source=website&utm_content=other_daily_news_articles&utm_medium=top_navigation&utm_campaign=type2_automotive" }
+          ],
+          gio: "Evening, Nov 30"
+        },
         {
           tieuDe: "BMW's longest-range electric car ever: the new i3 sedan promises 639 miles at Guangzhou, as China's biggest auto show goes two-thirds electric",
           anh: ["https://thumb.wikimedia.org/wikipedia/commons/thumb/7/72/BMW_i3_und_Opel_Ampera_an_einer_Ladestation_in_Den_Burg.jpg/960px-BMW_i3_und_Opel_Ampera_an_einer_Ladestation_in_Den_Burg.jpg", "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3a/D%C3%BClmen%2C_Hausd%C3%BClmen%2C_Sandstra%C3%9Fe%2C_BMW_i3_--_2016_--_1748-54.jpg/960px-D%C3%BClmen%2C_Hausd%C3%BClmen%2C_Sandstra%C3%9Fe%2C_BMW_i3_--_2016_--_1748-54.jpg", "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/04/Nottuln%2C_Stevertal%2C_BMW_i3_--_2019_--_7518.jpg/960px-Nottuln%2C_Stevertal%2C_BMW_i3_--_2019_--_7518.jpg", "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/98/Nottuln%2C_Stevertal%2C_BMW_i3_--_2019_--_7520.jpg/960px-Nottuln%2C_Stevertal%2C_BMW_i3_--_2019_--_7520.jpg", "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/50/Xiaomi_SU7_For_Guangzhou_Auto_Show_2025.jpg/960px-Xiaomi_SU7_For_Guangzhou_Auto_Show_2025.jpg"],
@@ -106,24 +124,6 @@ window.TIN_TUC = {
             { ten: "Electric Future", link: "https://electricfuture.org/2026/11/28/guangzhou-auto-show-2026-evs/" }
           ],
           gio: "Morning, Nov 30"
-        },
-        {
-          tieuDe: "The first 1,000-volt family SUV is here: Dongfeng and Huawei's Epicland X9 EV charges 10–80% in 14 minutes and matches its petrol-twin price",
-          anh: ["https://thumb.wikimedia.org/wikipedia/commons/thumb/9/91/Aito_M9_001.jpg/960px-Aito_M9_001.jpg", "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d7/Aito_M9_003.jpg/960px-Aito_M9_003.jpg", "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9d/Aito_M9_004.jpg/960px-Aito_M9_004.jpg", "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3f/Aito_M9_006.jpg/960px-Aito_M9_006.jpg", "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ee/Aito_M9_007.jpg/960px-Aito_M9_007.jpg"],
-          baiViet: [
-            "## A 1,000-volt platform, priced like the range-extender",
-            "Dongfeng and Huawei's Epicland brand launched the all-electric X9 at the Guangzhou auto show on November 27, and the headline is the price: the six-seat SUV costs exactly the same as its range-extender twin. The rear-wheel-drive X9 EV Max+ opened at a limited-time 279,800 yuan (about $41,710), with the all-wheel-drive Ultra+ at 319,800 yuan (about $47,680). For the same money, the EV trades the range extender's engine for a much larger battery — a 102 kWh CATL lithium iron phosphate pack, good for 705 km of CLTC range in rear-drive form and 650 km in the dual-motor version. The range-extender X9, by comparison, carries a 74.29 kWh battery with up to 465 km of electric range and 1,570 km combined. It is the first time a Chinese brand has offered a pure electric flagship at exact price parity with its own range-extended sibling.",
-            "## Charging 25% faster than an 800-volt car",
-            "The technology underneath is what Epicland calls Tianqing Zhidian, a full-domain 1,000-volt platform that makes the X9 the first 1,000-volt car to use Huawei's Qiankun technology. On a 600-amp ultra-fast charger the battery goes from 10% to 70% in as little as 11 minutes 28 seconds, and from 10% to 80% in 14 minutes — about 25% faster than a typical 800-volt car, according to the company. A boost module reuses the motor windings so the car can also charge at older 500-volt and 750-volt stations, a practical concession while 1,000-volt chargers remain scarce. The powertrain is equally new: the world's first mass-produced 1,000-volt coaxial electric drive, lining up motor, reducer and output shaft on one axis, with a self-developed 1,500-volt silicon carbide module rated to withstand 1,900 volts and 94.03% efficiency on the CLTC cycle. The rear-drive car uses a single 300 kW motor (402 hp); the Ultra+ adds a 150 kW front motor for 450 kW (603 hp) combined, reaching 100 km/h in 4.8 seconds.",
-            "## Four lidars and Huawei's full driver-assistance stack",
-            "Every version carries four lidars, including an 896-line main unit, plus Huawei's Qiankun ADS 5 driver assistance, dual-chamber air suspension and Huawei's Chitu digital chassis platform — with a 14-degree dual-way rear-wheel steering system for manoeuvrability in a car of this size. The launch caps a fast start for the brand: the range-extender X9 took 9,157 firm orders in its first 24 hours after the September launch, and mass deliveries began on October 18. Epicland says more is coming — a battery-swap version built with Huawei Qiankun and CATL, which would make it the first Qiankun partner to offer range-extender, electric and swap versions of the same model. The X9 is sold only in China so far, with no export dates announced, but the 1,000-volt benchmark it sets will be watched closely in Europe: if a family SUV can charge in 14 minutes at the price of its own hybrid twin, the argument for the range extender starts to look thin."
-          ],
-          nguon: [
-            { ten: "Gasgoo", link: "https://autonews.gasgoo.com/articles/news/epicland-launches-x9-ev-limited-time-price-starts-at-279800-yuan-2126541602755375104" },
-            { ten: "CarNewsChina", link: "https://carnewschina.com/2026/11/27/dongfengs-epicland-x9-bev-version-launched-in-china-102-kwh-lfp-battery-starting-at-41800-usd/" },
-            { ten: "GlobalChinaEV", link: "https://www.globalchinaev.com/post/epicland-x9-ev-launches-at-its-range-extender-twins-279800-cny-on-1000v" }
-          ],
-          gio: "Afternoon, Nov 29"
         },
 
 
