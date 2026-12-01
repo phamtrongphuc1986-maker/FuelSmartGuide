@@ -17,12 +17,29 @@
 // turns those lines into H2 subheadings. Articles missing anh still
 // render (placeholder cover), but new articles must not omit it.
 window.TIN_TUC = {
-  capNhat: "Tuesday, December 1, 2026 — morning edition",
+  capNhat: "Tuesday, December 1, 2026 — evening edition",
   nhom: [
     {
       id: "thi-truong-chinh-sach",
       ten: "📊 Vehicle Market & Policy",
       tin: [
+        {
+          tieuDe: "VinFast buys Mercedes-Benz and Nissan's Mexico plant for $370 million in a Latin America push",
+          anh: ["https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3b/Vinfast_VF8.jpg/960px-Vinfast_VF8.jpg", "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cc/VinFast_VF9_at_Hillsdale.jpg/960px-VinFast_VF9_at_Hillsdale.jpg", "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b0/2024_VinFast_VF9%2C_front_left%2C_06-11-2024.jpg/960px-2024_VinFast_VF9%2C_front_left%2C_06-11-2024.jpg", "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c2/Nissan_Motor_Tochigi_Plant_aerial_shot.jpg/960px-Nissan_Motor_Tochigi_Plant_aerial_shot.jpg", "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/33/Vinfast_VF8_3.jpg/960px-Vinfast_VF8_3.jpg"],
+          baiViet: [
+            "## A $370 million shortcut into the Americas",
+            "Vietnamese electric-vehicle maker VinFast said on Monday it had agreed to buy a Mexican manufacturing plant jointly owned by Mercedes-Benz and Nissan for about $370 million, giving it a production base beyond Asia for the first time. VinFast and its Mexican subsidiary signed a stock purchase agreement to acquire all shares in Cooperation Manufacturing Plant Aguascalientes (COMPAS), which owns the facility in the central Mexican state of Aguascalientes. The deal is expected to close in the first quarter of 2027, subject to customary closing conditions and regulatory approvals, including clearance from Mexico's antitrust authority. VinFast plans to fund the acquisition with a $345 million loan facility plus available cash. The plant, established in 2015 through the Nissan–Mercedes-Benz joint venture, has a maximum design capacity of 200,000 vehicles a year and has historically produced vehicles for both brands.",
+            "## Beating BYD and Geely to the plant",
+            "The factory had drawn interest from several Asian automakers hunting for a manufacturing foothold in North America. Reuters reported in February that VinFast and Chinese rivals BYD and Geely were among the bidders for the Mexican plant, and Nikkei Asia framed the sale as a move that keeps the facility out of Chinese hands. VinFast delivered 211,242 EVs globally in the first nine months of 2026, up 91% year on year, though its home market of Vietnam still accounted for 84% of total deliveries. In April the Nasdaq-listed automaker set a full-year target of at least 300,000 vehicle deliveries this year, including around 200,000 in Vietnam. The expansion comes while the company is still deeply loss-making: VinFast posted revenue of $2.1 billion and a net loss of $2.07 billion from continuing operations in the first half of 2026.",
+            "## An asset-light pivot with a US factory on hold",
+            "The Mexico deal fits a broader shift in how VinFast grows. In June 2026 the company completed the divestment of its Vietnamese manufacturing business in a deal valued at approximately $530 million, moving towards an asset-light operating model designed to reduce future capital expenditure — and its planned US factory has stalled. Buying an existing plant instead of building one from scratch gives VinFast immediate capacity in the Americas without another greenfield bill, but the hard work starts after closing: winning Mexican regulatory clearance, choosing a model line-up for Latin American buyers, and building the dealer and service network that the brand still lacks outside Vietnam. For Mercedes-Benz and Nissan, the exit closes the book on a joint venture that no longer fits either company's plans — and hands a fast-growing, cash-hungry rival a ready-made gateway to the region."
+          ],
+          nguon: [
+            { ten: "Reuters", link: "https://www.reuters.com/business/autos-transportation/vinfast-gains-mexican-foothold-with-370-million-plant-deal-latin-america-push-2026-11-30/" },
+            { ten: "The Business Times", link: "https://www.businesstimes.com.sg/international/asean/vietnams-vinfast-buy-mercedes-benz-and-nissans-mexico-plant-us370-million?ref=home-top-stories-1" }
+          ],
+          gio: "Evening, Dec 1"
+        },
         {
           tieuDe: "BYD brings China's price war to Europe: discounts of up to 50% in Germany as registrations more than double",
           anh: ["https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1f/BYD_Seal_U_IAA_2023_1X7A0045.jpg/960px-BYD_Seal_U_IAA_2023_1X7A0045.jpg", "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0d/BYD_Seal%2C_IAA_Open_Space_2023%2C_Munich_%28P1120203%29.jpg/960px-BYD_Seal%2C_IAA_Open_Space_2023%2C_Munich_%28P1120203%29.jpg", "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/44/BYD_Dolphin_IAA_2023_1X7A0634.jpg/960px-BYD_Dolphin_IAA_2023_1X7A0634.jpg", "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9f/BYD_Dolphin_%28Global_version%29_IMG_9507.jpg/960px-BYD_Dolphin_%28Global_version%29_IMG_9507.jpg", "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a0/BYD_Tang_L_EV_IAA_2025_DSC_2306.jpg/960px-BYD_Tang_L_EV_IAA_2025_DSC_2306.jpg"],
@@ -59,24 +76,6 @@ window.TIN_TUC = {
           ],
           gio: "Evening, Nov 30"
         },
-        {
-          tieuDe: "Electrics pass petrol and diesel combined in the EU: BEVs hit 29.8% in October as Chinese brands take 14.8% of the market",
-          anh: ["https://thumb.wikimedia.org/wikipedia/commons/thumb/3/34/BYD_Seal_IAA_2023_1X7A0026.jpg/960px-BYD_Seal_IAA_2023_1X7A0026.jpg", "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/48/Tesla_Model_Y_2025_at_Santana_Row_dllu_01.jpg/960px-Tesla_Model_Y_2025_at_Santana_Row_dllu_01.jpg", "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b7/BYD_Atto_3_1X7A6454.jpg/960px-BYD_Atto_3_1X7A6454.jpg", "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ed/Tesla_Model_3_%282023%29_1X7A1678.jpg/960px-Tesla_Model_3_%282023%29_1X7A1678.jpg", "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b5/Electric_vehicle_charging_stations_in_Stuttgart_1X7A6287.jpg/960px-Electric_vehicle_charging_stations_in_Stuttgart_1X7A6287.jpg"],
-          baiViet: [
-            "## A milestone month for battery power",
-            "Battery-electric cars took 29.8% of new-car registrations in the European Union in October 2026, up from 18.9% a year earlier, according to data published by the European Automobile Manufacturers' Association (ACEA) on 24 November. Pure electrics registered 279,799 cars in the EU, up 61.4% year on year, and across the wider EU, EFTA and UK region volumes rose 56.1% to 352,026. Counting hybrids as well, electrified vehicles of every kind took a record 75.5% of the wider region's market — the highest share anywhere in the world, including China. Petrol registrations fell 28.3% and diesel 30.2%, leaving the two fuels combined with just 21.8% of the market. Total registrations in the EU rose 2.6% to 939,447, and 1.13 million across the EU, EFTA and the UK, up 3.4%.",
-            "## The growth is flowing to Chinese brands — and to Tesla",
-            "The most striking feature of the October figures is who is winning the electric surge. Six Chinese carmakers — Chery, BYD, Geely, SAIC, Leapmotor and Xpeng — lifted their combined share of the EU, EFTA and UK market to 14.8%, up from 9% a year earlier. Leapmotor registrations rose 246.4%, Xpeng 165.3% and Chery 150.8%. Within the EU alone, BYD registered 30,974 cars, up 128.1%, more than doubling its year-to-date share to 2.5%. Tesla, recovering from a collapse in 2025, also grew sharply: EU registrations rose 83.5% to 10,166 units, with national gains of 248% in Sweden, 271% in Spain and 131% in Norway. Over the first ten months of 2026, battery electrics reached 2.21 million registrations in the EU, a 23.4% share against 16.4% a year earlier.",
-            "## Europe's legacy makers are losing ground at home",
-            "The electric boom is not lifting all carmakers equally. Across the EU, EFTA and the UK, Volkswagen registrations fell 7.6% in October, Renault 9.8% and Stellantis 8%, cutting the three groups' combined share to 47.2% from 53.2% a year earlier. In Norway, Chinese brands captured a record 22.5% of new-car registrations, and in Denmark and Italy Tesla's share trailed BYD, Leapmotor and MG. The ACEA data lands as EU lawmakers weigh a looser 2035 target for ending combustion-engine sales, a debate that now runs against a market reality: in Europe's biggest markets, buyers are already choosing electric faster than the rules require. The question for 2027 is whether the legacy groups can defend their home turf with new electric models, or whether the next wave of growth belongs to the challengers."
-          ],
-          nguon: [
-            { ten: "Europe Says", link: "https://www.europesays.com/europe/189375/" },
-            { ten: "Finway", link: "https://finway.com.ua/en/chinese-brands-and-tesla-boost/" },
-            { ten: "Auto Journal Africa", link: "https://autojournal.africa/tesla-registrations-surge-across-europe-as-chinese-electric-carmakers-gain-ground/" }
-          ],
-          gio: "Morning, Nov 30"
-        },
 
 
 
@@ -89,6 +88,24 @@ window.TIN_TUC = {
       id: "cong-nghe-mau-moi",
       ten: "🔋 Technology & New Models",
       tin: [
+        {
+          tieuDe: "Chinese EVs flood Bangkok's Motor Expo in a race to beat Thailand's 35% import tax",
+          anh: ["https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b7/BYD_Atto_3_1X7A6454.jpg/960px-BYD_Atto_3_1X7A6454.jpg", "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/32/Geely_Galaxy_E5_001.jpg/960px-Geely_Galaxy_E5_001.jpg", "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4c/Bangkok_International_Motor_Show_2019.JPG/960px-Bangkok_International_Motor_Show_2019.JPG", "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1f/BYD_Seal_U_IAA_2023_1X7A0045.jpg/960px-BYD_Seal_U_IAA_2023_1X7A0045.jpg", "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6b/Electric_Car_recharging.jpg/960px-Electric_Car_recharging.jpg"],
+          baiViet: [
+            "## A year-end rush before the tax clock runs out",
+            "Chinese electric-vehicle makers are stepping up shipments to Thailand and pushing low-priced models as they race to beat a sharp increase in taxes on imported EVs that takes effect in January. At the 43rd Thailand International Motor Expo, running from this week until December 13, Chinese brands are putting competitively priced EVs front and centre. The annual year-end show brings together 46 vehicle brands from eight countries and 14 motorcycle brands from seven countries, with automakers unveiling new models and competing for buyers with promotions. The price tags tell the story: Geely's EX2 subcompact EV is priced at 429,900 baht (about $14,700), BYD's Atto 3 Premium costs 459,900 baht, and Leapmotor Thailand is offering its B03X compact EV for 499,000 baht. Wuling Thailand has imported around 300 of its Mini EV compact models for sale during the show.",
+            "## The 35% wall coming on January 1",
+            "Thailand's cabinet approved the tax package on November 3: the excise tax on fully imported battery EVs will rise to 35% from the current 10% on January 1, 2027, while the rate for imported range-extended EVs climbs from 15% to 35%. The move is designed to push automakers from importing finished vehicles to producing them locally. The looming increase is already reshaping trade flows — more than 100,000 EVs are expected to be imported in November and December, mostly from China, according to the Federation of Thai Industries' automotive club. Thailand's imports of electric passenger cars surged 138% from a year earlier to $421 million in September alone, and in the first nine months of 2026 imports reached $2.37 billion, 96% of them from China. EVs made in Thailand will still pay only 2%, and local-content rules are set to tighten in about three years, requiring roughly 40% of a vehicle's value to come from parts actually made in the country.",
+            "## Build locally or pay up",
+            "The tax is already sorting winners from laggards. BYD and Great Wall Motor already run Thai factories, Geely has imported around 20,000 EVs from China and delivered them to Thai customers so far this year, and XPeng's local distributor Millennium Group is studying a factory with the Chinese automaker — while Leapmotor plans to start production in Thailand in 2027. Several Chinese carmakers that already assemble vehicles in Thailand even support the higher tax, since it shields their local investment. The brands likely to be hit hardest are those with no plans to build in Thailand — The Nation named Tesla, Volvo, Porsche and Audi. Bangkok wants locally made cars to account for 70% of supply within two years, more than double their share in the first nine months of 2026, and industry officials expect annual EV sales of about 200,000 vehicles in 2026, running at roughly double last year's monthly pace. Last year's Motor Expo set a record of more than 70,000 bookings — and with a tax deadline hanging over every deal, this year's show could beat it."
+          ],
+          nguon: [
+            { ten: "Nikkei Asia", link: "https://asia.nikkei.com/business/automobiles/bangkok-auto-show-draws-ev-makers-seeking-pre-tax-hike-sales-boost" },
+            { ten: "Bangkok Post", link: "https://www.bangkokpost.com/business/motoring/3347899/thailand-approves-steep-tax-hikes-on-imported-evs" },
+            { ten: "The Edge Singapore", link: "https://www.theedgesingapore.com/news/asean/thailand-ev-tax-gets-carmakers-weighing-more-local-production" }
+          ],
+          gio: "Evening, Dec 1"
+        },
         {
           tieuDe: "Euro 7 is live: EV batteries must now keep 80% of their capacity for five years — and drivers get a health readout",
           anh: ["https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3d/Cologne_Germany_Electric-Car-Charging-Point-at-TUV-Rheinland-02.jpg/960px-Cologne_Germany_Electric-Car-Charging-Point-at-TUV-Rheinland-02.jpg", "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6b/Electric_Car_recharging.jpg/960px-Electric_Car_recharging.jpg", "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1a/Electric_car_charging_station_in_Begumpet%2C_Hyderabad.jpg/960px-Electric_car_charging_station_in_Begumpet%2C_Hyderabad.jpg", "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ea/Lithium-Ion_Battery_for_BMW_i3_-_Battery_Pack.JPG/960px-Lithium-Ion_Battery_for_BMW_i3_-_Battery_Pack.JPG", "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b8/Nissan_Leaf_battery_pack_DC_03_2011_1629.jpg/960px-Nissan_Leaf_battery_pack_DC_03_2011_1629.jpg"],
@@ -106,24 +123,6 @@ window.TIN_TUC = {
             { ten: "EVSHIFT", link: "https://www.evshift.com/547912/euro-7-takes-effect-with-first-ev-battery-durability-rules/" }
           ],
           gio: "Morning, Dec 1"
-        },
-        {
-          tieuDe: "BMW's iX4 is rolling off the line: 828 km of range and 400 kW charging as the coupe SUV heads for a March 2027 launch",
-          anh: ["https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8e/BMW_iX3_NA5_IAA_2025_DSC_1684.jpg/960px-BMW_iX3_NA5_IAA_2025_DSC_1684.jpg", "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ed/BMW_iX3%2C_IAA_Summit_2025%2C_Munich_%2820250908-P1049823%29.jpg/960px-BMW_iX3%2C_IAA_Summit_2025%2C_Munich_%2820250908-P1049823%29.jpg", "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d4/BMW_i4_1X7A6838.jpg/960px-BMW_i4_1X7A6838.jpg", "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9b/BMW_i4_M50_1X7A7379.jpg/960px-BMW_i4_M50_1X7A7379.jpg", "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b5/Electric_vehicle_charging_stations_in_Stuttgart_1X7A6287.jpg/960px-Electric_vehicle_charging_stations_in_Stuttgart_1X7A6287.jpg"],
-          baiViet: [
-            "## Series production starts in Debrecen",
-            "BMW Group Plant Debrecen in Hungary has started series production of the all-electric BMW iX4, the company announced in late November. The coupe-styled SUV is the second Neue Klasse model built at the plant after the iX3, which reached its 50,000th unit before the site moved to round-the-clock, three-shift production in September. Remarkably, Debrecen began building an entirely new model less than two months after introducing the 24-hour schedule — a sign of how fast BMW is ramping output to meet demand that has run ahead of its own forecasts. The plant, with more than 5,000 employees, is now the production hub for BMW's next generation of fully electric vehicles.",
-            "## 828 km of range, 387 km in ten minutes",
-            "The iX4 will reach dealers in March 2027 in two all-wheel-drive versions, with a third to follow. The iX4 50 xDrive offers up to 828 kilometres of WLTP range — about 514 miles, or an estimated 428 miles on the US EPA cycle — while the iX4 40 xDrive is rated at up to 638 km. Built on sixth-generation BMW eDrive technology with cylindrical battery cells and an 800-volt system, the 50 xDrive accepts up to 400 kW of DC fast charging, adding enough energy for up to 387 km of range in just ten minutes, with a 10–80% charge taking about 21 minutes. The 50 xDrive produces 468 hp and sprints from 0 to 60 mph in 4.7 seconds, and a range-topping M60 xDrive with up to 777 km of WLTP range will join the line-up shortly after launch. Pricing starts at €70,900 in Europe and $66,300 in the United States.",
-            "## Neue Klasse is now BMW's electric core",
-            "Inside, the iX4 carries the Neue Klasse cabin treatment: a 17.9-inch infotainment screen and BMW's Panoramic Vision, a 42-inch display spanning the base of the windshield. The iX4 is the third Neue Klasse model overall after the iX3 and the new i3 sedan, and its production start caps a year in which BMW's electric line-up has shifted decisively toward the new platform. The challenge now is commercial: the iX4 enters a premium electric SUV segment where Chinese rivals are cutting prices aggressively and Tesla is discounting, and its €70,900 starting price sits well above the volume end of the market. Whether the combination of 828 km of range and 400 kW charging is enough to pull buyers from cheaper competitors will be decided in showrooms from March."
-          ],
-          nguon: [
-            { ten: "Electrek", link: "https://electrek.co/2026/11/23/bmws-ix4-promises-428-miles-range-and-ultra-fast-charging/" },
-            { ten: "electrive", link: "https://www.electrive.com/2026/11/23/bmw-ix4-rolls-off-production-line-alongside-ix3-in-debrecen/" },
-            { ten: "GlobalData", link: "https://www.globaldata.com/newsletter/details/bmw-starts-series-production-of-the-ix4_200227?newsletterdate=2026-11-25&hubspotcategory=gd-auto-prospects-daily&utm_source=website&utm_content=other_daily_news_articles&utm_medium=top_navigation&utm_campaign=type2_automotive" }
-          ],
-          gio: "Evening, Nov 30"
         },
 
 
