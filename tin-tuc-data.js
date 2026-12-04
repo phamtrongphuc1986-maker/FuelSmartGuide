@@ -17,12 +17,30 @@
 // turns those lines into H2 subheadings. Articles missing anh still
 // render (placeholder cover), but new articles must not omit it.
 window.TIN_TUC = {
-  capNhat: "Friday, December 4, 2026 — morning edition",
+  capNhat: "Friday, December 4, 2026 — afternoon edition",
   nhom: [
     {
       id: "thi-truong-chinh-sach",
       ten: "📊 Vehicle Market & Policy",
       tin: [
+        {
+          tieuDe: "BYD's Hungarian plant slips to 2027 — its first European car factory is now years behind the original plan",
+          anh: ["https://thumb.wikimedia.org/wikipedia/commons/thumb/4/44/BYD_Dolphin_IAA_2023_1X7A0634.jpg/960px-BYD_Dolphin_IAA_2023_1X7A0634.jpg", "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9f/BYD_Dolphin_%28Global_version%29_IMG_9507.jpg/960px-BYD_Dolphin_%28Global_version%29_IMG_9507.jpg", "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/56/BYD_Atto_2_DSC_8763.jpg/960px-BYD_Atto_2_DSC_8763.jpg", "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3d/BYD_Han_EV_IAA_2023_1X7A0646.jpg/960px-BYD_Han_EV_IAA_2023_1X7A0646.jpg", "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1e/BYD_Han_EV_DSC_8759.jpg/960px-BYD_Han_EV_DSC_8759.jpg"],
+          baiViet: [
+            "## Another delay, announced by the prime minister",
+            "BYD's first European passenger car plant will start operating in 2027, Hungarian Prime Minister Péter Magyar said on Wednesday after meeting BYD chairman Wang Chuanfu and executive vice president Stella Li in Budapest. The Szeged facility is planned to build 300,000 vehicles a year — which Magyar described as Europe's largest electric car factory — and employ more than 10,000 people at full capacity. The 2027 date is the latest in a long series of slips: BYD announced the plant in December 2023 with production originally targeted for the end of 2025, and as recently as October its executives were still promising mass production in the fourth quarter of 2026. BYD's own statement after the meeting gave no date at all, saying only that the plant 'is rising'.",
+            "## A timeline that kept moving",
+            "The history of the delays tells its own story. In July 2025 Reuters reported mass production would slip to 2026, with only tens of thousands of cars in the first year; BYD pushed back and insisted the end-of-2025 target stood. In January 2026 Szeged's mayor said trial production had started, with series production due in the second quarter. In June, Stella Li told Reuters assembly would begin in the fourth quarter of 2026, and in October she repeated that date on Bloomberg TV. But local reporting has since cast doubt on even the trial runs: BYD told the regional government office in late September that trial operation had not yet started, and an inspection on September 30 confirmed it. An October decision split the plant's commissioning into five stages, three of which can begin only in 2027, with the last stage due to close by February 28, 2028.",
+            "## Politics around the project",
+            "The meeting was as much about reassurance as about schedules. Magyar's government, in office since May, has been reviewing the state support and permits granted to big foreign projects, and relations cooled in July when BYD hired Péter Szijjártó — the former foreign minister who negotiated the Szeged deal — as an executive. Magyar said he told Wang that every company operating in Hungary must fully respect Hungarian and EU law, especially on environmental and labour rules; BYD says it is in full compliance, that more than 200 Hungarian suppliers have joined the project since construction began, about 60% of them small and medium businesses, and that jobs will go primarily to local workers. The stakes are high on both sides: Szeged is BYD's flagship European investment, built from farmland in under three years, and the company has already paused its Turkey plant to make Hungary its number one priority. But until regulators clear the site, the 2027 date remains a target rather than a promise — and BYD's European production story stays, for now, a story about a factory rather than cars."
+          ],
+          nguon: [
+            { ten: "Electrek", link: "https://electrek.co/2026/12/03/byd-hungary-szeged-factory-slips-2027/" },
+            { ten: "electrive", link: "https://www.electrive.com/2026/12/03/byd-delays-production-at-hungary-plant-to-2027/" },
+            { ten: "South China Morning Post", link: "https://www.scmp.com/economy/china-economy/article/3376709/byd-chairman-meets-hungary-leader-after-ruffling-feathers-ahead-factory-opening" }
+          ],
+          gio: "Afternoon, Dec 4"
+        },
         {
           tieuDe: "BYD tops 500,000 NEVs in November as record BEV sales offset a plug-in hybrid slide",
           anh: ["https://thumb.wikimedia.org/wikipedia/commons/thumb/7/78/BYD_Atto_3_1X7A6495.jpg/960px-BYD_Atto_3_1X7A6495.jpg", "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/10/BYD_Atto_3_1X7A6494.jpg/960px-BYD_Atto_3_1X7A6494.jpg", "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/10/BYD_Atto_3_Evo_IMG_7851.jpg/960px-BYD_Atto_3_Evo_IMG_7851.jpg", "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1f/BYD_Seal_U_IAA_2023_1X7A0045.jpg/960px-BYD_Seal_U_IAA_2023_1X7A0045.jpg", "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0d/BYD_Seal%2C_IAA_Open_Space_2023%2C_Munich_%28P1120203%29.jpg/960px-BYD_Seal%2C_IAA_Open_Space_2023%2C_Munich_%28P1120203%29.jpg"],
@@ -58,24 +76,6 @@ window.TIN_TUC = {
           ],
           gio: "Afternoon, Dec 3"
         },
-        {
-          tieuDe: "Tesla's China-made EV sales fall for the first time in 13 months as BYD and Xiaomi gain ground",
-          anh: ["https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1e/Tesla_Gigafactory_Shanghai_aerial_view_03.png/960px-Tesla_Gigafactory_Shanghai_aerial_view_03.png", "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e0/Tesla_Gigafactory_Shanghai_aerial_view_01.png/960px-Tesla_Gigafactory_Shanghai_aerial_view_01.png", "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e4/Tesla_Gigafactory_Shanghai_assembly_line_01.png/960px-Tesla_Gigafactory_Shanghai_assembly_line_01.png", "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/87/Tesla_Gigafactory_Shanghai_assembly_line_02.png/960px-Tesla_Gigafactory_Shanghai_assembly_line_02.png", "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c2/China-version_Tesla_Model_3_in_Shanghai.jpg/960px-China-version_Tesla_Model_3_in_Shanghai.jpg"],
-          baiViet: [
-            "## A 12-month growth streak ends in Shanghai",
-            "Tesla's China-made electric vehicle sales fell 1.1% year on year in November, ending twelve consecutive months of growth, according to data from the China Passenger Car Association released on Wednesday. Deliveries of Model 3 and Model Y vehicles built at the company's Shanghai plant — including exports to Europe, Asia-Pacific and Canada — totalled 85,729 units last month, down from 86,700 a year earlier, though up sharply from 67,829 in October. The slip comes just weeks after Tesla's European registrations surged in November, underlining how differently the company's two biggest markets are moving: strong in Europe, softening in China.",
-            "## Domestic demand is the weak spot as rivals accelerate",
-            "The domestic picture looks tougher still. Tesla sold just 8,817 vehicles in China in October — its lowest monthly total since July 2022, when scheduled factory-line upgrades disrupted production at the Shanghai plant — and sales in China over the first ten months of the year fell 15% to 389,905 vehicles, even as exports from Shanghai more than doubled to 420,984. Rivals are moving the other way: BYD's battery-electric passenger car sales rose 35.8% year on year to 322,520 in November, with total new-energy vehicle sales of 500,170, while Xiaomi delivered more than 50,000 vehicles for a second consecutive month, helped by demand for its newly launched Sky Nomad extended-range SUVs. Tesla is fighting back on price, offering eligible buyers in China up to five years of interest-free financing on select Model 3 and Model Y versions through the end of the year.",
-            "## A two-speed Tesla heading into 2027",
-            "The contrast between Tesla's regions is now stark: November registrations jumped 479% in France and more than doubled in Spain, yet the Shanghai figures show the company losing momentum in the world's largest EV market, where local brands are launching new models faster and cutting prices more aggressively. With Chinese-made exports still growing, the Shanghai plant remains a crucial hub — but the November data suggests Tesla can no longer count on China to offset softness elsewhere. How the company responds in December, traditionally its strongest sales month in China, will set the tone for its 2027 strategy in a market where BYD and Xiaomi are no longer chasing Tesla, but overtaking it."
-          ],
-          nguon: [
-            { ten: "Reuters", link: "https://www.tbsnews.net/world/global-economy/teslas-november-china-made-ev-sales-fall-11-year-year-1621421" },
-            { ten: "Anadolu Agency", link: "https://www.aa.com.tr/en/economy/tesla-s-china-made-ev-sales-fall-for-first-time-in-13-months/4145704" },
-            { ten: "Reuters", link: "https://ktwb.com/2026/12/02/teslas-november-china-made-ev-sales-fall-1-1-year-on-year/" }
-          ],
-          gio: "Morning, Dec 3"
-        },
 
 
 
@@ -88,6 +88,24 @@ window.TIN_TUC = {
       id: "cong-nghe-mau-moi",
       ten: "🔋 Technology & New Models",
       tin: [
+        {
+          tieuDe: "Chevrolet revives the Joy name for an entry-level EV hatch built in Brazil — aimed squarely at the BYD Dolphin",
+          anh: ["https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ea/Wuling_Bingo_IMG001.jpg/960px-Wuling_Bingo_IMG001.jpg", "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6a/Wuling_Bingo_003.jpg/960px-Wuling_Bingo_003.jpg", "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9e/Wuling_Binguo_006.jpg/960px-Wuling_Binguo_006.jpg", "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/20/2024_Wuling_Binguo_Front_%28Indonesia%29.jpg/960px-2024_Wuling_Binguo_Front_%28Indonesia%29.jpg", "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bf/2024_Wuling_Binguo_Interior_%28Indonesia%29.jpg/960px-2024_Wuling_Binguo_Interior_%28Indonesia%29.jpg"],
+          baiViet: [
+            "## A familiar name, a new kind of car",
+            "Chevrolet has unveiled the Joy EV in Brazil, reviving a nameplate South American buyers know well as an entry-level electric hatchback that will be built in the region. Shown for the first time at GM's Next 2026 event in São Paulo on December 2, the five-seat compact hatch is expected to go on sale in 2027 as Chevrolet's next locally produced electric vehicle. GM confirmed the Joy EV will be assembled at its PACE plant in Ceará, Brazil, alongside the Spark EUV, Captiva EV and Captiva PHEV. Chevrolet has not disclosed a price, saying only that the model 'expands this offering' in the entry-level segment, and the car is described as being in an advanced stage of development.",
+            "## A Chinese base, a Brazilian badge",
+            "Under the skin, the Joy EV is a product of GM's Chinese joint venture. According to GM Authority, it is based on the Wuling Bingo S from SAIC-GM-Wuling — the same partnership behind the Spark EUV and Captiva EV, making the Joy the third model to emerge from that collaboration for markets outside North America and China. The Bingo S measures 4,265 mm long, 1,785 mm wide and 1,600 mm tall, roughly the size of the new 2027 Chevrolet Bolt EV in the US. GM has not released battery or powertrain figures for the Joy, but the platform it shares offers two battery options in other markets — 31.9 kWh for up to 325 km of CLTC range and 41.9 kWh for up to 430 km — with a water-cooled front motor producing 100 hp and 180 Nm, and DC fast charging from 30% to 80% in about 35 minutes. The Wuling Binguo S on which it is based launched in China in September 2025.",
+            "## The fight for South America's compact segment",
+            "The Joy EV lands in the hottest corner of South America's EV market: the compact segment accounts for about 40% of EV sales in the region, and the car will face the BYD Dolphin and Geely EX2, both already selling well in Brazil. Chevrolet is betting that a familiar badge, local production and a price below its existing electric crossovers can win over buyers who have so far chosen Chinese brands. The Joy name itself carries weight — it once badged the affordable version of the Onix and Prisma, cars that sold in huge numbers across the region. Whether the electric revival can repeat that success will depend on the numbers GM has not yet revealed: the battery, the range and, above all, the price when the car reaches showrooms in 2027."
+          ],
+          nguon: [
+            { ten: "Electrek", link: "https://electrek.co/2026/12/03/chevys-newest-ev-entry-level-hatch-called-joy-images/" },
+            { ten: "GM Authority", link: "https://gmauthority.com/blog/2026/12/here-is-the-brand-new-2028-chevy-joy-ev/" },
+            { ten: "CarNewsChina", link: "https://carnewschina.com/2026/12/04/wuling-binguo-s-electric-hatch-goes-global-as-chevrolet-joy-ev/" }
+          ],
+          gio: "Afternoon, Dec 4"
+        },
         {
           tieuDe: "Honda's $20,500 Alpha is the EV it wants the world to have — just not America",
           anh: ["https://thumb.wikimedia.org/wikipedia/commons/thumb/7/74/Honda_0_Series_SUV_Prototype_2025.jpg/960px-Honda_0_Series_SUV_Prototype_2025.jpg", "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8a/Honda_0_Series_SUV_Prototype_2025_2.jpg/960px-Honda_0_Series_SUV_Prototype_2025_2.jpg", "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/85/Honda_0_Series_SUV_Prototype_2025_1.jpg/960px-Honda_0_Series_SUV_Prototype_2025_1.jpg", "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/07/Honda_0_Series_SUV_Prototype_2025_3.jpg/960px-Honda_0_Series_SUV_Prototype_2025_3.jpg", "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a9/2024_Honda_Prologue_Elite_AWD_%28United_States%29_front_view.png/960px-2024_Honda_Prologue_Elite_AWD_%28United_States%29_front_view.png"],
@@ -105,23 +123,6 @@ window.TIN_TUC = {
             { ten: "ParkPlus", link: "https://parkplus.io/car-news/honda-alpha-global-debut-on-december-2-what-we-know" }
           ],
           gio: "Morning, Dec 4"
-        },
-        {
-          tieuDe: "Waymo opens its driverless cars to teens in six more US cities — no adult, no driver, from age 13",
-          anh: ["https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5a/Waymo_Chrysler_Pacifica_driveless_minivan.jpg/960px-Waymo_Chrysler_Pacifica_driveless_minivan.jpg", "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c5/Waymo_Chrysler_Pacifica_driveless_minivan_rearview.jpg/960px-Waymo_Chrysler_Pacifica_driveless_minivan_rearview.jpg", "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/72/Waymo-Pacifica.jpg/960px-Waymo-Pacifica.jpg", "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1c/Waymo_Driverless_Car.jpg/960px-Waymo_Driverless_Car.jpg", "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/08/Waymo_self-driving_car_in_Tempe_%2827157186017%29.jpg/960px-Waymo_self-driving_car_in_Tempe_%2827157186017%29.jpg"],
-          baiViet: [
-            "## Eight cities, ages 13 to 17",
-            "Waymo said on Wednesday it is expanding a program that allows teenagers as young as 13 to hail its robotaxis in six new US cities, the latest example of the Alphabet-owned company seeking new customers. Teens aged 13 to 17 who are linked to a parent or guardian account can now hail driverless Waymo rides on their own in Dallas, Houston, Miami, Orlando, San Antonio and Tampa. Waymo first launched teen accounts in Phoenix in the summer of 2025, then expanded to Nashville in September, so the program now covers eight cities in total. Teen account holders can also bring up to three guests aged 13 to 17 along for the ride.",
-            "## The trust question Waymo has not answered",
-            "The expansion puts driverless cars into teenagers' daily lives with no adult in the car at all, and one gap stands out: Waymo has not said how it verifies that an account holder is actually 13 to 17. TechCrunch asked the company, and it did not share how ages would be verified. There is also a practical limit on every ride for now — freeway rides have been paused in all of Waymo's markets since November 17, after the California DMV barred its driverless cars from state freeways, so the new teen rides will run on surface streets only until that restriction is lifted.",
-            "## A new customer base in a widening race",
-            "The timing is no accident: on the same day Waymo announced its teen expansion, Hyundai's Motional put fully driverless Ioniq 5 robotaxis on Uber in Las Vegas, and Waymo itself now reports more than 500,000 paid rides a week across 15 US metropolitan areas. Teenagers are a genuinely new demand pool — school runs, after-school activities, trips parents used to drive — and winning them early could lock in a generation of riders who never learn to expect a human driver. The test will be whether parents trust a car with no driver enough to send a 13-year-old across town alone, and whether Waymo can answer the age-verification question before regulators ask it for them."
-          ],
-          nguon: [
-            { ten: "TechCrunch", link: "https://techcrunch.com/2026/12/02/waymo-is-opening-its-robotaxi-services-to-teens-in-six-more-cities/" },
-            { ten: "Particle News", link: "https://particle.news/story/waymo-expands-teen-robotaxi-access-to-six-us-cities" }
-          ],
-          gio: "Afternoon, Dec 3"
         },
 
 
