@@ -17,12 +17,29 @@
 // turns those lines into H2 subheadings. Articles missing anh still
 // render (placeholder cover), but new articles must not omit it.
 window.TIN_TUC = {
-  capNhat: "Friday, December 4, 2026 — afternoon edition",
+  capNhat: "Saturday, December 5, 2026 — morning edition",
   nhom: [
     {
       id: "thi-truong-chinh-sach",
       ten: "📊 Vehicle Market & Policy",
       tin: [
+        {
+          tieuDe: "Global EV growth cools to 6.9% as China slumps — Hyundai surges 22.3% while BYD's lead narrows",
+          anh: ["https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c1/Hyundai_Ioniq_5_IAA_2021_1X7A0189.jpg/960px-Hyundai_Ioniq_5_IAA_2021_1X7A0189.jpg", "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f2/Hyundai_Ioniq_5_N_Line_IMG_3869.jpg/960px-Hyundai_Ioniq_5_N_Line_IMG_3869.jpg", "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4d/Hyundai_Ioniq_5.jpg/960px-Hyundai_Ioniq_5.jpg", "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b5/Hyundai_Ioniq_6_1X7A7258.jpg/960px-Hyundai_Ioniq_6_1X7A7258.jpg", "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5c/Hyundai_Ioniq_6_Auto_Zuerich_2023_1X7A0904.jpg/960px-Hyundai_Ioniq_6_Auto_Zuerich_2023_1X7A0904.jpg"],
+          baiViet: [
+            "## The world's EV market is still growing — just much more slowly",
+            "Global electric vehicle deliveries reached about 18.4 million units in the first ten months of 2026, up 6.9 percent from a year earlier, according to market tracker SNE Research. That is single-digit growth for a market that expanded at double-digit rates for years, and the slowdown has a clear cause: domestic demand in China, the world's largest EV market, is shrinking. October alone delivered about 2.18 million EVs, up 7.3 percent year on year — better than the ten-month average, but far from the boom years. Outside China, the picture looks very different: deliveries grew 30 percent in the first nine months, with Europe up more than 32 percent and Asia excluding China up nearly 75 percent.",
+            "## BYD stays first, but its home market is dragging it down",
+            "China's BYD remained the world's biggest EV maker with about 3.03 million deliveries in January–October, but its volume fell 10.9 percent year on year and its global share slipped from 19.8 percent to 16.5 percent. The damage came at home: BYD's domestic Chinese deliveries dropped 31.1 percent to 1.96 million units, more than wiping out its gains abroad, where sales jumped 80.7 percent in Europe and 109.3 percent in the rest of Asia. Geely ranked second at 1.81 million units, up 1.9 percent, followed by Tesla at 1.43 million, up 10.7 percent. SAIC and Volkswagen rounded out the top five at 1.23 million and 1.17 million units. The fastest risers were further down the table: Chery grew 32.5 percent to 752,000 units and Leapmotor surged 63.1 percent to 711,000.",
+            "## Hyundai is the quiet winner of 2026",
+            "Hyundai Motor Group placed ninth globally with about 649,000 EV deliveries in the first ten months, up 22.3 percent from a year earlier, lifting its market share from 3.1 percent to 3.5 percent. The Korean group grew in double digits across Europe and Asia even as China and the United States — the market's two pillars — both contracted. Its growth was broad-based in emerging markets too: Hyundai's deliveries rose 101.9 percent in Indonesia, 81.3 percent in India, 76.5 percent in Thailand, 75.3 percent in Japan and 70.6 percent in South Korea. SNE Research said the full-year outcome will hinge on three things: whether China's domestic market recovers, how far the US market rebounds, and whether Europe's growth momentum holds — with locally built models and budget EVs from Chinese makers set to be the key competitive variables into 2027."
+          ],
+          nguon: [
+            { ten: "Korea Herald", link: "https://biz.heraldcorp.com/article/10957781" },
+            { ten: "Global Korea Post", link: "https://www.globalkoreapost.co.kr/news/articleView.html?idxno=93074" }
+          ],
+          gio: "Morning, Dec 5"
+        },
         {
           tieuDe: "BYD's Hungarian plant slips to 2027 — its first European car factory is now years behind the original plan",
           anh: ["https://thumb.wikimedia.org/wikipedia/commons/thumb/4/44/BYD_Dolphin_IAA_2023_1X7A0634.jpg/960px-BYD_Dolphin_IAA_2023_1X7A0634.jpg", "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9f/BYD_Dolphin_%28Global_version%29_IMG_9507.jpg/960px-BYD_Dolphin_%28Global_version%29_IMG_9507.jpg", "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/56/BYD_Atto_2_DSC_8763.jpg/960px-BYD_Atto_2_DSC_8763.jpg", "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3d/BYD_Han_EV_IAA_2023_1X7A0646.jpg/960px-BYD_Han_EV_IAA_2023_1X7A0646.jpg", "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1e/BYD_Han_EV_DSC_8759.jpg/960px-BYD_Han_EV_DSC_8759.jpg"],
@@ -59,23 +76,6 @@ window.TIN_TUC = {
           ],
           gio: "Morning, Dec 4"
         },
-        {
-          tieuDe: "Tesla Model Y outsells BMW and Mercedes-Benz combined in Korea as import EV sales surge 75%",
-          anh: ["https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5c/Tesla_Model_Y_1X7A6211.jpg/960px-Tesla_Model_Y_1X7A6211.jpg", "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bd/Tesla_Model_Y_Standard_front_view_dllu.jpg/960px-Tesla_Model_Y_Standard_front_view_dllu.jpg", "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e2/Tesla_Model_Y_2025_at_Santana_Row_dllu_02.jpg/960px-Tesla_Model_Y_2025_at_Santana_Row_dllu_02.jpg", "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/80/Tesla_Model_Y_Dual_Motor_Solid_Black_%284%29.jpg/960px-Tesla_Model_Y_Dual_Motor_Solid_Black_%284%29.jpg", "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bc/Tesla_Model_Y_Dual_Motor_Solid_Black_%281%29.jpg/960px-Tesla_Model_Y_Dual_Motor_Solid_Black_%281%29.jpg"],
-          baiViet: [
-            "## Korea's import market now runs on electricity",
-            "Tesla sold 12,706 vehicles in South Korea in November, up 66.5% from a year earlier, leading the imported-car market for a 10th consecutive month, according to the Korea Automobile Importers & Distributors Association (KAIDA). The Model Y alone accounted for 11,866 of those sales — more than double the 5,508 sold in October — outselling BMW (6,337, down 2.9%) and Mercedes-Benz (4,009, down 34.7%) combined for the first time this year. The three best-selling imported models were all Teslas: the Model Y Premium, the Model Y L and the Model Y Premium Long Range. Total imported registrations rose 12.5% to 33,025, and fully electric vehicles made up 57% of them — 18,862 units, up 75.3% year on year.",
-            "## A year that doubled Tesla's Korean business",
-            "Tesla's sales in Korea for the first eleven months of 2026 reached 111,019 vehicles, about twice the 55,594 sold in the same period last year, and the Model Y accounted for 90,497 of them, or 81.5%. Tesla was responsible for about 85% of the 65,102-unit increase in total imported car sales this year, and its share of the import market rose from 26% a year ago to 38.5%. The surge was supported by competitive pricing made possible by production in China and by the Seoul government's subsidies. Chinese brands are also gaining ground: BYD sold 1,362 vehicles in November, up 17% year on year, Zeekr sold 307, up 138% from the previous month, and Chinese brands together sold 23,578 vehicles from January through November — 4.8 times the total a year earlier.",
-            "## What the Korean flip says about the wider market",
-            "Korea is the mirror image of Tesla's China story: in the same month, wholesale sales of Tesla's China-made cars fell 1.1% year on year, ending 12 months of growth, while in Korea the brand is taking share from the German premium marques that used to own the import market. The lesson is that Tesla's strength is now market-specific — driven by local pricing, subsidies and the right model at the right time — rather than a single global trend. The open question is whether a 38.5% share can hold once BYD and Zeekr scale up their Korean operations and once subsidy rules change, but for now the Model Y has turned Korea's import chart into a one-brand race."
-          ],
-          nguon: [
-            { ten: "Yonhap News Agency", link: "https://en.yna.co.kr/view/AEN20261203004300320?section=k-biz/corporate" },
-            { ten: "Chosun Biz", link: "https://biz.chosun.com/en/en-industry/2026/12/03/2SHIN3HN6ZA3HDR4VJJP2WP36Q/" }
-          ],
-          gio: "Afternoon, Dec 3"
-        },
 
 
 
@@ -88,6 +88,24 @@ window.TIN_TUC = {
       id: "cong-nghe-mau-moi",
       ten: "🔋 Technology & New Models",
       tin: [
+        {
+          tieuDe: "Tesla triples German registrations in November — but BYD still leads the 2026 race by 1,608 cars",
+          anh: ["https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5c/Tesla_Model_Y_%282025%29_MYLE_Festival_2025_DSC_9565.jpg/960px-Tesla_Model_Y_%282025%29_MYLE_Festival_2025_DSC_9565.jpg", "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/96/Tesla_Model_Y_%282025%29_MYLE_Festival_2025_DSC_9570.jpg/960px-Tesla_Model_Y_%282025%29_MYLE_Festival_2025_DSC_9570.jpg", "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cc/Tesla_Gigafactory_4_DJI_20230728123435.JPG/960px-Tesla_Gigafactory_4_DJI_20230728123435.JPG", "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5c/Tesla_Model_Y_1X7A6211.jpg/960px-Tesla_Model_Y_1X7A6211.jpg", "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bd/Tesla_Model_Y_Standard_front_view_dllu.jpg/960px-Tesla_Model_Y_Standard_front_view_dllu.jpg"],
+          baiViet: [
+            "## A record month for electric cars in Germany",
+            "Tesla registered 6,292 new cars in Germany in November, up 256.9 percent from 1,763 a year earlier, according to figures Germany's Federal Motor Transport Authority (KBA) published on December 3. It was more than double Tesla's October total of 2,932 and lifted the company's share of all new passenger-car registrations to 2.4 percent. The surge came as Germany's whole market went electric: 99,389 new battery-electric cars were registered in November, up 78.3 percent year on year, taking a record 38.0 percent of the 261,709-car market — up from just over one in five a year before. Average CO2 emissions of newly registered cars fell 21.4 percent to 77.2 grams per kilometre.",
+            "## BYD still had the bigger month — and the bigger year",
+            "For all of Tesla's growth, BYD still registered more cars in November: 7,681, up 90.8 percent year on year. That widened BYD's lead for the year from 219 cars at the end of October to 1,608 at the end of November. BYD stands at 55,642 registrations for January through November and Tesla at 54,034, with one month left to count. Both brands have roughly tripled their German volume this year — BYD is up 189.8 percent and Tesla 211.3 percent. One caveat matters: the KBA's brand table does not split powertrains, so BYD's total includes plug-in hybrids and range extenders that Tesla does not sell. Every Tesla is battery-electric.",
+            "## December will decide the crown",
+            "Tesla's German registrations follow its quarterly delivery cycle, jumping in the last month of each quarter: 9,252 cars in March, 7,768 in June and 12,552 in September, beating BYD every time. December is a quarter-end month, and Tesla now needs to beat BYD by 1,609 cars in it to finish the year ahead. If BYD grows again in December — November was its own best month of 2026 — Tesla will need a month closer to September's 12,552 than June's 7,768. Either way, the duel has already transformed Germany's biggest EV market: two brands that barely registered three years ago now sit at 2.0 percent of the total market each, and the electric share of new cars has never been higher."
+          ],
+          nguon: [
+            { ten: "EVXL", link: "https://evxl.co/2026/12/03/tesla-germany-registrations-triple-november-byd-lead-1608/" },
+            { ten: "Tesla North", link: "https://teslanorth.com/2026/12/03/tesla-germany-november-2026-registrations/" },
+            { ten: "The EV Report", link: "https://theevreport.com/germany-ev-registrations-november-2026-bev-share-38-percent" }
+          ],
+          gio: "Morning, Dec 5"
+        },
         {
           tieuDe: "Chevrolet revives the Joy name for an entry-level EV hatch built in Brazil — aimed squarely at the BYD Dolphin",
           anh: ["https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ea/Wuling_Bingo_IMG001.jpg/960px-Wuling_Bingo_IMG001.jpg", "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6a/Wuling_Bingo_003.jpg/960px-Wuling_Bingo_003.jpg", "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9e/Wuling_Binguo_006.jpg/960px-Wuling_Binguo_006.jpg", "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/20/2024_Wuling_Binguo_Front_%28Indonesia%29.jpg/960px-2024_Wuling_Binguo_Front_%28Indonesia%29.jpg", "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bf/2024_Wuling_Binguo_Interior_%28Indonesia%29.jpg/960px-2024_Wuling_Binguo_Interior_%28Indonesia%29.jpg"],
@@ -105,24 +123,6 @@ window.TIN_TUC = {
             { ten: "CarNewsChina", link: "https://carnewschina.com/2026/12/04/wuling-binguo-s-electric-hatch-goes-global-as-chevrolet-joy-ev/" }
           ],
           gio: "Afternoon, Dec 4"
-        },
-        {
-          tieuDe: "Honda's $20,500 Alpha is the EV it wants the world to have — just not America",
-          anh: ["https://thumb.wikimedia.org/wikipedia/commons/thumb/7/74/Honda_0_Series_SUV_Prototype_2025.jpg/960px-Honda_0_Series_SUV_Prototype_2025.jpg", "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8a/Honda_0_Series_SUV_Prototype_2025_2.jpg/960px-Honda_0_Series_SUV_Prototype_2025_2.jpg", "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/85/Honda_0_Series_SUV_Prototype_2025_1.jpg/960px-Honda_0_Series_SUV_Prototype_2025_1.jpg", "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/07/Honda_0_Series_SUV_Prototype_2025_3.jpg/960px-Honda_0_Series_SUV_Prototype_2025_3.jpg", "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a9/2024_Honda_Prologue_Elite_AWD_%28United_States%29_front_view.png/960px-2024_Honda_Prologue_Elite_AWD_%28United_States%29_front_view.png"],
-          baiViet: [
-            "## A $20,000 Honda EV, built in India for the world",
-            "Honda unveiled the Alpha on December 2, its first fully electric SUV produced in India — and a car American buyers will not get. The Alpha is the production version of the sleek 0 Series SUV concept Honda had originally planned to build in the United States, before the Japanese automaker abandoned the 0 Series SUV and sedan alongside the Acura RSX, all of which were scheduled for its dedicated EV hub in Ohio. Instead, the Alpha will be built at Honda's Tapukara plant in Rajasthan and exported to overseas markets such as Europe and Asia. Measuring 4,359 mm long with a 2,660 mm wheelbase, it is roughly the size of a Kia EV3, and Honda will launch it in India in three variants — Core, Pro and Ultra — starting at 1,899,000 rupees, or about $20,500.",
-            "## 502 km of range from a 51.3 kWh battery",
-            "The numbers are what make the Alpha hard to ignore. A 51.3 kWh lithium-iron-phosphate battery delivers an ARAI-certified range of 502 km, about 312 miles, on a single charge. A single front-mounted motor produces 162 hp (165 PS) and 196 Nm of torque, and Honda offers the SUV as a front-wheel-drive model only. That combination — a compact footprint, a modest LFP pack and more than 500 km of certified range — is exactly the formula Western buyers keep asking for at a price near $20,000, and it is arriving first in India rather than in the United States or Europe.",
-            "## What the Alpha says about Honda's EV map",
-            "The Alpha redraws Honda's electric geography. India becomes the company's global production hub for its most affordable EV, while the Ohio plant that was supposed to anchor the 0 Series line no longer carries that program. For Honda, the bet is that a made-in-India electric SUV can compete on price in export markets where Chinese brands have been setting the pace — and the Alpha's $20,500 starting price undercuts most Western electric SUVs by a wide margin. The open question is whether Honda can scale production fast enough, and whether the Alpha's range and equipment hold up once it leaves the Indian market for European roads. Either way, the car proves Honda can build a genuinely affordable EV right now — it has simply chosen to sell it everywhere except America."
-          ],
-          nguon: [
-            { ten: "Electrek", link: "https://electrek.co/2026/12/02/hondas-new-alpha-suv-20000-ev/" },
-            { ten: "Asianet Newsable", link: "https://newsable.asianetnews.com/gallery/auto/upcoming-electric-suvs-tata-safari-ev-honda-alpha-hyundai-subcompact-ev-india-launch-izcxuyn" },
-            { ten: "ParkPlus", link: "https://parkplus.io/car-news/honda-alpha-global-debut-on-december-2-what-we-know" }
-          ],
-          gio: "Morning, Dec 4"
         },
 
 
