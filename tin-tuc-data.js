@@ -17,12 +17,30 @@
 // turns those lines into H2 subheadings. Articles missing anh still
 // render (placeholder cover), but new articles must not omit it.
 window.TIN_TUC = {
-  capNhat: "Saturday, December 5, 2026 — morning edition",
+  capNhat: "Saturday, December 5, 2026 — afternoon edition",
   nhom: [
     {
       id: "thi-truong-chinh-sach",
       ten: "📊 Vehicle Market & Policy",
       tin: [
+        {
+          tieuDe: "Hyundai opens its first new Korean plant in 30 years — a 200,000-unit EV factory built around the Genesis GV90",
+          anh: ["https://thumb.wikimedia.org/wikipedia/commons/thumb/e/eb/Hyundai_Ioniq_6_1X7A7083.jpg/960px-Hyundai_Ioniq_6_1X7A7083.jpg", "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/53/Hyundai_Ioniq_6_1X7A7260.jpg/960px-Hyundai_Ioniq_6_1X7A7260.jpg", "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d6/Genesis_GV60_Auto_Zuerich_2023_1X7A1130.jpg/960px-Genesis_GV60_Auto_Zuerich_2023_1X7A1130.jpg", "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9f/Genesis_GV60_1X7A5753.jpg/960px-Genesis_GV60_1X7A5753.jpg", "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/22/Hyundai_Ioniq_6_N_Line_Leonberg_2026_IMG_8591.jpg/960px-Hyundai_Ioniq_6_N_Line_Leonberg_2026_IMG_8591.jpg"],
+          baiViet: [
+            "## A new plant three decades in the making",
+            "Hyundai Motor has completed its first new manufacturing facility in South Korea in 30 years — a dedicated electric vehicle plant at its Ulsan complex, unveiled at a ceremony on December 3. The 2.6 trillion won ($1.97 billion) facility, built over about three years on the site of a former proving ground, has an annual capacity of up to 200,000 electric vehicles and has already begun mass-producing the Genesis GV90, the full-size flagship electric SUV from Hyundai Motor Group's luxury brand. The last time Hyundai opened a new domestic plant was the Asan facility in 1996. The completion ceremony drew around 400 guests, including Group Executive Chair Chung Euisun, Vice Chair Chang Jae-hoon, Hyundai Motor CEO José Muñoz, and South Korean Prime Minister Han Seong-sook.",
+            "## A 'mother factory' for the group's EV push",
+            "The new plant is the sixth assembly plant at the Ulsan complex — the world's largest single automobile manufacturing site — lifting the complex's total annual capacity to about 1.52 million vehicles. Covering 548,000 square metres of land with 225,000 square metres of building space, the facility operates as a software-defined factory, using AI-based quality control and inspection systems alongside advanced production technology at every stage, from press forming to final inspection. Hyundai says the plant will serve as a 'mother factory', incubating electrification know-how to be shared with its production sites in Korea and abroad, while driving exports bound for North America, Europe and the Middle East. The site even has its own solar power system with 15.26 gigawatt-hours of annual capacity, plus naturally lit workspaces and an indoor rest area called Central Park.",
+            "## Why it matters as the EV market cools",
+            "The opening comes as Hyundai is one of the few global automakers still growing EV volumes while the wider market slows: the group delivered about 649,000 EVs in the first ten months of 2026, up 22.3 percent year on year. 'The Ulsan EV Plant is a defining milestone in our shift to future mobility, and it will set the pace for the era of electrification,' Chung said at the ceremony. 'Starting with the GV90, we will share the technology and expertise we gain here with our production sites in Korea and abroad, and Ulsan will lead the future of Korean manufacturing.' Prime Minister Han called the plant the first result of a 42 trillion won investment in the Yeongnam region mega-project announced jointly by the government and Hyundai in July. With the GV90 already rolling off the line since October, the question now is how fast Hyundai can fill the plant's 200,000-unit capacity — and whether the flagship SUV can anchor Genesis as a serious rival to the German luxury brands in the electric era."
+          ],
+          nguon: [
+            { ten: "Yonhap", link: "https://en.yna.co.kr/view/AEN20261203003651320?section=economy-finance/economy" },
+            { ten: "Korea Herald", link: "https://www.koreaherald.com/article/print/10958313" },
+            { ten: "Korea Times", link: "https://www.koreatimes.co.kr/business/companies/20261203/hyundai-motor-completes-19-bil-ev-plant-in-ulsan" }
+          ],
+          gio: "Afternoon, Dec 5"
+        },
         {
           tieuDe: "Global EV growth cools to 6.9% as China slumps — Hyundai surges 22.3% while BYD's lead narrows",
           anh: ["https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c1/Hyundai_Ioniq_5_IAA_2021_1X7A0189.jpg/960px-Hyundai_Ioniq_5_IAA_2021_1X7A0189.jpg", "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f2/Hyundai_Ioniq_5_N_Line_IMG_3869.jpg/960px-Hyundai_Ioniq_5_N_Line_IMG_3869.jpg", "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4d/Hyundai_Ioniq_5.jpg/960px-Hyundai_Ioniq_5.jpg", "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b5/Hyundai_Ioniq_6_1X7A7258.jpg/960px-Hyundai_Ioniq_6_1X7A7258.jpg", "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5c/Hyundai_Ioniq_6_Auto_Zuerich_2023_1X7A0904.jpg/960px-Hyundai_Ioniq_6_Auto_Zuerich_2023_1X7A0904.jpg"],
@@ -58,24 +76,6 @@ window.TIN_TUC = {
           ],
           gio: "Afternoon, Dec 4"
         },
-        {
-          tieuDe: "BYD tops 500,000 NEVs in November as record BEV sales offset a plug-in hybrid slide",
-          anh: ["https://thumb.wikimedia.org/wikipedia/commons/thumb/7/78/BYD_Atto_3_1X7A6495.jpg/960px-BYD_Atto_3_1X7A6495.jpg", "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/10/BYD_Atto_3_1X7A6494.jpg/960px-BYD_Atto_3_1X7A6494.jpg", "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/10/BYD_Atto_3_Evo_IMG_7851.jpg/960px-BYD_Atto_3_Evo_IMG_7851.jpg", "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1f/BYD_Seal_U_IAA_2023_1X7A0045.jpg/960px-BYD_Seal_U_IAA_2023_1X7A0045.jpg", "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0d/BYD_Seal%2C_IAA_Open_Space_2023%2C_Munich_%28P1120203%29.jpg/960px-BYD_Seal%2C_IAA_Open_Space_2023%2C_Munich_%28P1120203%29.jpg"],
-          baiViet: [
-            "## A record month, carried by pure electrics",
-            "BYD sold 500,170 new energy vehicles in November, its first month above half a million in 2026 and its strongest showing since December 2024, when it sold 514,809. The figure, from the company's Hong Kong stock exchange filing on December 1, was up 4.2% on a year earlier and 2% on October. The growth came entirely from battery-electric cars: passenger BEV sales jumped 35.8% year on year to a record 322,520 units — the fourth straight monthly record, after 305,743 in October, 273,143 in September and 256,230 in August, and only the second time BYD has ever passed 300,000 BEVs in a month. Pure electrics made up 65.4% of BYD's passenger NEV sales, the highest share since March 2021. Plug-in hybrids moved the other way, falling 28.2% to 170,567 — the third consecutive year-on-year decline and the lowest figure since April.",
-            "## Exports do the heavy lifting",
-            "Overseas shipments are now doing much of the work. BYD exported 172,834 vehicles in November, up 31% on a year earlier, while domestic sales slipped around 6% to roughly 327,700. The shift shows in the mix as well: with Chinese buyers cooling on plug-in hybrids, the company's growth is increasingly a story of battery electrics sold abroad. For the first eleven months of the year, BYD has sold 4,121,914 vehicles, down 1.4% on the same period of 2025 — well behind management's annual target of 5.0 to 5.5 million with just one month remaining. Within that total, battery-electric sales are up 9.3% to 2,258,220 while plug-in hybrids are down 13% to 1,796,536.",
-            "## The balance of power is shifting",
-            "The November numbers underline a changing order in the global EV race. While BYD set another BEV record, Tesla's China-made sales fell 1.1% year on year to 85,729 units in November, according to the China Passenger Car Association — the first annual fall in 13 months — even as Tesla's registrations surged across much of Europe. Xiaomi, meanwhile, delivered more than 50,000 vehicles for a second straight month, helped by its newly launched Sky Nomad extended-range SUVs. BYD's chairman Wang Chuanfu has said the company's top priority is ramping up capacity for its second-generation Blade Battery, which he told shareholders in June was still rising by only 20,000 to 30,000 units a month. If battery supply keeps pace, the fourth monthly BEV record in a row suggests BYD enters 2027 with the electric-only momentum — and the export engine — that its rivals are still trying to build."
-          ],
-          nguon: [
-            { ten: "electrive", link: "https://www.electrive.com/2026/12/02/byd-sells-half-a-million-nevs-in-a-single-month-for-the-first-time-this-year/" },
-            { ten: "Electric Cars Report", link: "https://electriccarsreport.com/2026/12/byd-november-sales-500000-bev-record/" },
-            { ten: "GlobalChinaEV", link: "https://www.globalchinaev.com/post/byd-passes-500000-in-november-for-the-first-time-this-year-as-exports-turn-back-up" }
-          ],
-          gio: "Morning, Dec 4"
-        },
 
 
 
@@ -88,6 +88,24 @@ window.TIN_TUC = {
       id: "cong-nghe-mau-moi",
       ten: "🔋 Technology & New Models",
       tin: [
+        {
+          tieuDe: "Honda starts building the ALPHA, its first made-in-India EV — a $20,500 SUV with a 502 km range and a battery-rental option",
+          anh: ["https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e3/Honda_e_1X7A1562.jpg/960px-Honda_e_1X7A1562.jpg", "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b9/Honda_HR-V_Hybrid_DSC_7131.jpg/960px-Honda_HR-V_Hybrid_DSC_7131.jpg", "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2f/Honda_e.jpg/960px-Honda_e.jpg", "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a9/2024_Honda_Prologue_Elite_AWD_%28United_States%29_front_view.png/960px-2024_Honda_Prologue_Elite_AWD_%28United_States%29_front_view.png", "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/53/Honda_Prologue_Washington_DC_Metro_Area%2C_USA.jpg/960px-Honda_Prologue_Washington_DC_Metro_Area%2C_USA.jpg"],
+          baiViet: [
+            "## India's first Honda EV rolls off the line",
+            "Honda Cars India has started production of the ALPHA, its first electric SUV made in India, at its Tapukara plant in Rajasthan. The production start, announced on December 3, follows the model's global debut on December 2, when bookings opened across Honda dealerships in India. Customer deliveries are scheduled to begin in January 2027, with the SUV expected to reach showrooms for physical viewing from mid-December. 'Today is a significant milestone in our electrification journey as we commence production of our first electric vehicle, the Honda ALPHA, at our Tapukara facility,' said Honda Cars India President and CEO Toshiyuki Yanagisawa, calling the start of production a milestone for the company's electrification plans and its commitment to the Make in India initiative.",
+            "## A budget price with a battery-rental twist",
+            "The ALPHA is priced from ₹18.99 lakh (about $20,500) ex-showroom in Delhi, with three trims — Core, Pro and Ultra — and seven exterior colours. A single front-mounted motor produces 165 PS and 196 Nm, fed by a liquid-cooled 51.3 kWh lithium iron phosphate battery from CATL with an ARAI-certified range of 502 km on a full charge. The headline feature is a Battery-as-a-Service option that cuts the starting price to ₹10.89 lakh, with the battery financed separately at an effective usage cost of ₹3.89 per km — plus a 10-year battery warranty and an assured buyback of up to 70 percent after three years, aimed at the two worries that hold back Indian EV buyers: battery longevity and resale value. The ALPHA is the only survivor of Honda's planned Zero series of three EVs after development of the larger 0 SUV and saloon was cancelled in March 2026.",
+            "## India as Honda's export base for Asia",
+            "Honda is positioning India as the ALPHA's sole global production base, with exports planned to Japan and other Asian markets — and the car will also be sold in Europe, according to reports. The model was designed at Honda's Design Centre in Japan and is built alongside the ICE-powered City, Amaze and Elevate at Tapukara. The launch opens Honda's biggest India product offensive in years: the company plans more than 10 new models over the next three to four years across electric, hybrid and CNG powertrains, backed by a ₹1,200 crore production investment and a flexible India-focused platform under its 'Project Ignite' programme. For a Japanese giant that has spent years losing ground in India to rivals racing ahead with SUVs and electrified models, the ALPHA is more than a new product — it is Honda's attempt to reposition India as a development and manufacturing base for its global automobile business."
+          ],
+          nguon: [
+            { ten: "Economic Times", link: "https://economictimes.indiatimes.com/industry/auto/cars-uvs/honda-begins-production-of-first-india-made-electric-suv-alpha-in-rajasthan/articleshow/136409843.cms" },
+            { ten: "Nikkei Asia", link: "https://asia.nikkei.com/business/automobiles/electric-vehicles/honda-debuts-first-india-made-ev-planning-exports-to-other-asian-markets" },
+            { ten: "The Hindu BusinessLine", link: "https://www.thehindubusinessline.com/companies/honda-cars-india-begins-production-of-first-e-suv-honda-alpha-in-india/article71772366.ece" }
+          ],
+          gio: "Afternoon, Dec 5"
+        },
         {
           tieuDe: "Tesla triples German registrations in November — but BYD still leads the 2026 race by 1,608 cars",
           anh: ["https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5c/Tesla_Model_Y_%282025%29_MYLE_Festival_2025_DSC_9565.jpg/960px-Tesla_Model_Y_%282025%29_MYLE_Festival_2025_DSC_9565.jpg", "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/96/Tesla_Model_Y_%282025%29_MYLE_Festival_2025_DSC_9570.jpg/960px-Tesla_Model_Y_%282025%29_MYLE_Festival_2025_DSC_9570.jpg", "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cc/Tesla_Gigafactory_4_DJI_20230728123435.JPG/960px-Tesla_Gigafactory_4_DJI_20230728123435.JPG", "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5c/Tesla_Model_Y_1X7A6211.jpg/960px-Tesla_Model_Y_1X7A6211.jpg", "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bd/Tesla_Model_Y_Standard_front_view_dllu.jpg/960px-Tesla_Model_Y_Standard_front_view_dllu.jpg"],
@@ -105,24 +123,6 @@ window.TIN_TUC = {
             { ten: "The EV Report", link: "https://theevreport.com/germany-ev-registrations-november-2026-bev-share-38-percent" }
           ],
           gio: "Morning, Dec 5"
-        },
-        {
-          tieuDe: "Chevrolet revives the Joy name for an entry-level EV hatch built in Brazil — aimed squarely at the BYD Dolphin",
-          anh: ["https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ea/Wuling_Bingo_IMG001.jpg/960px-Wuling_Bingo_IMG001.jpg", "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6a/Wuling_Bingo_003.jpg/960px-Wuling_Bingo_003.jpg", "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9e/Wuling_Binguo_006.jpg/960px-Wuling_Binguo_006.jpg", "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/20/2024_Wuling_Binguo_Front_%28Indonesia%29.jpg/960px-2024_Wuling_Binguo_Front_%28Indonesia%29.jpg", "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bf/2024_Wuling_Binguo_Interior_%28Indonesia%29.jpg/960px-2024_Wuling_Binguo_Interior_%28Indonesia%29.jpg"],
-          baiViet: [
-            "## A familiar name, a new kind of car",
-            "Chevrolet has unveiled the Joy EV in Brazil, reviving a nameplate South American buyers know well as an entry-level electric hatchback that will be built in the region. Shown for the first time at GM's Next 2026 event in São Paulo on December 2, the five-seat compact hatch is expected to go on sale in 2027 as Chevrolet's next locally produced electric vehicle. GM confirmed the Joy EV will be assembled at its PACE plant in Ceará, Brazil, alongside the Spark EUV, Captiva EV and Captiva PHEV. Chevrolet has not disclosed a price, saying only that the model 'expands this offering' in the entry-level segment, and the car is described as being in an advanced stage of development.",
-            "## A Chinese base, a Brazilian badge",
-            "Under the skin, the Joy EV is a product of GM's Chinese joint venture. According to GM Authority, it is based on the Wuling Bingo S from SAIC-GM-Wuling — the same partnership behind the Spark EUV and Captiva EV, making the Joy the third model to emerge from that collaboration for markets outside North America and China. The Bingo S measures 4,265 mm long, 1,785 mm wide and 1,600 mm tall, roughly the size of the new 2027 Chevrolet Bolt EV in the US. GM has not released battery or powertrain figures for the Joy, but the platform it shares offers two battery options in other markets — 31.9 kWh for up to 325 km of CLTC range and 41.9 kWh for up to 430 km — with a water-cooled front motor producing 100 hp and 180 Nm, and DC fast charging from 30% to 80% in about 35 minutes. The Wuling Binguo S on which it is based launched in China in September 2025.",
-            "## The fight for South America's compact segment",
-            "The Joy EV lands in the hottest corner of South America's EV market: the compact segment accounts for about 40% of EV sales in the region, and the car will face the BYD Dolphin and Geely EX2, both already selling well in Brazil. Chevrolet is betting that a familiar badge, local production and a price below its existing electric crossovers can win over buyers who have so far chosen Chinese brands. The Joy name itself carries weight — it once badged the affordable version of the Onix and Prisma, cars that sold in huge numbers across the region. Whether the electric revival can repeat that success will depend on the numbers GM has not yet revealed: the battery, the range and, above all, the price when the car reaches showrooms in 2027."
-          ],
-          nguon: [
-            { ten: "Electrek", link: "https://electrek.co/2026/12/03/chevys-newest-ev-entry-level-hatch-called-joy-images/" },
-            { ten: "GM Authority", link: "https://gmauthority.com/blog/2026/12/here-is-the-brand-new-2028-chevy-joy-ev/" },
-            { ten: "CarNewsChina", link: "https://carnewschina.com/2026/12/04/wuling-binguo-s-electric-hatch-goes-global-as-chevrolet-joy-ev/" }
-          ],
-          gio: "Afternoon, Dec 4"
         },
 
 
