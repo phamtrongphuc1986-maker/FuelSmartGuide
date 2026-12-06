@@ -17,12 +17,30 @@
 // turns those lines into H2 subheadings. Articles missing anh still
 // render (placeholder cover), but new articles must not omit it.
 window.TIN_TUC = {
-  capNhat: "Sunday, December 6, 2026 — afternoon edition",
+  capNhat: "Monday, December 7, 2026 — morning edition",
   nhom: [
     {
       id: "thi-truong-chinh-sach",
       ten: "📊 Vehicle Market & Policy",
       tin: [
+        {
+          tieuDe: "BYD tops 500,000 NEVs in November for the first time in 2026 — exports, not China, did the heavy lifting",
+          anh: ["https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1f/BYD_Seal_U_IAA_2023_1X7A0045.jpg/960px-BYD_Seal_U_IAA_2023_1X7A0045.jpg", "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/ff/BYD_Seal_IAA_2023_1X7A0371.jpg/960px-BYD_Seal_IAA_2023_1X7A0371.jpg", "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/78/BYD_Atto_3_1X7A6495.jpg/960px-BYD_Atto_3_1X7A6495.jpg", "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/10/BYD_Atto_3_Evo_IMG_7851.jpg/960px-BYD_Atto_3_Evo_IMG_7851.jpg", "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/60/BYD_Auto%2C_IAA_Summit_2023%2C_Munich_%28P1110783%29.jpg/960px-BYD_Auto%2C_IAA_Summit_2023%2C_Munich_%28P1110783%29.jpg"],
+          baiViet: [
+            "## A record month built abroad",
+            "BYD sold 500,170 new energy vehicles in November, its first month above half a million units in 2026 and its best monthly result since December 2024, when it sold 514,809. Sales rose 4.2% from a year earlier and 2.0% from October, extending the company's run to seven straight months of annual growth. The headline number, though, hides a split: overseas sales jumped 31% year on year to 172,834 — more than a third of everything BYD sold — while sales inside China fell 6% to 327,336, down for the 19th month in a row. Cumulative overseas deliveries for the first eleven months reached about 1.69 million, up 84.7% on the same period last year.",
+            "## The mix keeps tilting electric",
+            "Battery-electric passenger cars set a record for the fourth month running at 322,520, up 35.8% year on year and 5.5% from October — 65.4% of BYD's passenger sales, the highest share since early 2021. Plug-in hybrids moved the other way, falling 28.1% to 170,567. The wider group also leaned on its premium and specialist brands: Fangchengbao crossed 50,000 monthly deliveries for the first time at 50,258, Denza sold 15,044 and ultra-luxury Yangwang delivered 273. The third-generation Tang went on sale on November 24, priced below its pre-sale range, while rivals also set records — Leapmotor hit 111,823 and Xpeng broke 60,000 for the first time.",
+            "## A target slipping away",
+            "For all the records, the maths for the full year no longer works in BYD's favour. Total deliveries through November stand at 4.12 million, down 1.4% on the same period last year and well short of management's annual target of 5 million to 5.5 million with one month left. The company would need at least 480,522 more sales in December just to match its 2025 total. With China's home market shrinking — retail plug-in sales were down 13% in the first 22 days of November, according to the China Passenger Car Association — BYD's growth now depends on the export engine and its battery-electric line-up carrying it through a price war at home."
+          ],
+          nguon: [
+            { ten: "EVX News", link: "https://evxnews.com/china-ev-delivery-scoreboard-november-2026/" },
+            { ten: "Inside China Auto", link: "https://insidechinaauto.com/2026/12/02/live-blog-november-2026-chinese-nev-sales-and-deliveries/" },
+            { ten: "TradingView (GuruFocus)", link: "https://www.tradingview.com/news/gurufocus:12381186f094b:0-byd-sends-blunt-warning-to-tesla-with-surprising-ev-sales-milestone/" }
+          ],
+          gio: "Morning, Dec 7"
+        },
         {
           tieuDe: "Xiaomi heads to Europe in 2027 — Germany first, with eight dealer groups signed and a 45% tariff waiting",
           anh: ["https://thumb.wikimedia.org/wikipedia/commons/thumb/7/77/Xiaomi_SU7_001.jpg/960px-Xiaomi_SU7_001.jpg", "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d3/Xiaomi_SU7_IMG02.jpg/960px-Xiaomi_SU7_IMG02.jpg", "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3a/Xiaomi_YU7_front.jpg/960px-Xiaomi_YU7_front.jpg", "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/01/Xiaomi_YU7_GT_001.jpg/960px-Xiaomi_YU7_GT_001.jpg", "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/00/Xiaomi_SU7_Ultra_grey_front.jpg/960px-Xiaomi_SU7_Ultra_grey_front.jpg"],
@@ -59,24 +77,6 @@ window.TIN_TUC = {
           ],
           gio: "Morning, Dec 6"
         },
-        {
-          tieuDe: "Hyundai opens its first new Korean plant in 30 years — a 200,000-unit EV factory built around the Genesis GV90",
-          anh: ["https://thumb.wikimedia.org/wikipedia/commons/thumb/e/eb/Hyundai_Ioniq_6_1X7A7083.jpg/960px-Hyundai_Ioniq_6_1X7A7083.jpg", "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/53/Hyundai_Ioniq_6_1X7A7260.jpg/960px-Hyundai_Ioniq_6_1X7A7260.jpg", "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d6/Genesis_GV60_Auto_Zuerich_2023_1X7A1130.jpg/960px-Genesis_GV60_Auto_Zuerich_2023_1X7A1130.jpg", "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9f/Genesis_GV60_1X7A5753.jpg/960px-Genesis_GV60_1X7A5753.jpg", "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/22/Hyundai_Ioniq_6_N_Line_Leonberg_2026_IMG_8591.jpg/960px-Hyundai_Ioniq_6_N_Line_Leonberg_2026_IMG_8591.jpg"],
-          baiViet: [
-            "## A new plant three decades in the making",
-            "Hyundai Motor has completed its first new manufacturing facility in South Korea in 30 years — a dedicated electric vehicle plant at its Ulsan complex, unveiled at a ceremony on December 3. The 2.6 trillion won ($1.97 billion) facility, built over about three years on the site of a former proving ground, has an annual capacity of up to 200,000 electric vehicles and has already begun mass-producing the Genesis GV90, the full-size flagship electric SUV from Hyundai Motor Group's luxury brand. The last time Hyundai opened a new domestic plant was the Asan facility in 1996. The completion ceremony drew around 400 guests, including Group Executive Chair Chung Euisun, Vice Chair Chang Jae-hoon, Hyundai Motor CEO José Muñoz, and South Korean Prime Minister Han Seong-sook.",
-            "## A 'mother factory' for the group's EV push",
-            "The new plant is the sixth assembly plant at the Ulsan complex — the world's largest single automobile manufacturing site — lifting the complex's total annual capacity to about 1.52 million vehicles. Covering 548,000 square metres of land with 225,000 square metres of building space, the facility operates as a software-defined factory, using AI-based quality control and inspection systems alongside advanced production technology at every stage, from press forming to final inspection. Hyundai says the plant will serve as a 'mother factory', incubating electrification know-how to be shared with its production sites in Korea and abroad, while driving exports bound for North America, Europe and the Middle East. The site even has its own solar power system with 15.26 gigawatt-hours of annual capacity, plus naturally lit workspaces and an indoor rest area called Central Park.",
-            "## Why it matters as the EV market cools",
-            "The opening comes as Hyundai is one of the few global automakers still growing EV volumes while the wider market slows: the group delivered about 649,000 EVs in the first ten months of 2026, up 22.3 percent year on year. 'The Ulsan EV Plant is a defining milestone in our shift to future mobility, and it will set the pace for the era of electrification,' Chung said at the ceremony. 'Starting with the GV90, we will share the technology and expertise we gain here with our production sites in Korea and abroad, and Ulsan will lead the future of Korean manufacturing.' Prime Minister Han called the plant the first result of a 42 trillion won investment in the Yeongnam region mega-project announced jointly by the government and Hyundai in July. With the GV90 already rolling off the line since October, the question now is how fast Hyundai can fill the plant's 200,000-unit capacity — and whether the flagship SUV can anchor Genesis as a serious rival to the German luxury brands in the electric era."
-          ],
-          nguon: [
-            { ten: "Yonhap", link: "https://en.yna.co.kr/view/AEN20261203003651320?section=economy-finance/economy" },
-            { ten: "Korea Herald", link: "https://www.koreaherald.com/article/print/10958313" },
-            { ten: "Korea Times", link: "https://www.koreatimes.co.kr/business/companies/20261203/hyundai-motor-completes-19-bil-ev-plant-in-ulsan" }
-          ],
-          gio: "Afternoon, Dec 5"
-        },
 
 
 
@@ -89,6 +89,24 @@ window.TIN_TUC = {
       id: "cong-nghe-mau-moi",
       ten: "🔋 Technology & New Models",
       tin: [
+        {
+          tieuDe: "Waymo picks AMD chips to power its driverless fleet — 4,000 cars today, more than 20,000 by 2027",
+          anh: ["https://thumb.wikimedia.org/wikipedia/commons/thumb/7/75/Waymo_Jaguar_I-Pace_in_San_Francisco_2023_dllu.jpg/960px-Waymo_Jaguar_I-Pace_in_San_Francisco_2023_dllu.jpg", "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6c/Waymo_One_Jaguar_I-Pace_-_02.jpg/960px-Waymo_One_Jaguar_I-Pace_-_02.jpg", "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/62/Waymo_One_Jaguar_I-Pace_-_03.jpg/960px-Waymo_One_Jaguar_I-Pace_-_03.jpg", "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5a/Waymo_Chrysler_Pacifica_driveless_minivan.jpg/960px-Waymo_Chrysler_Pacifica_driveless_minivan.jpg", "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1c/Waymo_Driverless_Car.jpg/960px-Waymo_Driverless_Car.jpg"],
+          baiViet: [
+            "## The chips behind the driver",
+            "Waymo has chosen Advanced Micro Devices to supply the embedded processors for its autonomous ride-hailing platform under a new multiyear strategic partnership. AMD's x86 processors will run the perception, planning and real-time vehicle-control workloads across Waymo's driverless system — the computing core that decides what the car sees, where it goes and how it reacts. Neither company disclosed the value of the deal, but AMD shares rose 8% on the news, and the agreement was announced as Waymo moves from a city-by-city rollout to an industrial-scale build-out.",
+            "## A fivefold fleet bet",
+            "The chip deal underwrites an aggressive growth plan: Waymo aims to grow its fleet from about 4,000 vehicles today to 8,000 by the end of this year and more than 20,000 by the end of 2027, backed by $5 billion in additional debt funding. Hyundai is expected to supply 50,000 Ioniq 5 vehicles for the expansion, and Waymo plans to import 5,100 Zeekr Ojai vehicles, with funding also covering teleoperators and the charging, servicing and garaging infrastructure a fleet that size needs. The company already averages more than 500,000 paid rides a week across 15 US cities — ten times its volume of two years ago — and is now opening its robotaxi service to teenagers in eight of those markets.",
+            "## The global map widens",
+            "Beyond the United States, Waymo is testing robotaxis in London and Tokyo, with further expansion planned in Canada, Singapore and Spain. The AMD partnership matters because it removes a bottleneck: every new city needs not just cars and permits but the computing hardware inside each vehicle, and a dedicated supplier lets Waymo standardise its platform as it scales. The timing is pointed — rival Uber and Hyundai-backed Motional launched fully driverless rides in Las Vegas the same week, and the race is no longer about who can run a robotaxi in one city, but who can manufacture the fleet to run them everywhere."
+          ],
+          nguon: [
+            { ten: "Morningstar (Dow Jones)", link: "https://www.morningstar.com/news/dow-jones/202612016199/waymo-picks-amd-chips-to-power-autonomous-ride-hailing-fleet" },
+            { ten: "Seeking Alpha", link: "https://seekingalpha.com/news/4678111-waymo-partners-with-amd-to-power-ambitious-expansion-plans" },
+            { ten: "Auto Connected Car", link: "https://www.autoconnectedcar.com/2026/12/autonomous-self-driving-vehicle-news-motional-uber-waymo-pony-ai-ford-latitude-ai-plusai-t2-tier-iv-nvidia-whereable-ai-milliman/" }
+          ],
+          gio: "Morning, Dec 7"
+        },
         {
           tieuDe: "Dacia Striker priced from £24,995 in the UK — a hybrid family crossover for nearly £10,000 less than a Qashqai",
           anh: ["https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8d/Dacia_Bigster_DSC_8686.jpg/960px-Dacia_Bigster_DSC_8686.jpg", "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c2/Dacia_Bigster_DSC_9363.jpg/960px-Dacia_Bigster_DSC_9363.jpg", "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9b/Dacia_Duster_III_IMG_8961.jpg/960px-Dacia_Duster_III_IMG_8961.jpg", "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3c/Dacia_Duster_III_GIMS_2024_1X7A2358.jpg/960px-Dacia_Duster_III_GIMS_2024_1X7A2358.jpg", "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/db/Dacia_Sandero_III_1X7A0329.jpg/960px-Dacia_Sandero_III_1X7A0329.jpg"],
@@ -106,24 +124,6 @@ window.TIN_TUC = {
             { ten: "Fleet News", link: "https://www.fleetnews.co.uk/news/dacia-striker" }
           ],
           gio: "Afternoon, Dec 6"
-        },
-        {
-          tieuDe: "Mahindra teases the XEV 9e Stiluxe ahead of its December 8 launch — satin black paint, a brown cabin and a powered Boss Mode",
-          anh: ["https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3e/Mahindra_XEV_9E.jpg/960px-Mahindra_XEV_9E.jpg", "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/27/Mahindra_BE_6_Batman_Edition.jpg/960px-Mahindra_BE_6_Batman_Edition.jpg", "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ef/2023_Mahindra_XUV_400_EL_EV_%2C_Ashiana_Brahmananda%2C_Jamshedpur%2C_Jharkhand%2C_India_%28_Ank_Kumar%2C_Infosys_Limited_%29_01.jpg/960px-2023_Mahindra_XUV_400_EL_EV_%2C_Ashiana_Brahmananda%2C_Jamshedpur%2C_Jharkhand%2C_India_%28_Ank_Kumar%2C_Infosys_Limited_%29_01.jpg", "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/22/2023_Mahindra_XUV_400_EL_EV_%2C_Ashiana_Brahmananda%2C_Jamshedpur%2C_Jharkhand%2C_India_%28_Ank_Kumar%2C_Infosys_Limited_%29_03.jpg/960px-2023_Mahindra_XUV_400_EL_EV_%2C_Ashiana_Brahmananda%2C_Jamshedpur%2C_Jharkhand%2C_India_%28_Ank_Kumar%2C_Infosys_Limited_%29_03.jpg", "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7e/4th_International_Auto_Show%2C_Bangalore_%282025%29_110.jpg/960px-4th_International_Auto_Show%2C_Bangalore_%282025%29_110.jpg"],
-          baiViet: [
-            "## A teaser, four days before the reveal",
-            "Mahindra has teased the XEV 9e Stiluxe, a new special edition of its electric coupe SUV, ahead of its India launch on December 8, 2026. The teaser, posted on the company's social media channels on December 2, shows a satin black exterior finish, a revised brown-and-black cabin theme with all-brown leatherette seat upholstery, a new lighting pattern for the illuminated panoramic glass roof, and a powered Boss Mode for the front passenger seat — a powered unit this time, where the earlier Cineluxe edition made do with a manual one. The Stiluxe is the second special edition of the XEV 9e, following the Cineluxe that went on sale in March, and Mahindra describes it as a model-year 2026 update rather than a facelift, so the coupe-SUV styling stays as it is.",
-            "## What the teaser shows — and what is expected underneath",
-            "Mahindra has not confirmed the full feature list, but the Stiluxe is expected to be based on the top-spec Pack Three, like the Cineluxe before it. That would mean the 79 kWh lithium iron phosphate battery and a single rear-mounted motor producing around 286 hp, with an ARAI-certified range of 656 km and 180 kW DC fast charging that takes the battery from 20 to 80 percent in around 20 minutes. A third 70 kWh battery option is also rumoured, which would bring the XEV 9e in line with the BE 6 Sporteq and XEV 9S. Expected equipment includes 19-inch alloy wheels, a powered tailgate, wireless charging, dual-zone automatic climate control, driver assistance systems, ventilated front seats, a 16-speaker Harman Kardon audio system with Dolby Atmos, an augmented-reality head-up display, and the coast-to-coast triple HD display with Infinity Roof already seen in the teaser.",
-            "## Where it sits in India's electric SUV race",
-            "The standard XEV 9e is currently priced from Rs 21.90 lakh ex-showroom, and the Stiluxe is expected to cost slightly more than the Cineluxe Edition's Rs 29.35 lakh when prices are announced on December 8. The electric SUV competes in the premium segment against the Tata Harrier EV, the MG Hector Tomahawk EV and the BYD Atto 3, and it is built on Mahindra's dedicated INGLO electric skateboard platform. Two special editions in a single year show how central the XEV 9e has become to Mahindra's electric push — and with the Stiluxe landing just as India's EV market heads into its year-end buying season, Mahindra will be hoping the new cabin and the satin black paint are enough to keep its flagship electric SUV ahead of a fast-growing field of rivals."
-          ],
-          nguon: [
-            { ten: "Autocar India", link: "https://www.autocarindia.com/car-news/mahindra-xev-9e-stiluxe-teased-before-december-8-launch-441484" },
-            { ten: "HT Auto", link: "https://auto.hindustantimes.com/auto/electric-vehicles/mahindra-xev-9e-stiluxe-teased-ahead-of-december-8-launch-41796282195569.html" },
-            { ten: "CarWale", link: "https://www.carwale.com/news/mahindra-xev-9e-new-stiluxe-range-teased/" }
-          ],
-          gio: "Morning, Dec 6"
         },
 
 
