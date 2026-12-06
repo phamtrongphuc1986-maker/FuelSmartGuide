@@ -17,12 +17,30 @@
 // turns those lines into H2 subheadings. Articles missing anh still
 // render (placeholder cover), but new articles must not omit it.
 window.TIN_TUC = {
-  capNhat: "Sunday, December 6, 2026 — morning edition",
+  capNhat: "Sunday, December 6, 2026 — afternoon edition",
   nhom: [
     {
       id: "thi-truong-chinh-sach",
       ten: "📊 Vehicle Market & Policy",
       tin: [
+        {
+          tieuDe: "Xiaomi heads to Europe in 2027 — Germany first, with eight dealer groups signed and a 45% tariff waiting",
+          anh: ["https://thumb.wikimedia.org/wikipedia/commons/thumb/7/77/Xiaomi_SU7_001.jpg/960px-Xiaomi_SU7_001.jpg", "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d3/Xiaomi_SU7_IMG02.jpg/960px-Xiaomi_SU7_IMG02.jpg", "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3a/Xiaomi_YU7_front.jpg/960px-Xiaomi_YU7_front.jpg", "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/01/Xiaomi_YU7_GT_001.jpg/960px-Xiaomi_YU7_GT_001.jpg", "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/00/Xiaomi_SU7_Ultra_grey_front.jpg/960px-Xiaomi_SU7_Ultra_grey_front.jpg"],
+          baiViet: [
+            "## Germany first, in the third quarter of 2027",
+            "Xiaomi Auto will enter Europe in 2027, group president Lu Weibing confirmed on the company's third-quarter earnings call on November 24. Germany is the first confirmed sales market, with a launch targeted for the third quarter of 2027, and Xiaomi has already set up a research and development centre in Munich. At the IFA trade show in Berlin in September, the company signed memorandums of understanding with eight leading German dealer groups — including Emil Frey Germany, Ernst Dello and LUEG — to build its sales and service network. Sweden, Spain and Italy are named as test locations for now, with no sales dates confirmed for those three markets.",
+            "## Seven test sites, from the Arctic Circle to the Nurburgring",
+            "Xiaomi is testing its export cars at seven professional facilities across the four countries, covering vehicle functions, high-speed behaviour and adaptation to local conditions. The programme includes the Arjeplog winter-testing facility in northern Sweden and Germany's Nurburgring circuit, where Xiaomi has already set lap records for electric saloons and SUVs with the SU7 Ultra and YU7 GT. The company has also formed a dedicated international business unit led by vice president Yu Liguo, reporting directly to Lu and chief executive Lei Jun, and it is listed as an exhibitor at IAA Mobility in Munich in September 2027. Reports also say Xiaomi has begun recruiting for a role to build a UK dealer network, though no UK launch has been confirmed.",
+            "## The tariff problem no dealer network can fix",
+            "Xiaomi has not confirmed which models it will bring to Europe, though analysts expect the SU7 saloon and the YU7 SUV, along with the performance YU7 GT, to lead the range. The bigger question is price: as a manufacturer classified as non-cooperating in the EU's tariff process, Xiaomi faces a total import duty of 45.3 percent on cars shipped from China, which will squeeze the value-for-money formula that made the SU7 a hit at home. The business itself is growing fast — the new-energy-vehicle and AI division generated 23.9 billion yuan of revenue in the third quarter at a 19.2 percent gross margin, with 100,975 vehicles delivered — but Europe will be the first real test of whether Xiaomi can sell cars profitably outside its home market."
+          ],
+          nguon: [
+            { ten: "electrive", link: "https://www.electrive.com/2026/11/26/xiaomi-prepares-for-eu-market-launch-with-test-drives-across-europe/" },
+            { ten: "CarNewsChina", link: "https://carnewschina.com/2026/11/24/xiaomi-auto-will-start-eu-sales-in-germany-italy-spain-and-sweden-in-2027/" },
+            { ten: "China Daily", link: "https://www.chinadaily.com.cn/a/202611/26/WS6b072b71e4b03ebf8519ea83.html" }
+          ],
+          gio: "Afternoon, Dec 6"
+        },
         {
           tieuDe: "Electric cars outsell petrol across a full year in the EU for the first time — 2.6 million BEVs against 2.5 million petrol cars",
           anh: ["https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7c/Volkswagen_ID.3_Neo_IMG_7255.jpg/960px-Volkswagen_ID.3_Neo_IMG_7255.jpg", "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4a/Volkswagen_ID.3_1X7A1699.jpg/960px-Volkswagen_ID.3_1X7A1699.jpg", "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/22/2020_Volkswagen_ID.3_1st_Front.jpg/960px-2020_Volkswagen_ID.3_1st_Front.jpg", "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9d/Renault_Megane_E-Tech_IAA_2021_1X7A0073.jpg/960px-Renault_Megane_E-Tech_IAA_2021_1X7A0073.jpg", "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/dd/Renault_Megane_E-Tech_1X7A6019.jpg/960px-Renault_Megane_E-Tech_1X7A6019.jpg"],
@@ -59,23 +77,6 @@ window.TIN_TUC = {
           ],
           gio: "Afternoon, Dec 5"
         },
-        {
-          tieuDe: "Global EV growth cools to 6.9% as China slumps — Hyundai surges 22.3% while BYD's lead narrows",
-          anh: ["https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c1/Hyundai_Ioniq_5_IAA_2021_1X7A0189.jpg/960px-Hyundai_Ioniq_5_IAA_2021_1X7A0189.jpg", "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f2/Hyundai_Ioniq_5_N_Line_IMG_3869.jpg/960px-Hyundai_Ioniq_5_N_Line_IMG_3869.jpg", "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4d/Hyundai_Ioniq_5.jpg/960px-Hyundai_Ioniq_5.jpg", "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b5/Hyundai_Ioniq_6_1X7A7258.jpg/960px-Hyundai_Ioniq_6_1X7A7258.jpg", "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5c/Hyundai_Ioniq_6_Auto_Zuerich_2023_1X7A0904.jpg/960px-Hyundai_Ioniq_6_Auto_Zuerich_2023_1X7A0904.jpg"],
-          baiViet: [
-            "## The world's EV market is still growing — just much more slowly",
-            "Global electric vehicle deliveries reached about 18.4 million units in the first ten months of 2026, up 6.9 percent from a year earlier, according to market tracker SNE Research. That is single-digit growth for a market that expanded at double-digit rates for years, and the slowdown has a clear cause: domestic demand in China, the world's largest EV market, is shrinking. October alone delivered about 2.18 million EVs, up 7.3 percent year on year — better than the ten-month average, but far from the boom years. Outside China, the picture looks very different: deliveries grew 30 percent in the first nine months, with Europe up more than 32 percent and Asia excluding China up nearly 75 percent.",
-            "## BYD stays first, but its home market is dragging it down",
-            "China's BYD remained the world's biggest EV maker with about 3.03 million deliveries in January–October, but its volume fell 10.9 percent year on year and its global share slipped from 19.8 percent to 16.5 percent. The damage came at home: BYD's domestic Chinese deliveries dropped 31.1 percent to 1.96 million units, more than wiping out its gains abroad, where sales jumped 80.7 percent in Europe and 109.3 percent in the rest of Asia. Geely ranked second at 1.81 million units, up 1.9 percent, followed by Tesla at 1.43 million, up 10.7 percent. SAIC and Volkswagen rounded out the top five at 1.23 million and 1.17 million units. The fastest risers were further down the table: Chery grew 32.5 percent to 752,000 units and Leapmotor surged 63.1 percent to 711,000.",
-            "## Hyundai is the quiet winner of 2026",
-            "Hyundai Motor Group placed ninth globally with about 649,000 EV deliveries in the first ten months, up 22.3 percent from a year earlier, lifting its market share from 3.1 percent to 3.5 percent. The Korean group grew in double digits across Europe and Asia even as China and the United States — the market's two pillars — both contracted. Its growth was broad-based in emerging markets too: Hyundai's deliveries rose 101.9 percent in Indonesia, 81.3 percent in India, 76.5 percent in Thailand, 75.3 percent in Japan and 70.6 percent in South Korea. SNE Research said the full-year outcome will hinge on three things: whether China's domestic market recovers, how far the US market rebounds, and whether Europe's growth momentum holds — with locally built models and budget EVs from Chinese makers set to be the key competitive variables into 2027."
-          ],
-          nguon: [
-            { ten: "Korea Herald", link: "https://biz.heraldcorp.com/article/10957781" },
-            { ten: "Global Korea Post", link: "https://www.globalkoreapost.co.kr/news/articleView.html?idxno=93074" }
-          ],
-          gio: "Morning, Dec 5"
-        },
 
 
 
@@ -88,6 +89,24 @@ window.TIN_TUC = {
       id: "cong-nghe-mau-moi",
       ten: "🔋 Technology & New Models",
       tin: [
+        {
+          tieuDe: "Dacia Striker priced from £24,995 in the UK — a hybrid family crossover for nearly £10,000 less than a Qashqai",
+          anh: ["https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8d/Dacia_Bigster_DSC_8686.jpg/960px-Dacia_Bigster_DSC_8686.jpg", "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c2/Dacia_Bigster_DSC_9363.jpg/960px-Dacia_Bigster_DSC_9363.jpg", "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9b/Dacia_Duster_III_IMG_8961.jpg/960px-Dacia_Duster_III_IMG_8961.jpg", "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3c/Dacia_Duster_III_GIMS_2024_1X7A2358.jpg/960px-Dacia_Duster_III_GIMS_2024_1X7A2358.jpg", "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/db/Dacia_Sandero_III_1X7A0329.jpg/960px-Dacia_Sandero_III_1X7A0329.jpg"],
+          baiViet: [
+            "## One powertrain, three trims, under £25,000",
+            "Dacia has priced its all-new Striker mid-size hybrid crossover from £24,995 on the road in the UK, with pre-orders opening on December 4 and first deliveries due in early 2027. The range has three trims — Expression at £24,995, Journey at £26,795 and Journey+ at £27,495 — and every one uses the same Hybrid 155 powertrain, so buyers choose on equipment alone. A refundable £200 deposit secures a pre-order through Dacia's website. The Striker takes Dacia into the C-segment, the heart of the European family-car market, with a shape that mixes estate practicality and SUV styling.",
+            "## The familiar Hybrid 155, tuned for economy",
+            "The Striker is sold exclusively with Dacia's Hybrid 155 system: a 1.8-litre four-cylinder petrol engine paired with two electric motors and a 1.4 kWh battery, driving the front wheels through a six-speed automatic gearbox for 155 hp. Dacia quotes up to 67.3 mpg on the WLTP combined cycle and CO2 emissions under 100 g/km. The same powertrain already serves in the Bigster, Duster and Jogger, which should keep running costs and servicing familiar for dealers. Even the base Expression trim comes with 17-inch alloy wheels, a 10.1-inch touchscreen, a seven-inch digital driver display, adaptive cruise control and dual-zone automatic air conditioning; Journey adds 19-inch wheels, heated front seats and steering wheel, connected navigation, a power tailgate and a multi-view camera, while Journey+ adds a panoramic glass roof.",
+            "## Why the price matters more than the badge",
+            "The Striker's starting price is about £10,000 less than the most basic hybrid Nissan Qashqai, roughly £1,500 less than Dacia's own larger Bigster and £5,500 less than the equivalent MG HS Hybrid+. Early reviews call it a brilliant family car before the price is even considered, praising its space, equipment and frugal powertrain while forgiving small refinement niggles. The value play is deliberate: Dacia has built its whole brand on undercutting mainstream rivals, and the Striker extends that logic into the segment where most European families actually buy. If it delivers the promised economy at this price, rivals from Skoda, Nissan and MG will have a problem — and the Striker could become the default choice for buyers who want hybrid running costs without the hybrid premium."
+          ],
+          nguon: [
+            { ten: "The EV Report", link: "https://theevreport.com/dacia-striker-hybrid-uk-price" },
+            { ten: "Auto Express", link: "https://www.autoexpress.co.uk/dacia/striker/371065/new-dacia-striker-2027-review-brilliant-ps25k-estate-almost-has-it-all" },
+            { ten: "Fleet News", link: "https://www.fleetnews.co.uk/news/dacia-striker" }
+          ],
+          gio: "Afternoon, Dec 6"
+        },
         {
           tieuDe: "Mahindra teases the XEV 9e Stiluxe ahead of its December 8 launch — satin black paint, a brown cabin and a powered Boss Mode",
           anh: ["https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3e/Mahindra_XEV_9E.jpg/960px-Mahindra_XEV_9E.jpg", "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/27/Mahindra_BE_6_Batman_Edition.jpg/960px-Mahindra_BE_6_Batman_Edition.jpg", "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ef/2023_Mahindra_XUV_400_EL_EV_%2C_Ashiana_Brahmananda%2C_Jamshedpur%2C_Jharkhand%2C_India_%28_Ank_Kumar%2C_Infosys_Limited_%29_01.jpg/960px-2023_Mahindra_XUV_400_EL_EV_%2C_Ashiana_Brahmananda%2C_Jamshedpur%2C_Jharkhand%2C_India_%28_Ank_Kumar%2C_Infosys_Limited_%29_01.jpg", "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/22/2023_Mahindra_XUV_400_EL_EV_%2C_Ashiana_Brahmananda%2C_Jamshedpur%2C_Jharkhand%2C_India_%28_Ank_Kumar%2C_Infosys_Limited_%29_03.jpg/960px-2023_Mahindra_XUV_400_EL_EV_%2C_Ashiana_Brahmananda%2C_Jamshedpur%2C_Jharkhand%2C_India_%28_Ank_Kumar%2C_Infosys_Limited_%29_03.jpg", "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7e/4th_International_Auto_Show%2C_Bangalore_%282025%29_110.jpg/960px-4th_International_Auto_Show%2C_Bangalore_%282025%29_110.jpg"],
@@ -105,24 +124,6 @@ window.TIN_TUC = {
             { ten: "CarWale", link: "https://www.carwale.com/news/mahindra-xev-9e-new-stiluxe-range-teased/" }
           ],
           gio: "Morning, Dec 6"
-        },
-        {
-          tieuDe: "Honda starts building the ALPHA, its first made-in-India EV — a $20,500 SUV with a 502 km range and a battery-rental option",
-          anh: ["https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e3/Honda_e_1X7A1562.jpg/960px-Honda_e_1X7A1562.jpg", "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b9/Honda_HR-V_Hybrid_DSC_7131.jpg/960px-Honda_HR-V_Hybrid_DSC_7131.jpg", "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2f/Honda_e.jpg/960px-Honda_e.jpg", "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a9/2024_Honda_Prologue_Elite_AWD_%28United_States%29_front_view.png/960px-2024_Honda_Prologue_Elite_AWD_%28United_States%29_front_view.png", "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/53/Honda_Prologue_Washington_DC_Metro_Area%2C_USA.jpg/960px-Honda_Prologue_Washington_DC_Metro_Area%2C_USA.jpg"],
-          baiViet: [
-            "## India's first Honda EV rolls off the line",
-            "Honda Cars India has started production of the ALPHA, its first electric SUV made in India, at its Tapukara plant in Rajasthan. The production start, announced on December 3, follows the model's global debut on December 2, when bookings opened across Honda dealerships in India. Customer deliveries are scheduled to begin in January 2027, with the SUV expected to reach showrooms for physical viewing from mid-December. 'Today is a significant milestone in our electrification journey as we commence production of our first electric vehicle, the Honda ALPHA, at our Tapukara facility,' said Honda Cars India President and CEO Toshiyuki Yanagisawa, calling the start of production a milestone for the company's electrification plans and its commitment to the Make in India initiative.",
-            "## A budget price with a battery-rental twist",
-            "The ALPHA is priced from ₹18.99 lakh (about $20,500) ex-showroom in Delhi, with three trims — Core, Pro and Ultra — and seven exterior colours. A single front-mounted motor produces 165 PS and 196 Nm, fed by a liquid-cooled 51.3 kWh lithium iron phosphate battery from CATL with an ARAI-certified range of 502 km on a full charge. The headline feature is a Battery-as-a-Service option that cuts the starting price to ₹10.89 lakh, with the battery financed separately at an effective usage cost of ₹3.89 per km — plus a 10-year battery warranty and an assured buyback of up to 70 percent after three years, aimed at the two worries that hold back Indian EV buyers: battery longevity and resale value. The ALPHA is the only survivor of Honda's planned Zero series of three EVs after development of the larger 0 SUV and saloon was cancelled in March 2026.",
-            "## India as Honda's export base for Asia",
-            "Honda is positioning India as the ALPHA's sole global production base, with exports planned to Japan and other Asian markets — and the car will also be sold in Europe, according to reports. The model was designed at Honda's Design Centre in Japan and is built alongside the ICE-powered City, Amaze and Elevate at Tapukara. The launch opens Honda's biggest India product offensive in years: the company plans more than 10 new models over the next three to four years across electric, hybrid and CNG powertrains, backed by a ₹1,200 crore production investment and a flexible India-focused platform under its 'Project Ignite' programme. For a Japanese giant that has spent years losing ground in India to rivals racing ahead with SUVs and electrified models, the ALPHA is more than a new product — it is Honda's attempt to reposition India as a development and manufacturing base for its global automobile business."
-          ],
-          nguon: [
-            { ten: "Economic Times", link: "https://economictimes.indiatimes.com/industry/auto/cars-uvs/honda-begins-production-of-first-india-made-electric-suv-alpha-in-rajasthan/articleshow/136409843.cms" },
-            { ten: "Nikkei Asia", link: "https://asia.nikkei.com/business/automobiles/electric-vehicles/honda-debuts-first-india-made-ev-planning-exports-to-other-asian-markets" },
-            { ten: "The Hindu BusinessLine", link: "https://www.thehindubusinessline.com/companies/honda-cars-india-begins-production-of-first-e-suv-honda-alpha-in-india/article71772366.ece" }
-          ],
-          gio: "Afternoon, Dec 5"
         },
 
 
