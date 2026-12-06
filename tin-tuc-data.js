@@ -17,12 +17,30 @@
 // turns those lines into H2 subheadings. Articles missing anh still
 // render (placeholder cover), but new articles must not omit it.
 window.TIN_TUC = {
-  capNhat: "Saturday, December 5, 2026 — afternoon edition",
+  capNhat: "Sunday, December 6, 2026 — morning edition",
   nhom: [
     {
       id: "thi-truong-chinh-sach",
       ten: "📊 Vehicle Market & Policy",
       tin: [
+        {
+          tieuDe: "Electric cars outsell petrol across a full year in the EU for the first time — 2.6 million BEVs against 2.5 million petrol cars",
+          anh: ["https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7c/Volkswagen_ID.3_Neo_IMG_7255.jpg/960px-Volkswagen_ID.3_Neo_IMG_7255.jpg", "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4a/Volkswagen_ID.3_1X7A1699.jpg/960px-Volkswagen_ID.3_1X7A1699.jpg", "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/22/2020_Volkswagen_ID.3_1st_Front.jpg/960px-2020_Volkswagen_ID.3_1st_Front.jpg", "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9d/Renault_Megane_E-Tech_IAA_2021_1X7A0073.jpg/960px-Renault_Megane_E-Tech_IAA_2021_1X7A0073.jpg", "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/dd/Renault_Megane_E-Tech_1X7A6019.jpg/960px-Renault_Megane_E-Tech_1X7A6019.jpg"],
+          baiViet: [
+            "## A first over a full year",
+            "Fully electric cars have outsold petrol cars across the European Union over a full 12 months for the first time. In the year to October 2026, battery-electric vehicles took 23 percent of new car registrations in the EU, just ahead of petrol at 22 percent, according to data from energy think tank Ember published on December 2. That is about 2.63 million electric cars against 2.51 million petrol cars: battery-electric registrations rose 49 percent year on year while petrol registrations fell 20 percent. Electric cars have now outsold petrol in the EU every month since June, and since August they have outsold petrol and diesel combined, with a record 29.7 percent share in September and 29.6 percent in October.",
+            "## Twelve countries have crossed over — but the map is uneven",
+            "Battery-electric cars now outsell petrol in 12 of the 27 EU member states, up from just three a year ago — Denmark, the Netherlands and Sweden — joined by Austria, Belgium, Finland, France, Germany, Ireland, Luxembourg, Malta and Portugal. Denmark leads the way with electric cars at 81 percent of new sales, Finland is just over 50 percent, France is at almost 31 percent and Germany at 27 percent; Germany sold the most electric cars, about 809,000 in 12 months, and Germany and France together accounted for 61 percent of the EU's growth in electric car sales. The laggards are stark: Italy at 8 percent, Spain at 11 percent and Poland at 6 percent. Hybrids remain the biggest single powertrain in the EU at 34.5 percent of sales, followed by plug-in hybrids at around 10 percent and diesel at about 7.5 percent. In the UK, electric cars took 26.6 percent of new sales in the first ten months of 2026 — a bigger share than in the EU — but petrol still took 41.1 percent, although early tracking put UK electric cars at 34.3 percent in November.",
+            "## What is driving the shift — and what comes next",
+            "Two policy moves powered much of the surge: Germany introduced new grants for battery-electric vehicles in January, and France renewed a popular leasing programme in July, while a wave of affordable models from Renault, Volkswagen and several Chinese makers is bringing electric cars close to price parity with petrol cars in Europe. 'Every fully electric car on Europe's roads means less money spent on imported oil and less exposure to oil price shocks,' said Euan Graham, Ember's senior energy analyst. An Ember report in October found the EU's electric car fleet avoided $3.1 billion of oil imports between March and August alone. On the current trend, battery-electric cars are on course to outsell cars powered solely by petrol or diesel on an annual basis in the EU in 2027 — a crossover that would mark the moment the combustion engine stops being the default choice for European car buyers."
+          ],
+          nguon: [
+            { ten: "Electrek", link: "https://electrek.co/2026/12/01/fully-electric-cars-just-outsold-gas-cars-over-a-year-in-an-eu-first/" },
+            { ten: "EV Powered", link: "https://evpowered.co.uk/news/european-ev-sales-outstrip-petrol-over-a-whole-year-for-first-time/" },
+            { ten: "Regit.cars", link: "https://www.regit.cars/car-news/evs-now-outsell-petrol-in-europe-so-why-not-in-the-uk" }
+          ],
+          gio: "Morning, Dec 6"
+        },
         {
           tieuDe: "Hyundai opens its first new Korean plant in 30 years — a 200,000-unit EV factory built around the Genesis GV90",
           anh: ["https://thumb.wikimedia.org/wikipedia/commons/thumb/e/eb/Hyundai_Ioniq_6_1X7A7083.jpg/960px-Hyundai_Ioniq_6_1X7A7083.jpg", "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/53/Hyundai_Ioniq_6_1X7A7260.jpg/960px-Hyundai_Ioniq_6_1X7A7260.jpg", "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d6/Genesis_GV60_Auto_Zuerich_2023_1X7A1130.jpg/960px-Genesis_GV60_Auto_Zuerich_2023_1X7A1130.jpg", "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9f/Genesis_GV60_1X7A5753.jpg/960px-Genesis_GV60_1X7A5753.jpg", "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/22/Hyundai_Ioniq_6_N_Line_Leonberg_2026_IMG_8591.jpg/960px-Hyundai_Ioniq_6_N_Line_Leonberg_2026_IMG_8591.jpg"],
@@ -58,24 +76,6 @@ window.TIN_TUC = {
           ],
           gio: "Morning, Dec 5"
         },
-        {
-          tieuDe: "BYD's Hungarian plant slips to 2027 — its first European car factory is now years behind the original plan",
-          anh: ["https://thumb.wikimedia.org/wikipedia/commons/thumb/4/44/BYD_Dolphin_IAA_2023_1X7A0634.jpg/960px-BYD_Dolphin_IAA_2023_1X7A0634.jpg", "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9f/BYD_Dolphin_%28Global_version%29_IMG_9507.jpg/960px-BYD_Dolphin_%28Global_version%29_IMG_9507.jpg", "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/56/BYD_Atto_2_DSC_8763.jpg/960px-BYD_Atto_2_DSC_8763.jpg", "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3d/BYD_Han_EV_IAA_2023_1X7A0646.jpg/960px-BYD_Han_EV_IAA_2023_1X7A0646.jpg", "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1e/BYD_Han_EV_DSC_8759.jpg/960px-BYD_Han_EV_DSC_8759.jpg"],
-          baiViet: [
-            "## Another delay, announced by the prime minister",
-            "BYD's first European passenger car plant will start operating in 2027, Hungarian Prime Minister Péter Magyar said on Wednesday after meeting BYD chairman Wang Chuanfu and executive vice president Stella Li in Budapest. The Szeged facility is planned to build 300,000 vehicles a year — which Magyar described as Europe's largest electric car factory — and employ more than 10,000 people at full capacity. The 2027 date is the latest in a long series of slips: BYD announced the plant in December 2023 with production originally targeted for the end of 2025, and as recently as October its executives were still promising mass production in the fourth quarter of 2026. BYD's own statement after the meeting gave no date at all, saying only that the plant 'is rising'.",
-            "## A timeline that kept moving",
-            "The history of the delays tells its own story. In July 2025 Reuters reported mass production would slip to 2026, with only tens of thousands of cars in the first year; BYD pushed back and insisted the end-of-2025 target stood. In January 2026 Szeged's mayor said trial production had started, with series production due in the second quarter. In June, Stella Li told Reuters assembly would begin in the fourth quarter of 2026, and in October she repeated that date on Bloomberg TV. But local reporting has since cast doubt on even the trial runs: BYD told the regional government office in late September that trial operation had not yet started, and an inspection on September 30 confirmed it. An October decision split the plant's commissioning into five stages, three of which can begin only in 2027, with the last stage due to close by February 28, 2028.",
-            "## Politics around the project",
-            "The meeting was as much about reassurance as about schedules. Magyar's government, in office since May, has been reviewing the state support and permits granted to big foreign projects, and relations cooled in July when BYD hired Péter Szijjártó — the former foreign minister who negotiated the Szeged deal — as an executive. Magyar said he told Wang that every company operating in Hungary must fully respect Hungarian and EU law, especially on environmental and labour rules; BYD says it is in full compliance, that more than 200 Hungarian suppliers have joined the project since construction began, about 60% of them small and medium businesses, and that jobs will go primarily to local workers. The stakes are high on both sides: Szeged is BYD's flagship European investment, built from farmland in under three years, and the company has already paused its Turkey plant to make Hungary its number one priority. But until regulators clear the site, the 2027 date remains a target rather than a promise — and BYD's European production story stays, for now, a story about a factory rather than cars."
-          ],
-          nguon: [
-            { ten: "Electrek", link: "https://electrek.co/2026/12/03/byd-hungary-szeged-factory-slips-2027/" },
-            { ten: "electrive", link: "https://www.electrive.com/2026/12/03/byd-delays-production-at-hungary-plant-to-2027/" },
-            { ten: "South China Morning Post", link: "https://www.scmp.com/economy/china-economy/article/3376709/byd-chairman-meets-hungary-leader-after-ruffling-feathers-ahead-factory-opening" }
-          ],
-          gio: "Afternoon, Dec 4"
-        },
 
 
 
@@ -88,6 +88,24 @@ window.TIN_TUC = {
       id: "cong-nghe-mau-moi",
       ten: "🔋 Technology & New Models",
       tin: [
+        {
+          tieuDe: "Mahindra teases the XEV 9e Stiluxe ahead of its December 8 launch — satin black paint, a brown cabin and a powered Boss Mode",
+          anh: ["https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3e/Mahindra_XEV_9E.jpg/960px-Mahindra_XEV_9E.jpg", "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/27/Mahindra_BE_6_Batman_Edition.jpg/960px-Mahindra_BE_6_Batman_Edition.jpg", "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ef/2023_Mahindra_XUV_400_EL_EV_%2C_Ashiana_Brahmananda%2C_Jamshedpur%2C_Jharkhand%2C_India_%28_Ank_Kumar%2C_Infosys_Limited_%29_01.jpg/960px-2023_Mahindra_XUV_400_EL_EV_%2C_Ashiana_Brahmananda%2C_Jamshedpur%2C_Jharkhand%2C_India_%28_Ank_Kumar%2C_Infosys_Limited_%29_01.jpg", "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/22/2023_Mahindra_XUV_400_EL_EV_%2C_Ashiana_Brahmananda%2C_Jamshedpur%2C_Jharkhand%2C_India_%28_Ank_Kumar%2C_Infosys_Limited_%29_03.jpg/960px-2023_Mahindra_XUV_400_EL_EV_%2C_Ashiana_Brahmananda%2C_Jamshedpur%2C_Jharkhand%2C_India_%28_Ank_Kumar%2C_Infosys_Limited_%29_03.jpg", "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7e/4th_International_Auto_Show%2C_Bangalore_%282025%29_110.jpg/960px-4th_International_Auto_Show%2C_Bangalore_%282025%29_110.jpg"],
+          baiViet: [
+            "## A teaser, four days before the reveal",
+            "Mahindra has teased the XEV 9e Stiluxe, a new special edition of its electric coupe SUV, ahead of its India launch on December 8, 2026. The teaser, posted on the company's social media channels on December 2, shows a satin black exterior finish, a revised brown-and-black cabin theme with all-brown leatherette seat upholstery, a new lighting pattern for the illuminated panoramic glass roof, and a powered Boss Mode for the front passenger seat — a powered unit this time, where the earlier Cineluxe edition made do with a manual one. The Stiluxe is the second special edition of the XEV 9e, following the Cineluxe that went on sale in March, and Mahindra describes it as a model-year 2026 update rather than a facelift, so the coupe-SUV styling stays as it is.",
+            "## What the teaser shows — and what is expected underneath",
+            "Mahindra has not confirmed the full feature list, but the Stiluxe is expected to be based on the top-spec Pack Three, like the Cineluxe before it. That would mean the 79 kWh lithium iron phosphate battery and a single rear-mounted motor producing around 286 hp, with an ARAI-certified range of 656 km and 180 kW DC fast charging that takes the battery from 20 to 80 percent in around 20 minutes. A third 70 kWh battery option is also rumoured, which would bring the XEV 9e in line with the BE 6 Sporteq and XEV 9S. Expected equipment includes 19-inch alloy wheels, a powered tailgate, wireless charging, dual-zone automatic climate control, driver assistance systems, ventilated front seats, a 16-speaker Harman Kardon audio system with Dolby Atmos, an augmented-reality head-up display, and the coast-to-coast triple HD display with Infinity Roof already seen in the teaser.",
+            "## Where it sits in India's electric SUV race",
+            "The standard XEV 9e is currently priced from Rs 21.90 lakh ex-showroom, and the Stiluxe is expected to cost slightly more than the Cineluxe Edition's Rs 29.35 lakh when prices are announced on December 8. The electric SUV competes in the premium segment against the Tata Harrier EV, the MG Hector Tomahawk EV and the BYD Atto 3, and it is built on Mahindra's dedicated INGLO electric skateboard platform. Two special editions in a single year show how central the XEV 9e has become to Mahindra's electric push — and with the Stiluxe landing just as India's EV market heads into its year-end buying season, Mahindra will be hoping the new cabin and the satin black paint are enough to keep its flagship electric SUV ahead of a fast-growing field of rivals."
+          ],
+          nguon: [
+            { ten: "Autocar India", link: "https://www.autocarindia.com/car-news/mahindra-xev-9e-stiluxe-teased-before-december-8-launch-441484" },
+            { ten: "HT Auto", link: "https://auto.hindustantimes.com/auto/electric-vehicles/mahindra-xev-9e-stiluxe-teased-ahead-of-december-8-launch-41796282195569.html" },
+            { ten: "CarWale", link: "https://www.carwale.com/news/mahindra-xev-9e-new-stiluxe-range-teased/" }
+          ],
+          gio: "Morning, Dec 6"
+        },
         {
           tieuDe: "Honda starts building the ALPHA, its first made-in-India EV — a $20,500 SUV with a 502 km range and a battery-rental option",
           anh: ["https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e3/Honda_e_1X7A1562.jpg/960px-Honda_e_1X7A1562.jpg", "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b9/Honda_HR-V_Hybrid_DSC_7131.jpg/960px-Honda_HR-V_Hybrid_DSC_7131.jpg", "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2f/Honda_e.jpg/960px-Honda_e.jpg", "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a9/2024_Honda_Prologue_Elite_AWD_%28United_States%29_front_view.png/960px-2024_Honda_Prologue_Elite_AWD_%28United_States%29_front_view.png", "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/53/Honda_Prologue_Washington_DC_Metro_Area%2C_USA.jpg/960px-Honda_Prologue_Washington_DC_Metro_Area%2C_USA.jpg"],
@@ -105,24 +123,6 @@ window.TIN_TUC = {
             { ten: "The Hindu BusinessLine", link: "https://www.thehindubusinessline.com/companies/honda-cars-india-begins-production-of-first-e-suv-honda-alpha-in-india/article71772366.ece" }
           ],
           gio: "Afternoon, Dec 5"
-        },
-        {
-          tieuDe: "Tesla triples German registrations in November — but BYD still leads the 2026 race by 1,608 cars",
-          anh: ["https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5c/Tesla_Model_Y_%282025%29_MYLE_Festival_2025_DSC_9565.jpg/960px-Tesla_Model_Y_%282025%29_MYLE_Festival_2025_DSC_9565.jpg", "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/96/Tesla_Model_Y_%282025%29_MYLE_Festival_2025_DSC_9570.jpg/960px-Tesla_Model_Y_%282025%29_MYLE_Festival_2025_DSC_9570.jpg", "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cc/Tesla_Gigafactory_4_DJI_20230728123435.JPG/960px-Tesla_Gigafactory_4_DJI_20230728123435.JPG", "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5c/Tesla_Model_Y_1X7A6211.jpg/960px-Tesla_Model_Y_1X7A6211.jpg", "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bd/Tesla_Model_Y_Standard_front_view_dllu.jpg/960px-Tesla_Model_Y_Standard_front_view_dllu.jpg"],
-          baiViet: [
-            "## A record month for electric cars in Germany",
-            "Tesla registered 6,292 new cars in Germany in November, up 256.9 percent from 1,763 a year earlier, according to figures Germany's Federal Motor Transport Authority (KBA) published on December 3. It was more than double Tesla's October total of 2,932 and lifted the company's share of all new passenger-car registrations to 2.4 percent. The surge came as Germany's whole market went electric: 99,389 new battery-electric cars were registered in November, up 78.3 percent year on year, taking a record 38.0 percent of the 261,709-car market — up from just over one in five a year before. Average CO2 emissions of newly registered cars fell 21.4 percent to 77.2 grams per kilometre.",
-            "## BYD still had the bigger month — and the bigger year",
-            "For all of Tesla's growth, BYD still registered more cars in November: 7,681, up 90.8 percent year on year. That widened BYD's lead for the year from 219 cars at the end of October to 1,608 at the end of November. BYD stands at 55,642 registrations for January through November and Tesla at 54,034, with one month left to count. Both brands have roughly tripled their German volume this year — BYD is up 189.8 percent and Tesla 211.3 percent. One caveat matters: the KBA's brand table does not split powertrains, so BYD's total includes plug-in hybrids and range extenders that Tesla does not sell. Every Tesla is battery-electric.",
-            "## December will decide the crown",
-            "Tesla's German registrations follow its quarterly delivery cycle, jumping in the last month of each quarter: 9,252 cars in March, 7,768 in June and 12,552 in September, beating BYD every time. December is a quarter-end month, and Tesla now needs to beat BYD by 1,609 cars in it to finish the year ahead. If BYD grows again in December — November was its own best month of 2026 — Tesla will need a month closer to September's 12,552 than June's 7,768. Either way, the duel has already transformed Germany's biggest EV market: two brands that barely registered three years ago now sit at 2.0 percent of the total market each, and the electric share of new cars has never been higher."
-          ],
-          nguon: [
-            { ten: "EVXL", link: "https://evxl.co/2026/12/03/tesla-germany-registrations-triple-november-byd-lead-1608/" },
-            { ten: "Tesla North", link: "https://teslanorth.com/2026/12/03/tesla-germany-november-2026-registrations/" },
-            { ten: "The EV Report", link: "https://theevreport.com/germany-ev-registrations-november-2026-bev-share-38-percent" }
-          ],
-          gio: "Morning, Dec 5"
         },
 
 
