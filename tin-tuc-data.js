@@ -17,12 +17,30 @@
 // turns those lines into H2 subheadings. Articles missing anh still
 // render (placeholder cover), but new articles must not omit it.
 window.TIN_TUC = {
-  capNhat: "Monday, December 7, 2026 — morning edition",
+  capNhat: "Monday, December 7, 2026 — afternoon edition",
   nhom: [
     {
       id: "thi-truong-chinh-sach",
       ten: "📊 Vehicle Market & Policy",
       tin: [
+        {
+          tieuDe: "India's EV sales nearly doubled in November — 33,420 cars, but the 2030 target is still a long way off",
+          anh: ["https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ad/Tata_Nexon_EV_in_Hyderabad_02.jpg/960px-Tata_Nexon_EV_in_Hyderabad_02.jpg", "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ea/2020_Tata_Nexon_EV_%28India%29_front_view.png/960px-2020_Tata_Nexon_EV_%28India%29_front_view.png", "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ef/2023_Mahindra_XUV_400_EL_EV_%2C_Ashiana_Brahmananda%2C_Jamshedpur%2C_Jharkhand%2C_India_%28_Ank_Kumar%2C_Infosys_Limited_%29_01.jpg/960px-2023_Mahindra_XUV_400_EL_EV_%2C_Ashiana_Brahmananda%2C_Jamshedpur%2C_Jharkhand%2C_India_%28_Ank_Kumar%2C_Infosys_Limited_%29_01.jpg", "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d4/Mahindra_XUV300.jpg/960px-Mahindra_XUV300.jpg", "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1a/Electric_car_charging_station_in_Begumpet%2C_Hyderabad.jpg/960px-Electric_car_charging_station_in_Begumpet%2C_Hyderabad.jpg"],
+          baiViet: [
+            "## Registrations jump 95.5% in a month",
+            "Electric passenger vehicle registrations in India nearly doubled year on year in November, rising 95.5% to 33,420 units, according to data from the government's VAHAN portal covering ten major electric carmakers. EVs accounted for 7.34% of passenger vehicle retail sales in the month, up from 4.12% a year earlier, and cumulative registrations in January–November crossed 320,000 units, up 86.6% year on year. The growth far outpaced the broader passenger vehicle market, which expanded 10.74% in November, and followed a strong festive season in which EV registrations during the 42-day festive period rose 72.91% to 52,104 units.",
+            "## New launches widen the choice",
+            "A flood of new models has been the main engine of growth. Tata Motors has expanded its range with the Sierra EV and Harrier EV, Mahindra has added the XEV 9S and XUV 3XO EV, Kia has launched the Syros EV, and VinFast — which entered India with the VF6 and VF7 — has added to the choice in the mass market. Premium buyers have also had new options, with Mercedes-Benz launching the GLC Electric in November and MINI introducing the Cooper SE Paul Smith Edition, while Honda made its global debut in India for the Alpha electric SUV on December 2, priced from Rs 18.99 lakh with deliveries from January 2027.",
+            "## The 30% target is still distant",
+            "For all the momentum, electric cars still account for less than a tenth of passenger vehicle sales, leaving considerable ground to cover against India's ambition of EVs making up 30% of new vehicle sales by 2030. The pipeline is set to widen further in the first quarter of 2027, with localised models such as the Honda Alpha, Hyundai's compact EV (codenamed HE1i) and Maruti Suzuki's seven-seater YMC electric MPV, while Tata readies a three-row Safari EV and its standalone luxury Avinya sub-brand and Mahindra prepares the BE 07. The market is shifting from early-adopter subcompacts to high-volume family SUVs — but the next few years will decide whether that is enough to close the gap to the 2030 goal."
+          ],
+          nguon: [
+            { ten: "Moneycontrol (via TradingView)", link: "https://www.tradingview.com/news/moneycontrol:b15a0a040094b:0-electric-car-sales-nearly-double-in-november-as-ev-penetration-rises-2030-target-still-some-distance-away/" },
+            { ten: "Pradesh24News (Autocar Professional)", link: "https://pradesh24news.in/mahindra-xev-9e-stiluxe-launch-december-8/" },
+            { ten: "AutoHot Weekly", link: "https://www.autohot.top/weekly?lang=en" }
+          ],
+          gio: "Afternoon, Dec 7"
+        },
         {
           tieuDe: "BYD tops 500,000 NEVs in November for the first time in 2026 — exports, not China, did the heavy lifting",
           anh: ["https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1f/BYD_Seal_U_IAA_2023_1X7A0045.jpg/960px-BYD_Seal_U_IAA_2023_1X7A0045.jpg", "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/ff/BYD_Seal_IAA_2023_1X7A0371.jpg/960px-BYD_Seal_IAA_2023_1X7A0371.jpg", "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/78/BYD_Atto_3_1X7A6495.jpg/960px-BYD_Atto_3_1X7A6495.jpg", "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/10/BYD_Atto_3_Evo_IMG_7851.jpg/960px-BYD_Atto_3_Evo_IMG_7851.jpg", "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/60/BYD_Auto%2C_IAA_Summit_2023%2C_Munich_%28P1110783%29.jpg/960px-BYD_Auto%2C_IAA_Summit_2023%2C_Munich_%28P1110783%29.jpg"],
@@ -59,24 +77,6 @@ window.TIN_TUC = {
           ],
           gio: "Afternoon, Dec 6"
         },
-        {
-          tieuDe: "Electric cars outsell petrol across a full year in the EU for the first time — 2.6 million BEVs against 2.5 million petrol cars",
-          anh: ["https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7c/Volkswagen_ID.3_Neo_IMG_7255.jpg/960px-Volkswagen_ID.3_Neo_IMG_7255.jpg", "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4a/Volkswagen_ID.3_1X7A1699.jpg/960px-Volkswagen_ID.3_1X7A1699.jpg", "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/22/2020_Volkswagen_ID.3_1st_Front.jpg/960px-2020_Volkswagen_ID.3_1st_Front.jpg", "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9d/Renault_Megane_E-Tech_IAA_2021_1X7A0073.jpg/960px-Renault_Megane_E-Tech_IAA_2021_1X7A0073.jpg", "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/dd/Renault_Megane_E-Tech_1X7A6019.jpg/960px-Renault_Megane_E-Tech_1X7A6019.jpg"],
-          baiViet: [
-            "## A first over a full year",
-            "Fully electric cars have outsold petrol cars across the European Union over a full 12 months for the first time. In the year to October 2026, battery-electric vehicles took 23 percent of new car registrations in the EU, just ahead of petrol at 22 percent, according to data from energy think tank Ember published on December 2. That is about 2.63 million electric cars against 2.51 million petrol cars: battery-electric registrations rose 49 percent year on year while petrol registrations fell 20 percent. Electric cars have now outsold petrol in the EU every month since June, and since August they have outsold petrol and diesel combined, with a record 29.7 percent share in September and 29.6 percent in October.",
-            "## Twelve countries have crossed over — but the map is uneven",
-            "Battery-electric cars now outsell petrol in 12 of the 27 EU member states, up from just three a year ago — Denmark, the Netherlands and Sweden — joined by Austria, Belgium, Finland, France, Germany, Ireland, Luxembourg, Malta and Portugal. Denmark leads the way with electric cars at 81 percent of new sales, Finland is just over 50 percent, France is at almost 31 percent and Germany at 27 percent; Germany sold the most electric cars, about 809,000 in 12 months, and Germany and France together accounted for 61 percent of the EU's growth in electric car sales. The laggards are stark: Italy at 8 percent, Spain at 11 percent and Poland at 6 percent. Hybrids remain the biggest single powertrain in the EU at 34.5 percent of sales, followed by plug-in hybrids at around 10 percent and diesel at about 7.5 percent. In the UK, electric cars took 26.6 percent of new sales in the first ten months of 2026 — a bigger share than in the EU — but petrol still took 41.1 percent, although early tracking put UK electric cars at 34.3 percent in November.",
-            "## What is driving the shift — and what comes next",
-            "Two policy moves powered much of the surge: Germany introduced new grants for battery-electric vehicles in January, and France renewed a popular leasing programme in July, while a wave of affordable models from Renault, Volkswagen and several Chinese makers is bringing electric cars close to price parity with petrol cars in Europe. 'Every fully electric car on Europe's roads means less money spent on imported oil and less exposure to oil price shocks,' said Euan Graham, Ember's senior energy analyst. An Ember report in October found the EU's electric car fleet avoided $3.1 billion of oil imports between March and August alone. On the current trend, battery-electric cars are on course to outsell cars powered solely by petrol or diesel on an annual basis in the EU in 2027 — a crossover that would mark the moment the combustion engine stops being the default choice for European car buyers."
-          ],
-          nguon: [
-            { ten: "Electrek", link: "https://electrek.co/2026/12/01/fully-electric-cars-just-outsold-gas-cars-over-a-year-in-an-eu-first/" },
-            { ten: "EV Powered", link: "https://evpowered.co.uk/news/european-ev-sales-outstrip-petrol-over-a-whole-year-for-first-time/" },
-            { ten: "Regit.cars", link: "https://www.regit.cars/car-news/evs-now-outsell-petrol-in-europe-so-why-not-in-the-uk" }
-          ],
-          gio: "Morning, Dec 6"
-        },
 
 
 
@@ -89,6 +89,24 @@ window.TIN_TUC = {
       id: "cong-nghe-mau-moi",
       ten: "🔋 Technology & New Models",
       tin: [
+        {
+          tieuDe: "BMW hands over its first new i3 sedans in Munich — and the 100-year-old plant goes all-electric",
+          anh: ["https://thumb.wikimedia.org/wikipedia/commons/thumb/1/17/BMW_i4_IAA_2021_1X7A0307.jpg/960px-BMW_i4_IAA_2021_1X7A0307.jpg", "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9b/BMW_i4_M50_1X7A7379.jpg/960px-BMW_i4_M50_1X7A7379.jpg", "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3e/2024_BMW_i4_IMG_0146.jpg/960px-2024_BMW_i4_IMG_0146.jpg", "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/ff/BMW_3_SERIES_LWB_SEDAN_%28G28%29_China_%283%29.jpg/960px-BMW_3_SERIES_LWB_SEDAN_%28G28%29_China_%283%29.jpg", "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/87/BMW_3_SERIES_LWB_SEDAN_%28G28%29_China_%286%29.jpg/960px-BMW_3_SERIES_LWB_SEDAN_%28G28%29_China_%286%29.jpg"],
+          baiViet: [
+            "## Two customers collect their cars on the line",
+            "BMW has handed over the keys to the first customers of its new all-electric i3 sedan — and the handover happened right on the factory floor. On November 30, two buyers, Siegfried Maurer and Dr. Tobias Theil, collected their cars beside the production line at BMW's historic plant in Munich, with plant chief Peter Weber and Munich branch head Bernd Döpke doing the honours. Series production of the i3 began at the plant in August 2026, less than four months before the first deliveries, and the car is the second series-production model built on BMW's Neue Klasse architecture after the iX3 SUV.",
+            "## 912 km of range and 400 kW charging",
+            "The i3 is the electric answer to the 3 Series, built on sixth-generation BMW eDrive technology with an 800-volt architecture and cylindrical battery cells. The flagship i3 50 xDrive pairs two motors for 345 kW (463 hp) and is rated at up to 912 km (567 miles) of WLTP range in Europe, with 400 kW DC fast charging that can add up to 423 km of range in ten minutes under suitable conditions and a 10–80% charge in as little as 21 minutes. Below it sits the i3 40 xDrive with 275 kW and up to 710 km of WLTP range. In the United States, reservations opened in late September with a $1,000 deposit, the 50 xDrive starts at $62,850 including destination, and deliveries are scheduled for the first quarter of 2027 with an EPA-estimated 446–468 miles of range.",
+            "## A century-old plant turns fully electric",
+            "The delivery is also a milestone for the factory itself. BMW's main plant in Munich has built combustion-engine cars for over a century, but a revamp costing around €650 million has rebuilt its body shop, assembly and logistics while production kept running — and from 2027 the site will build only fully electric vehicles. The Munich upgrade is part of a wider two-billion-euro commitment to anchor next-generation vehicle and battery manufacturing in Germany. Demand has been strong: order books opened ahead of schedule in June, and the iX3, the first Neue Klasse model, topped 100,000 European orders within a year. The i3 now has to prove that the electric 3 Series can carry the same weight for the brand."
+          ],
+          nguon: [
+            { ten: "InsideEVs", link: "https://insideevs.com/news/817311/bmw-i3-first-deliveries-us-next" },
+            { ten: "electrive", link: "https://www.electrive.com/2026/12/01/bmw-hands-over-first-two-i3-units-to-customers-at-its-home-plant/" },
+            { ten: "Race24 (BMW Group)", link: "https://www.race24.asia/en-us/articles/43693" }
+          ],
+          gio: "Afternoon, Dec 7"
+        },
         {
           tieuDe: "Waymo picks AMD chips to power its driverless fleet — 4,000 cars today, more than 20,000 by 2027",
           anh: ["https://thumb.wikimedia.org/wikipedia/commons/thumb/7/75/Waymo_Jaguar_I-Pace_in_San_Francisco_2023_dllu.jpg/960px-Waymo_Jaguar_I-Pace_in_San_Francisco_2023_dllu.jpg", "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6c/Waymo_One_Jaguar_I-Pace_-_02.jpg/960px-Waymo_One_Jaguar_I-Pace_-_02.jpg", "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/62/Waymo_One_Jaguar_I-Pace_-_03.jpg/960px-Waymo_One_Jaguar_I-Pace_-_03.jpg", "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5a/Waymo_Chrysler_Pacifica_driveless_minivan.jpg/960px-Waymo_Chrysler_Pacifica_driveless_minivan.jpg", "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1c/Waymo_Driverless_Car.jpg/960px-Waymo_Driverless_Car.jpg"],
@@ -106,24 +124,6 @@ window.TIN_TUC = {
             { ten: "Auto Connected Car", link: "https://www.autoconnectedcar.com/2026/12/autonomous-self-driving-vehicle-news-motional-uber-waymo-pony-ai-ford-latitude-ai-plusai-t2-tier-iv-nvidia-whereable-ai-milliman/" }
           ],
           gio: "Morning, Dec 7"
-        },
-        {
-          tieuDe: "Dacia Striker priced from £24,995 in the UK — a hybrid family crossover for nearly £10,000 less than a Qashqai",
-          anh: ["https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8d/Dacia_Bigster_DSC_8686.jpg/960px-Dacia_Bigster_DSC_8686.jpg", "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c2/Dacia_Bigster_DSC_9363.jpg/960px-Dacia_Bigster_DSC_9363.jpg", "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9b/Dacia_Duster_III_IMG_8961.jpg/960px-Dacia_Duster_III_IMG_8961.jpg", "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3c/Dacia_Duster_III_GIMS_2024_1X7A2358.jpg/960px-Dacia_Duster_III_GIMS_2024_1X7A2358.jpg", "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/db/Dacia_Sandero_III_1X7A0329.jpg/960px-Dacia_Sandero_III_1X7A0329.jpg"],
-          baiViet: [
-            "## One powertrain, three trims, under £25,000",
-            "Dacia has priced its all-new Striker mid-size hybrid crossover from £24,995 on the road in the UK, with pre-orders opening on December 4 and first deliveries due in early 2027. The range has three trims — Expression at £24,995, Journey at £26,795 and Journey+ at £27,495 — and every one uses the same Hybrid 155 powertrain, so buyers choose on equipment alone. A refundable £200 deposit secures a pre-order through Dacia's website. The Striker takes Dacia into the C-segment, the heart of the European family-car market, with a shape that mixes estate practicality and SUV styling.",
-            "## The familiar Hybrid 155, tuned for economy",
-            "The Striker is sold exclusively with Dacia's Hybrid 155 system: a 1.8-litre four-cylinder petrol engine paired with two electric motors and a 1.4 kWh battery, driving the front wheels through a six-speed automatic gearbox for 155 hp. Dacia quotes up to 67.3 mpg on the WLTP combined cycle and CO2 emissions under 100 g/km. The same powertrain already serves in the Bigster, Duster and Jogger, which should keep running costs and servicing familiar for dealers. Even the base Expression trim comes with 17-inch alloy wheels, a 10.1-inch touchscreen, a seven-inch digital driver display, adaptive cruise control and dual-zone automatic air conditioning; Journey adds 19-inch wheels, heated front seats and steering wheel, connected navigation, a power tailgate and a multi-view camera, while Journey+ adds a panoramic glass roof.",
-            "## Why the price matters more than the badge",
-            "The Striker's starting price is about £10,000 less than the most basic hybrid Nissan Qashqai, roughly £1,500 less than Dacia's own larger Bigster and £5,500 less than the equivalent MG HS Hybrid+. Early reviews call it a brilliant family car before the price is even considered, praising its space, equipment and frugal powertrain while forgiving small refinement niggles. The value play is deliberate: Dacia has built its whole brand on undercutting mainstream rivals, and the Striker extends that logic into the segment where most European families actually buy. If it delivers the promised economy at this price, rivals from Skoda, Nissan and MG will have a problem — and the Striker could become the default choice for buyers who want hybrid running costs without the hybrid premium."
-          ],
-          nguon: [
-            { ten: "The EV Report", link: "https://theevreport.com/dacia-striker-hybrid-uk-price" },
-            { ten: "Auto Express", link: "https://www.autoexpress.co.uk/dacia/striker/371065/new-dacia-striker-2027-review-brilliant-ps25k-estate-almost-has-it-all" },
-            { ten: "Fleet News", link: "https://www.fleetnews.co.uk/news/dacia-striker" }
-          ],
-          gio: "Afternoon, Dec 6"
         },
 
 
