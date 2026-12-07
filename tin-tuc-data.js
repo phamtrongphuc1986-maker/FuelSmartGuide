@@ -17,12 +17,27 @@
 // turns those lines into H2 subheadings. Articles missing anh still
 // render (placeholder cover), but new articles must not omit it.
 window.TIN_TUC = {
-  capNhat: "Monday, December 7, 2026 — afternoon edition",
+  capNhat: "Tuesday, December 8, 2026 — morning edition",
   nhom: [
     {
       id: "thi-truong-chinh-sach",
       ten: "📊 Vehicle Market & Policy",
       tin: [
+        {
+          tieuDe: "EU Moves Closer to 90% CO2 Target for 2035 and Tougher 'Made in Europe' EV Rules",
+          anh: ["https://thumb.wikimedia.org/wikipedia/commons/thumb/6/61/European_Parliament_building_Brussels_1.jpg/960px-European_Parliament_building_Brussels_1.jpg", "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b7/Flag_of_Europe.svg/960px-Flag_of_Europe.svg.png", "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4d/Hyundai_Ioniq_5.jpg/960px-Hyundai_Ioniq_5.jpg", "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/86/Toyota_bZ4X_1X7A7052.jpg/960px-Toyota_bZ4X_1X7A7052.jpg", "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8b/Vehicle_plug-in_charging_station.jpg/960px-Vehicle_plug-in_charging_station.jpg"],
+          baiViet: [
+            "## A softer 2035 target takes shape in Brussels. Ireland, which holds the rotating presidency of the Council of the European Union, circulated a new compromise draft to member states on December 5 that would set the 2035 fleet CO2 reduction target for new cars at 90 percent, down from the 100 percent cut that would have effectively ended sales of new petrol and diesel cars. Unlike the European Commission proposal from late last year, the Irish draft would drop the requirement to compensate for the remaining 10 percent through low-carbon steel or alternative fuels. It would also let up to 4 percent of a carmaker's new fleet run exclusively on renewable fuels, and offer special credits for small electric cars and for using low-carbon steel or aluminium. EU ambassadors are due to vote on the package on December 9, after which negotiations with the European Parliament would begin.",
+            "## 'Made in Europe' rules redraw who qualifies for support. Alongside the emissions target, the draft advances the Industrial Accelerator Act, which ties access to subsidies and government contracts to local production and aims to lift industrial manufacturing to 20 percent of the EU economy by 2035, from about 14 percent today. The push reflects how fast Chinese brands have grown in Europe, taking almost 11 percent of the market in the second quarter of 2026, according to Schmidt Automotive Research. Eurostat data shows the EU imported 15 billion euros worth of electric cars last year, with China supplying 42 percent, South Korea 27 percent and Japan 9 percent. The Irish draft would count cars assembled in Britain, Switzerland and Norway, as well as components from Japan and South Korea, as local content, while excluding Turkey, a major production hub for both Toyota and Hyundai.",
+            "## Toyota and Hyundai feel the squeeze first. The two Asian carmakers are the bloc's fourth and fifth largest sellers, with about 664,000 Toyotas and 658,000 Hyundai and Kia vehicles sold in the EU in the first ten months of the year, yet almost all of Toyota's electric cars sold in Europe are imported from outside the bloc. Analysts warn that losing access to EV subsidies would dent their zero-emission sales, and for Toyota it could also force cuts to hybrid and petrol output to stay within fleet emissions limits. Officials in Tokyo and Seoul have lobbied hard against the plan, with both countries' leaders raising the issue with the German chancellor, and France and Germany have suggested any concessions should require non-EU countries to align with EU trade defences, including tariffs on Chinese EVs. A final agreed text is not expected until early next year, but the direction is clear: building EVs inside Europe is fast becoming the price of selling them there."
+          ],
+          nguon: [
+            { ten: "Reuters", link: "https://www.reuters.com/business/autos-transportation/toyota-hyundai-risk-getting-squeezed-by-made-europe-rules-aimed-china-2026-12-01/" },
+            { ten: "Reuters", link: "https://live.euronext.com/en/financial-news/ireland-makes-new-proposals-car-co2-emissions-made-europe" },
+            { ten: "The Japan Times", link: "https://www.japantimes.co.jp/business/2026/12/06/companies/eu-new-climate-rules-cars/" }
+          ],
+          gio: "Morning, Dec 8"
+        },
         {
           tieuDe: "India's EV sales nearly doubled in November — 33,420 cars, but the 2030 target is still a long way off",
           anh: ["https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ad/Tata_Nexon_EV_in_Hyderabad_02.jpg/960px-Tata_Nexon_EV_in_Hyderabad_02.jpg", "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ea/2020_Tata_Nexon_EV_%28India%29_front_view.png/960px-2020_Tata_Nexon_EV_%28India%29_front_view.png", "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ef/2023_Mahindra_XUV_400_EL_EV_%2C_Ashiana_Brahmananda%2C_Jamshedpur%2C_Jharkhand%2C_India_%28_Ank_Kumar%2C_Infosys_Limited_%29_01.jpg/960px-2023_Mahindra_XUV_400_EL_EV_%2C_Ashiana_Brahmananda%2C_Jamshedpur%2C_Jharkhand%2C_India_%28_Ank_Kumar%2C_Infosys_Limited_%29_01.jpg", "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d4/Mahindra_XUV300.jpg/960px-Mahindra_XUV300.jpg", "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1a/Electric_car_charging_station_in_Begumpet%2C_Hyderabad.jpg/960px-Electric_car_charging_station_in_Begumpet%2C_Hyderabad.jpg"],
@@ -59,24 +74,6 @@ window.TIN_TUC = {
           ],
           gio: "Morning, Dec 7"
         },
-        {
-          tieuDe: "Xiaomi heads to Europe in 2027 — Germany first, with eight dealer groups signed and a 45% tariff waiting",
-          anh: ["https://thumb.wikimedia.org/wikipedia/commons/thumb/7/77/Xiaomi_SU7_001.jpg/960px-Xiaomi_SU7_001.jpg", "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d3/Xiaomi_SU7_IMG02.jpg/960px-Xiaomi_SU7_IMG02.jpg", "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3a/Xiaomi_YU7_front.jpg/960px-Xiaomi_YU7_front.jpg", "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/01/Xiaomi_YU7_GT_001.jpg/960px-Xiaomi_YU7_GT_001.jpg", "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/00/Xiaomi_SU7_Ultra_grey_front.jpg/960px-Xiaomi_SU7_Ultra_grey_front.jpg"],
-          baiViet: [
-            "## Germany first, in the third quarter of 2027",
-            "Xiaomi Auto will enter Europe in 2027, group president Lu Weibing confirmed on the company's third-quarter earnings call on November 24. Germany is the first confirmed sales market, with a launch targeted for the third quarter of 2027, and Xiaomi has already set up a research and development centre in Munich. At the IFA trade show in Berlin in September, the company signed memorandums of understanding with eight leading German dealer groups — including Emil Frey Germany, Ernst Dello and LUEG — to build its sales and service network. Sweden, Spain and Italy are named as test locations for now, with no sales dates confirmed for those three markets.",
-            "## Seven test sites, from the Arctic Circle to the Nurburgring",
-            "Xiaomi is testing its export cars at seven professional facilities across the four countries, covering vehicle functions, high-speed behaviour and adaptation to local conditions. The programme includes the Arjeplog winter-testing facility in northern Sweden and Germany's Nurburgring circuit, where Xiaomi has already set lap records for electric saloons and SUVs with the SU7 Ultra and YU7 GT. The company has also formed a dedicated international business unit led by vice president Yu Liguo, reporting directly to Lu and chief executive Lei Jun, and it is listed as an exhibitor at IAA Mobility in Munich in September 2027. Reports also say Xiaomi has begun recruiting for a role to build a UK dealer network, though no UK launch has been confirmed.",
-            "## The tariff problem no dealer network can fix",
-            "Xiaomi has not confirmed which models it will bring to Europe, though analysts expect the SU7 saloon and the YU7 SUV, along with the performance YU7 GT, to lead the range. The bigger question is price: as a manufacturer classified as non-cooperating in the EU's tariff process, Xiaomi faces a total import duty of 45.3 percent on cars shipped from China, which will squeeze the value-for-money formula that made the SU7 a hit at home. The business itself is growing fast — the new-energy-vehicle and AI division generated 23.9 billion yuan of revenue in the third quarter at a 19.2 percent gross margin, with 100,975 vehicles delivered — but Europe will be the first real test of whether Xiaomi can sell cars profitably outside its home market."
-          ],
-          nguon: [
-            { ten: "electrive", link: "https://www.electrive.com/2026/11/26/xiaomi-prepares-for-eu-market-launch-with-test-drives-across-europe/" },
-            { ten: "CarNewsChina", link: "https://carnewschina.com/2026/11/24/xiaomi-auto-will-start-eu-sales-in-germany-italy-spain-and-sweden-in-2027/" },
-            { ten: "China Daily", link: "https://www.chinadaily.com.cn/a/202611/26/WS6b072b71e4b03ebf8519ea83.html" }
-          ],
-          gio: "Afternoon, Dec 6"
-        },
 
 
 
@@ -89,6 +86,21 @@ window.TIN_TUC = {
       id: "cong-nghe-mau-moi",
       ten: "🔋 Technology & New Models",
       tin: [
+        {
+          tieuDe: "Mahindra XEV 9e Stiluxe Arrives Today with Starlit Roof and Powered Boss Mode",
+          anh: ["https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3e/Mahindra_XEV_9E.jpg/960px-Mahindra_XEV_9E.jpg", "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/27/Mahindra_BE_6_Batman_Edition.jpg/960px-Mahindra_BE_6_Batman_Edition.jpg", "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1d/Electric_Car_and_Electric_Vehicle_Charging_Station_at_Government_Secretariat%2C_Thiruvananthapuram.jpg/960px-Electric_Car_and_Electric_Vehicle_Charging_Station_at_Government_Secretariat%2C_Thiruvananthapuram.jpg", "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2a/Green_Vehicle_Expo_2025_%28Bangalore_International_Exhibition_Centre%29_06.jpg/960px-Green_Vehicle_Expo_2025_%28Bangalore_International_Exhibition_Centre%29_06.jpg", "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/05/Hyatt-Regency-Delhi-powers-up-for-an-eco-friendly-future-by-installing-electric-charging-points-for-cars-.jpg/960px-Hyatt-Regency-Delhi-powers-up-for-an-eco-friendly-future-by-installing-electric-charging-points-for-cars-.jpg"],
+          baiViet: [
+            "## A new series, not a limited edition. Mahindra launches the XEV 9e Stiluxe in India on December 8, 2026, adding a permanent new series to its electric coupe-SUV line-up rather than a short-run special. The name blends Style and Luxury, and the Stiluxe follows the Cineluxe edition introduced in March this year. Teasers released ahead of the launch show a dark bluish-grey exterior with a satin or matte-style finish, plus dedicated Stiluxe badging on the rear quarter panel and C-pillar to set it apart from the standard car and the Cineluxe. Full variant details and pricing are expected to be confirmed at the launch event itself.",
+            "## A warmer cabin takes centre stage. The biggest changes are inside, where the Cineluxe's Nocturne Black leatherette gives way to a tan shade, likely Chestnut Brown, spreading across the seats, door pads, steering wheel and dashboard for a lighter, more premium feel. The illuminated panoramic glass roof gains a new Infinity Roof pattern, a dotted lighting design that creates a starry effect in the cabin and is expected to change in sync with the music playing inside. The teaser also confirms a powered Boss Mode, letting rear passengers adjust the front passenger seat electrically for extra legroom, replacing the manual setup on the standard XEV 9e and Cineluxe. The familiar triple 12.3-inch screen layout carries over, and the Stiluxe is expected to build on the range-topping Pack Three trim, which brings 19-inch alloy wheels, a powered tailgate, a 16-speaker Harman Kardon system with Dolby Atmos, wireless charging and driver assistance features.",
+            "## Familiar hardware underneath the new look. The Stiluxe is a model-year update rather than a facelift, so the coupe-SUV styling and mechanical package are expected to carry over unchanged. Built on Mahindra's dedicated INGLO electric platform, the XEV 9e is offered with 59 kWh and 79 kWh battery packs, and the Stiluxe is tipped to use the larger unit, as the Cineluxe does, with a 286 hp rear-mounted motor driving the rear wheels and a claimed ARAI range of 656 km. Reports also suggest Mahindra could add a third 70 kWh battery option to the range. The standard XEV 9e is priced from Rs 21.90 lakh, while the Cineluxe costs Rs 29.35 lakh, so the Stiluxe is expected to sit slightly above that. The launch underlines how India's homegrown EV makers are now competing on cabin experience and design as much as on range and price."
+          ],
+          nguon: [
+            { ten: "Autocar India", link: "https://www.autocarindia.com/car-news/mahindra-xev-9e-stiluxe-teased-before-december-8-launch-441484" },
+            { ten: "NDTV Auto", link: "https://www.ndtv.com/auto/mahindra-xev-9e-stiluxe-edition-to-launch-in-india-tomorrow-what-to-expect-12429422" },
+            { ten: "CarWale", link: "https://www.carwale.com/news/mahindra-xev-9e-new-stiluxe-range-teased/" }
+          ],
+          gio: "Morning, Dec 8"
+        },
         {
           tieuDe: "BMW hands over its first new i3 sedans in Munich — and the 100-year-old plant goes all-electric",
           anh: ["https://thumb.wikimedia.org/wikipedia/commons/thumb/1/17/BMW_i4_IAA_2021_1X7A0307.jpg/960px-BMW_i4_IAA_2021_1X7A0307.jpg", "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9b/BMW_i4_M50_1X7A7379.jpg/960px-BMW_i4_M50_1X7A7379.jpg", "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3e/2024_BMW_i4_IMG_0146.jpg/960px-2024_BMW_i4_IMG_0146.jpg", "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/ff/BMW_3_SERIES_LWB_SEDAN_%28G28%29_China_%283%29.jpg/960px-BMW_3_SERIES_LWB_SEDAN_%28G28%29_China_%283%29.jpg", "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/87/BMW_3_SERIES_LWB_SEDAN_%28G28%29_China_%286%29.jpg/960px-BMW_3_SERIES_LWB_SEDAN_%28G28%29_China_%286%29.jpg"],
@@ -106,24 +118,6 @@ window.TIN_TUC = {
             { ten: "Race24 (BMW Group)", link: "https://www.race24.asia/en-us/articles/43693" }
           ],
           gio: "Afternoon, Dec 7"
-        },
-        {
-          tieuDe: "Waymo picks AMD chips to power its driverless fleet — 4,000 cars today, more than 20,000 by 2027",
-          anh: ["https://thumb.wikimedia.org/wikipedia/commons/thumb/7/75/Waymo_Jaguar_I-Pace_in_San_Francisco_2023_dllu.jpg/960px-Waymo_Jaguar_I-Pace_in_San_Francisco_2023_dllu.jpg", "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6c/Waymo_One_Jaguar_I-Pace_-_02.jpg/960px-Waymo_One_Jaguar_I-Pace_-_02.jpg", "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/62/Waymo_One_Jaguar_I-Pace_-_03.jpg/960px-Waymo_One_Jaguar_I-Pace_-_03.jpg", "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5a/Waymo_Chrysler_Pacifica_driveless_minivan.jpg/960px-Waymo_Chrysler_Pacifica_driveless_minivan.jpg", "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1c/Waymo_Driverless_Car.jpg/960px-Waymo_Driverless_Car.jpg"],
-          baiViet: [
-            "## The chips behind the driver",
-            "Waymo has chosen Advanced Micro Devices to supply the embedded processors for its autonomous ride-hailing platform under a new multiyear strategic partnership. AMD's x86 processors will run the perception, planning and real-time vehicle-control workloads across Waymo's driverless system — the computing core that decides what the car sees, where it goes and how it reacts. Neither company disclosed the value of the deal, but AMD shares rose 8% on the news, and the agreement was announced as Waymo moves from a city-by-city rollout to an industrial-scale build-out.",
-            "## A fivefold fleet bet",
-            "The chip deal underwrites an aggressive growth plan: Waymo aims to grow its fleet from about 4,000 vehicles today to 8,000 by the end of this year and more than 20,000 by the end of 2027, backed by $5 billion in additional debt funding. Hyundai is expected to supply 50,000 Ioniq 5 vehicles for the expansion, and Waymo plans to import 5,100 Zeekr Ojai vehicles, with funding also covering teleoperators and the charging, servicing and garaging infrastructure a fleet that size needs. The company already averages more than 500,000 paid rides a week across 15 US cities — ten times its volume of two years ago — and is now opening its robotaxi service to teenagers in eight of those markets.",
-            "## The global map widens",
-            "Beyond the United States, Waymo is testing robotaxis in London and Tokyo, with further expansion planned in Canada, Singapore and Spain. The AMD partnership matters because it removes a bottleneck: every new city needs not just cars and permits but the computing hardware inside each vehicle, and a dedicated supplier lets Waymo standardise its platform as it scales. The timing is pointed — rival Uber and Hyundai-backed Motional launched fully driverless rides in Las Vegas the same week, and the race is no longer about who can run a robotaxi in one city, but who can manufacture the fleet to run them everywhere."
-          ],
-          nguon: [
-            { ten: "Morningstar (Dow Jones)", link: "https://www.morningstar.com/news/dow-jones/202612016199/waymo-picks-amd-chips-to-power-autonomous-ride-hailing-fleet" },
-            { ten: "Seeking Alpha", link: "https://seekingalpha.com/news/4678111-waymo-partners-with-amd-to-power-ambitious-expansion-plans" },
-            { ten: "Auto Connected Car", link: "https://www.autoconnectedcar.com/2026/12/autonomous-self-driving-vehicle-news-motional-uber-waymo-pony-ai-ford-latitude-ai-plusai-t2-tier-iv-nvidia-whereable-ai-milliman/" }
-          ],
-          gio: "Morning, Dec 7"
         },
 
 
