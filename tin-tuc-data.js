@@ -17,12 +17,27 @@
 // turns those lines into H2 subheadings. Articles missing anh still
 // render (placeholder cover), but new articles must not omit it.
 window.TIN_TUC = {
-  capNhat: "Tuesday, December 8, 2026 — morning edition",
+  capNhat: "Tuesday, December 8, 2026 — afternoon edition",
   nhom: [
     {
       id: "thi-truong-chinh-sach",
       ten: "📊 Vehicle Market & Policy",
       tin: [
+        {
+          tieuDe: "Electric Cars Outsell Petrol in the EU Over a Full Year for the First Time",
+          anh: ["https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7b/Volkswagen_ID.4_GTX_1X7A0301.jpg/960px-Volkswagen_ID.4_GTX_1X7A0301.jpg", "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/eb/Volkswagen_ID.7_Tourer_IMG_4198.jpg/960px-Volkswagen_ID.7_Tourer_IMG_4198.jpg", "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a2/Renault_5_E-Tech_GIMS_2024_1X7A2227.jpg/960px-Renault_5_E-Tech_GIMS_2024_1X7A2227.jpg", "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/94/Renault_5_E-Tech_Electric_DSC_7281.jpg/960px-Renault_5_E-Tech_Electric_DSC_7281.jpg", "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/67/Volkswagen_ID._Buzz_1X7A626_in_Munich.jpg/960px-Volkswagen_ID._Buzz_1X7A626_in_Munich.jpg"],
+          baiViet: [
+            "## A 23% to 22% crossover, twelve months in the making. Fully electric cars have outsold petrol-only cars across the European Union over a full 12-month period for the first time, according to new analysis from energy think tank Ember. In the twelve months to October 2026, drivers registered about 2.6 million battery-electric vehicles, giving them 23 percent of new car registrations, against roughly 2.5 million petrol cars at 22 percent. Battery-electric registrations rose 49 percent compared with the previous twelve months, while petrol registrations fell 20 percent. The lead is no longer a one-month curiosity: fully electric models have outsold petrol every month since June, and since August they have beaten petrol and diesel combined on a monthly basis. In October alone they reached a 29.6 percent share, just short of September's record 29.7 percent.",
+            "## Germany and France drove the shift — but the map is uneven. The two largest markets delivered 61 percent of the growth in electric registrations, and both now register more electric cars than petrol ones. Germany alone registered about 809,000 fully electric cars over the period, while in France electrics took nearly 31 percent of registrations, more than double petrol's share of just under 15 percent. Twelve of the 27 member states now sell more battery-electrics than petrol cars, up from just three a year earlier. Denmark led the bloc with an 81.3 percent electric share, followed by Finland at 50.3 percent and the Netherlands at 46.2 percent. The laggards remain stark: petrol still leads in Italy at 19 percent against 8 percent electric, in Spain at 21 percent against 11 percent, and in Poland at 29 percent against 6 percent. Ember's analysts credit a wave of cheaper models, tightening EU emissions standards and fuel prices that, while down from their 2022 peaks, remain about 9 percent above pre-war levels.",
+            "## Hybrids still lead — and oil is already losing. One qualification matters: hybrids that do not plug in remained the most popular powertrain, at roughly 34 to 36 percent of registrations, so combustion engines have not been beaten across the board. Even so, Ember expects battery-electrics to outsell petrol and diesel combined over a full year in 2027, and its tracker found electric cars hitting record market shares in 49 of the 56 countries it follows, from south-east Asia to Latin America. The shift already shows up in energy trade: electric cars on Europe's roads replaced crude oil worth around 3.1 billion dollars between March and August alone. As Ember's senior energy analyst Euan Graham put it, the milestone has been a long time coming — and every fully electric car on the road means less money spent on imported oil and less exposure to oil price shocks."
+          ],
+          nguon: [
+            { ten: "InsideEVs", link: "https://insideevs.com/news/817558/evs-outsell-gas-cars-europe/" },
+            { ten: "E&T (The IET)", link: "https://eandt.theiet.org/2026/12/02/electric-cars-outsell-petrol-eu-over-full-year-first-time" },
+            { ten: "Grist", link: "https://grist.org/transportation/electric-vehicles-are-now-outselling-gasoline-cars-in-europe/" }
+          ],
+          gio: "Afternoon, Dec 8"
+        },
         {
           tieuDe: "EU Moves Closer to 90% CO2 Target for 2035 and Tougher 'Made in Europe' EV Rules",
           anh: ["https://thumb.wikimedia.org/wikipedia/commons/thumb/6/61/European_Parliament_building_Brussels_1.jpg/960px-European_Parliament_building_Brussels_1.jpg", "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b7/Flag_of_Europe.svg/960px-Flag_of_Europe.svg.png", "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4d/Hyundai_Ioniq_5.jpg/960px-Hyundai_Ioniq_5.jpg", "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/86/Toyota_bZ4X_1X7A7052.jpg/960px-Toyota_bZ4X_1X7A7052.jpg", "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8b/Vehicle_plug-in_charging_station.jpg/960px-Vehicle_plug-in_charging_station.jpg"],
@@ -56,24 +71,6 @@ window.TIN_TUC = {
           ],
           gio: "Afternoon, Dec 7"
         },
-        {
-          tieuDe: "BYD tops 500,000 NEVs in November for the first time in 2026 — exports, not China, did the heavy lifting",
-          anh: ["https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1f/BYD_Seal_U_IAA_2023_1X7A0045.jpg/960px-BYD_Seal_U_IAA_2023_1X7A0045.jpg", "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/ff/BYD_Seal_IAA_2023_1X7A0371.jpg/960px-BYD_Seal_IAA_2023_1X7A0371.jpg", "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/78/BYD_Atto_3_1X7A6495.jpg/960px-BYD_Atto_3_1X7A6495.jpg", "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/10/BYD_Atto_3_Evo_IMG_7851.jpg/960px-BYD_Atto_3_Evo_IMG_7851.jpg", "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/60/BYD_Auto%2C_IAA_Summit_2023%2C_Munich_%28P1110783%29.jpg/960px-BYD_Auto%2C_IAA_Summit_2023%2C_Munich_%28P1110783%29.jpg"],
-          baiViet: [
-            "## A record month built abroad",
-            "BYD sold 500,170 new energy vehicles in November, its first month above half a million units in 2026 and its best monthly result since December 2024, when it sold 514,809. Sales rose 4.2% from a year earlier and 2.0% from October, extending the company's run to seven straight months of annual growth. The headline number, though, hides a split: overseas sales jumped 31% year on year to 172,834 — more than a third of everything BYD sold — while sales inside China fell 6% to 327,336, down for the 19th month in a row. Cumulative overseas deliveries for the first eleven months reached about 1.69 million, up 84.7% on the same period last year.",
-            "## The mix keeps tilting electric",
-            "Battery-electric passenger cars set a record for the fourth month running at 322,520, up 35.8% year on year and 5.5% from October — 65.4% of BYD's passenger sales, the highest share since early 2021. Plug-in hybrids moved the other way, falling 28.1% to 170,567. The wider group also leaned on its premium and specialist brands: Fangchengbao crossed 50,000 monthly deliveries for the first time at 50,258, Denza sold 15,044 and ultra-luxury Yangwang delivered 273. The third-generation Tang went on sale on November 24, priced below its pre-sale range, while rivals also set records — Leapmotor hit 111,823 and Xpeng broke 60,000 for the first time.",
-            "## A target slipping away",
-            "For all the records, the maths for the full year no longer works in BYD's favour. Total deliveries through November stand at 4.12 million, down 1.4% on the same period last year and well short of management's annual target of 5 million to 5.5 million with one month left. The company would need at least 480,522 more sales in December just to match its 2025 total. With China's home market shrinking — retail plug-in sales were down 13% in the first 22 days of November, according to the China Passenger Car Association — BYD's growth now depends on the export engine and its battery-electric line-up carrying it through a price war at home."
-          ],
-          nguon: [
-            { ten: "EVX News", link: "https://evxnews.com/china-ev-delivery-scoreboard-november-2026/" },
-            { ten: "Inside China Auto", link: "https://insidechinaauto.com/2026/12/02/live-blog-november-2026-chinese-nev-sales-and-deliveries/" },
-            { ten: "TradingView (GuruFocus)", link: "https://www.tradingview.com/news/gurufocus:12381186f094b:0-byd-sends-blunt-warning-to-tesla-with-surprising-ev-sales-milestone/" }
-          ],
-          gio: "Morning, Dec 7"
-        },
 
 
 
@@ -86,6 +83,21 @@ window.TIN_TUC = {
       id: "cong-nghe-mau-moi",
       ten: "🔋 Technology & New Models",
       tin: [
+        {
+          tieuDe: "The World's First Self-Driving Electric Tracked Vehicle Just Delivered Parcels in Arctic Sweden",
+          anh: ["https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d4/Hagglunds_BV206_All_Terrain_Tracked_Vehicles_in_Norway_MOD_45153737.jpg/960px-Hagglunds_BV206_All_Terrain_Tracked_Vehicles_in_Norway_MOD_45153737.jpg", "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/81/Military_vehicle_Bv206_in_Jaeger_Brigade_1997.jpg/960px-Military_vehicle_Bv206_in_Jaeger_Brigade_1997.jpg", "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/89/Royal_Marine_BV206_Vehicle_Training_in_Norway_MOD_45146012.jpg/960px-Royal_Marine_BV206_Vehicle_Training_in_Norway_MOD_45146012.jpg", "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d2/Snowcat_Tracked_Vehicle_in_Snowy_Range_Mountains%2C_Wyoming_%2855296974929%29.jpg/960px-Snowcat_Tracked_Vehicle_in_Snowy_Range_Mountains%2C_Wyoming_%2855296974929%29.jpg", "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/84/Tracked_vehicle_in_Antarctica.JPG/960px-Tracked_vehicle_in_Antarctica.JPG"],
+          baiViet: [
+            "## A BV206, a battery and no driver. Between December 1 and 3, a self-driving, electrified tracked vehicle was tested in Hallnas and Vindeln in Sweden's Vasterbotten region, in what the project partners believe is the first time an electrified tracked vehicle has been operated autonomously anywhere in the world. The research project is led by the Swedish National Road and Transport Research Institute (VTI) and funded by the innovation agency Vinnova. The vehicle started life as a Hagglands BV206 all-terrain tracked carrier, electrified by Vattenfall Eldistribution with an approximately 85 kWh battery that withstands temperatures down to minus 40 degrees Celsius and fast-charges to 80 percent in 20 to 30 minutes. Its driver is Einride's Einride Driver software, operating at SAE Level 4, which takes over the entire driving task within a defined area without human intervention. Top speed is around 35 km/h, with an estimated operating time of about one working day at a moderate pace.",
+            "## Parcels, not just a demo run. The demonstration was deliberately tied to a real local service: residents of Vindeln could collect their packages from a parcel locker mounted on the vehicle at the marketplace, using a code sent to their phones. The machine ran in demanding winter conditions while doing the deliveries, which is the point of the exercise — proving that autonomous transport can work where snow, darkness and distance make conventional logistics expensive. For Einride, the test also proves its software is vehicle-agnostic: the same Einride Driver previously used on the company's own electric trucks has now been adapted to a tracked vehicle, acting as a virtual driver across very different machines. The partners say they could find no evidence of any earlier autonomous run of an electrified tracked vehicle.",
+            "## Civil service and defence in one machine. The project has an explicit dual purpose: to make everyday life easier in sparsely populated areas, especially in winter, and to strengthen Sweden's civil and military preparedness through dual-use technology. Project manager Pia Kristiansson of VTI said testing the technology in real winter conditions together with local partners is crucial to the research, and that the insights will feed both rural services and the country's total defence planning. Einride, founded in Stockholm in 2016 and now listed on Nasdaq, presents the run as evidence that autonomy is moving beyond highways and city streets into the environments where people actually struggle to get supplies. The next question is whether the same package — tracked, electric, driverless — can be scaled from a three-day demonstration into a service that remote communities can rely on all winter."
+          ],
+          nguon: [
+            { ten: "InsideEVs", link: "https://insideevs.com/news/817949/self-driving-tracked-electric-vehicle/" },
+            { ten: "electrive", link: "https://www.electrive.com/2026/12/04/autonomous-tracked-supply-vehicle-tested-in-sweden/" },
+            { ten: "VTI", link: "https://www.vti.se/en/archives/news/archives/2026-12-04-self-driving-tracked-vehicle-tested-in-northern-sweden" }
+          ],
+          gio: "Afternoon, Dec 8"
+        },
         {
           tieuDe: "Mahindra XEV 9e Stiluxe Arrives Today with Starlit Roof and Powered Boss Mode",
           anh: ["https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3e/Mahindra_XEV_9E.jpg/960px-Mahindra_XEV_9E.jpg", "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/27/Mahindra_BE_6_Batman_Edition.jpg/960px-Mahindra_BE_6_Batman_Edition.jpg", "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1d/Electric_Car_and_Electric_Vehicle_Charging_Station_at_Government_Secretariat%2C_Thiruvananthapuram.jpg/960px-Electric_Car_and_Electric_Vehicle_Charging_Station_at_Government_Secretariat%2C_Thiruvananthapuram.jpg", "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2a/Green_Vehicle_Expo_2025_%28Bangalore_International_Exhibition_Centre%29_06.jpg/960px-Green_Vehicle_Expo_2025_%28Bangalore_International_Exhibition_Centre%29_06.jpg", "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/05/Hyatt-Regency-Delhi-powers-up-for-an-eco-friendly-future-by-installing-electric-charging-points-for-cars-.jpg/960px-Hyatt-Regency-Delhi-powers-up-for-an-eco-friendly-future-by-installing-electric-charging-points-for-cars-.jpg"],
@@ -100,24 +112,6 @@ window.TIN_TUC = {
             { ten: "CarWale", link: "https://www.carwale.com/news/mahindra-xev-9e-new-stiluxe-range-teased/" }
           ],
           gio: "Morning, Dec 8"
-        },
-        {
-          tieuDe: "BMW hands over its first new i3 sedans in Munich — and the 100-year-old plant goes all-electric",
-          anh: ["https://thumb.wikimedia.org/wikipedia/commons/thumb/1/17/BMW_i4_IAA_2021_1X7A0307.jpg/960px-BMW_i4_IAA_2021_1X7A0307.jpg", "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9b/BMW_i4_M50_1X7A7379.jpg/960px-BMW_i4_M50_1X7A7379.jpg", "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3e/2024_BMW_i4_IMG_0146.jpg/960px-2024_BMW_i4_IMG_0146.jpg", "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/ff/BMW_3_SERIES_LWB_SEDAN_%28G28%29_China_%283%29.jpg/960px-BMW_3_SERIES_LWB_SEDAN_%28G28%29_China_%283%29.jpg", "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/87/BMW_3_SERIES_LWB_SEDAN_%28G28%29_China_%286%29.jpg/960px-BMW_3_SERIES_LWB_SEDAN_%28G28%29_China_%286%29.jpg"],
-          baiViet: [
-            "## Two customers collect their cars on the line",
-            "BMW has handed over the keys to the first customers of its new all-electric i3 sedan — and the handover happened right on the factory floor. On November 30, two buyers, Siegfried Maurer and Dr. Tobias Theil, collected their cars beside the production line at BMW's historic plant in Munich, with plant chief Peter Weber and Munich branch head Bernd Döpke doing the honours. Series production of the i3 began at the plant in August 2026, less than four months before the first deliveries, and the car is the second series-production model built on BMW's Neue Klasse architecture after the iX3 SUV.",
-            "## 912 km of range and 400 kW charging",
-            "The i3 is the electric answer to the 3 Series, built on sixth-generation BMW eDrive technology with an 800-volt architecture and cylindrical battery cells. The flagship i3 50 xDrive pairs two motors for 345 kW (463 hp) and is rated at up to 912 km (567 miles) of WLTP range in Europe, with 400 kW DC fast charging that can add up to 423 km of range in ten minutes under suitable conditions and a 10–80% charge in as little as 21 minutes. Below it sits the i3 40 xDrive with 275 kW and up to 710 km of WLTP range. In the United States, reservations opened in late September with a $1,000 deposit, the 50 xDrive starts at $62,850 including destination, and deliveries are scheduled for the first quarter of 2027 with an EPA-estimated 446–468 miles of range.",
-            "## A century-old plant turns fully electric",
-            "The delivery is also a milestone for the factory itself. BMW's main plant in Munich has built combustion-engine cars for over a century, but a revamp costing around €650 million has rebuilt its body shop, assembly and logistics while production kept running — and from 2027 the site will build only fully electric vehicles. The Munich upgrade is part of a wider two-billion-euro commitment to anchor next-generation vehicle and battery manufacturing in Germany. Demand has been strong: order books opened ahead of schedule in June, and the iX3, the first Neue Klasse model, topped 100,000 European orders within a year. The i3 now has to prove that the electric 3 Series can carry the same weight for the brand."
-          ],
-          nguon: [
-            { ten: "InsideEVs", link: "https://insideevs.com/news/817311/bmw-i3-first-deliveries-us-next" },
-            { ten: "electrive", link: "https://www.electrive.com/2026/12/01/bmw-hands-over-first-two-i3-units-to-customers-at-its-home-plant/" },
-            { ten: "Race24 (BMW Group)", link: "https://www.race24.asia/en-us/articles/43693" }
-          ],
-          gio: "Afternoon, Dec 7"
         },
 
 
