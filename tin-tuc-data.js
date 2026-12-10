@@ -17,12 +17,27 @@
 // turns those lines into H2 subheadings. Articles missing anh still
 // render (placeholder cover), but new articles must not omit it.
 window.TIN_TUC = {
-  capNhat: "Tuesday, December 8, 2026 — afternoon edition",
+  capNhat: "Thursday, December 10, 2026 — afternoon edition",
   nhom: [
     {
       id: "thi-truong-chinh-sach",
       ten: "📊 Vehicle Market & Policy",
       tin: [
+        {
+          tieuDe: "China's NEV Sales Top 2 Million in a Month for the First Time — BEVs Do the Heavy Lifting",
+          anh: ["https://thumb.wikimedia.org/wikipedia/commons/thumb/7/78/BYD_Atto_3_1X7A6495.jpg/960px-BYD_Atto_3_1X7A6495.jpg", "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7b/NIO_ET5_IMG_8291.jpg/960px-NIO_ET5_IMG_8291.jpg", "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8d/XPeng_P7%2B_IAA_2025_DSC_2059.jpg/960px-XPeng_P7%2B_IAA_2025_DSC_2059.jpg", "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/10/BYD_Atto_3_Evo_IMG_7851.jpg/960px-BYD_Atto_3_Evo_IMG_7851.jpg", "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/ca/NIO_ET5_Touring_Motorworld_Munich_1X7A0042.jpg/960px-NIO_ET5_Touring_Motorworld_Munich_1X7A0042.jpg"],
+          baiViet: [
+            "## Two million in a single month. China's new energy vehicle (NEV) sales topped 2 million units for the first time in November, reaching a record 2.05 million, according to data released on Thursday by the China Association of Automobile Manufacturers (CAAM). The figure was up 12.5 percent year on year and 5.7 percent on October's 1.94 million, setting a new monthly record. Battery electric vehicles did the heavy lifting: November BEV sales hit a record 1.493 million units, up 27.6 percent from a year earlier and 10.3 percent above October. Plug-in hybrids moved the other way, falling 14.5 percent to 557,000 units, widening the split inside the NEV market.",
+            "## Two in three new cars is now an NEV. NEVs accounted for a record 66.4 percent of China's total auto sales in November, up from 64.3 percent in October and above 60 percent for the fifth month in a row. The milestone came even as the overall market shrank: total vehicle sales fell 9.9 percent to 3.09 million units. Exports were the other engine of growth — NEV exports jumped 86.9 percent to 562,000 units, just below October's record and equal to 27.4 percent of all NEV sales. In the first eleven months of the year, cumulative NEV sales reached 16.46 million units, up 11.4 percent and accounting for 56 percent of total auto sales. Retail data from the China Passenger Car Association tells the same story from the showroom floor: NEVs took 72.6 percent of passenger-car retail sales in November, the first time above 70 percent, while retail sales of conventional cars fell 48 percent.",
+            "## A record built on exports, not the home market. Beneath the headline, the domestic market is still under pressure: domestic NEV sales slipped 2.2 percent year on year to 1.489 million units, the twelfth straight month of decline, and overall domestic auto sales have now fallen more than 20 percent year on year for eight consecutive months. CAAM said automakers rushed to capture policy windows and hit year-end targets in November, which lifted production and sales from October. The split matters for everyone else in the industry: with NEV exports up nearly 87 percent and total vehicle exports reaching 1.032 million units in November alone, China's electric transition is increasingly an export story — and the competition it brings to Europe, Southeast Asia and Latin America will only sharpen in 2027."
+          ],
+          nguon: [
+            { ten: "CnEVPost", link: "https://cnevpost.com/2026/12/10/china-nov-2026-nev-sales-caam/" },
+            { ten: "China EV Pulse", link: "https://www.chinaevpulse.com/posts/2026-12-10-china-november-nev-sales-reach-record-2-05-million-caam-says" },
+            { ten: "The Thursday Times", link: "https://thursdaytimes.com/2026/12/08/news/economy/china-car-sales-november-ev-share-passes-70/?tr=de" }
+          ],
+          gio: "Afternoon, Dec 10"
+        },
         {
           tieuDe: "Electric Cars Outsell Petrol in the EU Over a Full Year for the First Time",
           anh: ["https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7b/Volkswagen_ID.4_GTX_1X7A0301.jpg/960px-Volkswagen_ID.4_GTX_1X7A0301.jpg", "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/eb/Volkswagen_ID.7_Tourer_IMG_4198.jpg/960px-Volkswagen_ID.7_Tourer_IMG_4198.jpg", "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a2/Renault_5_E-Tech_GIMS_2024_1X7A2227.jpg/960px-Renault_5_E-Tech_GIMS_2024_1X7A2227.jpg", "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/94/Renault_5_E-Tech_Electric_DSC_7281.jpg/960px-Renault_5_E-Tech_Electric_DSC_7281.jpg", "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/67/Volkswagen_ID._Buzz_1X7A626_in_Munich.jpg/960px-Volkswagen_ID._Buzz_1X7A626_in_Munich.jpg"],
@@ -53,24 +68,6 @@ window.TIN_TUC = {
           ],
           gio: "Morning, Dec 8"
         },
-        {
-          tieuDe: "India's EV sales nearly doubled in November — 33,420 cars, but the 2030 target is still a long way off",
-          anh: ["https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ad/Tata_Nexon_EV_in_Hyderabad_02.jpg/960px-Tata_Nexon_EV_in_Hyderabad_02.jpg", "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ea/2020_Tata_Nexon_EV_%28India%29_front_view.png/960px-2020_Tata_Nexon_EV_%28India%29_front_view.png", "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ef/2023_Mahindra_XUV_400_EL_EV_%2C_Ashiana_Brahmananda%2C_Jamshedpur%2C_Jharkhand%2C_India_%28_Ank_Kumar%2C_Infosys_Limited_%29_01.jpg/960px-2023_Mahindra_XUV_400_EL_EV_%2C_Ashiana_Brahmananda%2C_Jamshedpur%2C_Jharkhand%2C_India_%28_Ank_Kumar%2C_Infosys_Limited_%29_01.jpg", "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d4/Mahindra_XUV300.jpg/960px-Mahindra_XUV300.jpg", "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1a/Electric_car_charging_station_in_Begumpet%2C_Hyderabad.jpg/960px-Electric_car_charging_station_in_Begumpet%2C_Hyderabad.jpg"],
-          baiViet: [
-            "## Registrations jump 95.5% in a month",
-            "Electric passenger vehicle registrations in India nearly doubled year on year in November, rising 95.5% to 33,420 units, according to data from the government's VAHAN portal covering ten major electric carmakers. EVs accounted for 7.34% of passenger vehicle retail sales in the month, up from 4.12% a year earlier, and cumulative registrations in January–November crossed 320,000 units, up 86.6% year on year. The growth far outpaced the broader passenger vehicle market, which expanded 10.74% in November, and followed a strong festive season in which EV registrations during the 42-day festive period rose 72.91% to 52,104 units.",
-            "## New launches widen the choice",
-            "A flood of new models has been the main engine of growth. Tata Motors has expanded its range with the Sierra EV and Harrier EV, Mahindra has added the XEV 9S and XUV 3XO EV, Kia has launched the Syros EV, and VinFast — which entered India with the VF6 and VF7 — has added to the choice in the mass market. Premium buyers have also had new options, with Mercedes-Benz launching the GLC Electric in November and MINI introducing the Cooper SE Paul Smith Edition, while Honda made its global debut in India for the Alpha electric SUV on December 2, priced from Rs 18.99 lakh with deliveries from January 2027.",
-            "## The 30% target is still distant",
-            "For all the momentum, electric cars still account for less than a tenth of passenger vehicle sales, leaving considerable ground to cover against India's ambition of EVs making up 30% of new vehicle sales by 2030. The pipeline is set to widen further in the first quarter of 2027, with localised models such as the Honda Alpha, Hyundai's compact EV (codenamed HE1i) and Maruti Suzuki's seven-seater YMC electric MPV, while Tata readies a three-row Safari EV and its standalone luxury Avinya sub-brand and Mahindra prepares the BE 07. The market is shifting from early-adopter subcompacts to high-volume family SUVs — but the next few years will decide whether that is enough to close the gap to the 2030 goal."
-          ],
-          nguon: [
-            { ten: "Moneycontrol (via TradingView)", link: "https://www.tradingview.com/news/moneycontrol:b15a0a040094b:0-electric-car-sales-nearly-double-in-november-as-ev-penetration-rises-2030-target-still-some-distance-away/" },
-            { ten: "Pradesh24News (Autocar Professional)", link: "https://pradesh24news.in/mahindra-xev-9e-stiluxe-launch-december-8/" },
-            { ten: "AutoHot Weekly", link: "https://www.autohot.top/weekly?lang=en" }
-          ],
-          gio: "Afternoon, Dec 7"
-        },
 
 
 
@@ -83,6 +80,21 @@ window.TIN_TUC = {
       id: "cong-nghe-mau-moi",
       ten: "🔋 Technology & New Models",
       tin: [
+        {
+          tieuDe: "Mercedes VLE Sets a Euro NCAP Record: 91% Crash Avoidance as 11 New Cars Take Five Stars",
+          anh: ["https://thumb.wikimedia.org/wikipedia/commons/thumb/8/85/2019_Mercedes-Benz_V-Class_%28W447%29_1X7A1743.jpg/960px-2019_Mercedes-Benz_V-Class_%28W447%29_1X7A1743.jpg", "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ef/2023_Mercedes-Benz_V-Class_300d_%28W447%29_IMG_9812.jpg/960px-2023_Mercedes-Benz_V-Class_300d_%28W447%29_IMG_9812.jpg", "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d6/IIHS_crash_test_dummy_in_Hyundai_Tucson.jpg/960px-IIHS_crash_test_dummy_in_Hyundai_Tucson.jpg", "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3c/Fiat_500_Crash_Test_%28Torino_Museo_Nazionale_Automobile_%29.jpg/960px-Fiat_500_Crash_Test_%28Torino_Museo_Nazionale_Automobile_%29.jpg", "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a9/Female_Crash_Test_Dummy_-_THOR_5th.jpg/960px-Female_Crash_Test_Dummy_-_THOR_5th.jpg"],
+          baiViet: [
+            "## A record for the family MPV. The new Mercedes-Benz VLE has achieved the highest score yet in Euro NCAP's Crash Avoidance tests, the organisation announced on December 9. The electric large family vehicle, a multi-purpose vehicle seating up to eight, scored 91 percent for Crash Avoidance — the best result since the category was introduced under Euro NCAP's updated 2026 testing protocols — and took an overall five-star rating. It scored 90 percent or more in twelve of the fifteen crash-avoidance scenarios, including the demanding turning and crossing situations. Its speed assistance system was also tested over a roughly 2,000 km on-road drive through Spain, Portugal and France, correctly identifying the speed limit in 84 percent of cases, covering around 95 percent of the distance.",
+            "## Eleven five-star cars, one warning about options. The VLE was one of eleven new vehicles to earn five stars in this round, alongside the BYD Atto 2 DM-i, Changan Nevo Q05, Geely Monjaro EM-i, Hyundai Ioniq 3, Jaecoo 5, Leapmotor B03X, Lexus ES, Omoda 7, Toyota RAV4 and Volkswagen ID.Polo. But the ID.Polo carries an asterisk that matters for buyers: in standard trim the electric hatchback manages four stars, with 55 percent for Safe Driving and 65 percent for Crash Avoidance. Only with the optional Assistance Package ACC does it reach five stars, rising to 66 percent Safe Driving and 76 percent Crash Avoidance, with 91 percent Crash Protection and 95 percent Post Crash Safety. At the other end of the scale, the Dacia Striker station wagon earned three stars overall, with 51 percent Safe Driving and 49 percent Crash Avoidance — a reminder of what is lost when active safety is left out.",
+            "## The 2026 protocols reward cars that avoid the crash. This is the first batch of results under Euro NCAP's 2026 protocols, which place more weight on crash avoidance, control ergonomics and rescue access after a collision than the old regime did. That shift is deliberate: the organisation wants manufacturers to invest in systems that prevent accidents, not just survive them, and to make those systems standard rather than optional extras. Programme director Dr. Aled Williams singled out the VLE, saying that 91 percent in a large family MPV shows what is possible when advanced technology is thoroughly developed to work seamlessly in the real world. For shoppers, the message of this round is simple: the star count still matters, but the fine print — which safety kit is standard and which costs extra — now matters just as much."
+          ],
+          nguon: [
+            { ten: "Euro NCAP", link: "https://www.euroncap.com/press-media/new-mercedes-vle-achieves-highest-score-ever-in-crash-avoidance-tests/" },
+            { ten: "The News Market", link: "https://www.thenewsmarket.com/news/new-mercedes-vle-achieves-highest-score-ever-in-crash-avoidance-tests/s/e0309ebe-0b8e-435b-9ce2-7b7346d30f00" },
+            { ten: "MotorClaw", link: "https://motorclaw.news/article/mercedes-benz-vle-posts-record-91-euro-ncap-crash-avoidance-score-as-11-new-cars-take-five-stars" }
+          ],
+          gio: "Afternoon, Dec 10"
+        },
         {
           tieuDe: "The World's First Self-Driving Electric Tracked Vehicle Just Delivered Parcels in Arctic Sweden",
           anh: ["https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d4/Hagglunds_BV206_All_Terrain_Tracked_Vehicles_in_Norway_MOD_45153737.jpg/960px-Hagglunds_BV206_All_Terrain_Tracked_Vehicles_in_Norway_MOD_45153737.jpg", "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/81/Military_vehicle_Bv206_in_Jaeger_Brigade_1997.jpg/960px-Military_vehicle_Bv206_in_Jaeger_Brigade_1997.jpg", "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/89/Royal_Marine_BV206_Vehicle_Training_in_Norway_MOD_45146012.jpg/960px-Royal_Marine_BV206_Vehicle_Training_in_Norway_MOD_45146012.jpg", "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d2/Snowcat_Tracked_Vehicle_in_Snowy_Range_Mountains%2C_Wyoming_%2855296974929%29.jpg/960px-Snowcat_Tracked_Vehicle_in_Snowy_Range_Mountains%2C_Wyoming_%2855296974929%29.jpg", "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/84/Tracked_vehicle_in_Antarctica.JPG/960px-Tracked_vehicle_in_Antarctica.JPG"],
@@ -97,21 +109,6 @@ window.TIN_TUC = {
             { ten: "VTI", link: "https://www.vti.se/en/archives/news/archives/2026-12-04-self-driving-tracked-vehicle-tested-in-northern-sweden" }
           ],
           gio: "Afternoon, Dec 8"
-        },
-        {
-          tieuDe: "Mahindra XEV 9e Stiluxe Arrives Today with Starlit Roof and Powered Boss Mode",
-          anh: ["https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3e/Mahindra_XEV_9E.jpg/960px-Mahindra_XEV_9E.jpg", "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/27/Mahindra_BE_6_Batman_Edition.jpg/960px-Mahindra_BE_6_Batman_Edition.jpg", "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1d/Electric_Car_and_Electric_Vehicle_Charging_Station_at_Government_Secretariat%2C_Thiruvananthapuram.jpg/960px-Electric_Car_and_Electric_Vehicle_Charging_Station_at_Government_Secretariat%2C_Thiruvananthapuram.jpg", "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2a/Green_Vehicle_Expo_2025_%28Bangalore_International_Exhibition_Centre%29_06.jpg/960px-Green_Vehicle_Expo_2025_%28Bangalore_International_Exhibition_Centre%29_06.jpg", "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/05/Hyatt-Regency-Delhi-powers-up-for-an-eco-friendly-future-by-installing-electric-charging-points-for-cars-.jpg/960px-Hyatt-Regency-Delhi-powers-up-for-an-eco-friendly-future-by-installing-electric-charging-points-for-cars-.jpg"],
-          baiViet: [
-            "## A new series, not a limited edition. Mahindra launches the XEV 9e Stiluxe in India on December 8, 2026, adding a permanent new series to its electric coupe-SUV line-up rather than a short-run special. The name blends Style and Luxury, and the Stiluxe follows the Cineluxe edition introduced in March this year. Teasers released ahead of the launch show a dark bluish-grey exterior with a satin or matte-style finish, plus dedicated Stiluxe badging on the rear quarter panel and C-pillar to set it apart from the standard car and the Cineluxe. Full variant details and pricing are expected to be confirmed at the launch event itself.",
-            "## A warmer cabin takes centre stage. The biggest changes are inside, where the Cineluxe's Nocturne Black leatherette gives way to a tan shade, likely Chestnut Brown, spreading across the seats, door pads, steering wheel and dashboard for a lighter, more premium feel. The illuminated panoramic glass roof gains a new Infinity Roof pattern, a dotted lighting design that creates a starry effect in the cabin and is expected to change in sync with the music playing inside. The teaser also confirms a powered Boss Mode, letting rear passengers adjust the front passenger seat electrically for extra legroom, replacing the manual setup on the standard XEV 9e and Cineluxe. The familiar triple 12.3-inch screen layout carries over, and the Stiluxe is expected to build on the range-topping Pack Three trim, which brings 19-inch alloy wheels, a powered tailgate, a 16-speaker Harman Kardon system with Dolby Atmos, wireless charging and driver assistance features.",
-            "## Familiar hardware underneath the new look. The Stiluxe is a model-year update rather than a facelift, so the coupe-SUV styling and mechanical package are expected to carry over unchanged. Built on Mahindra's dedicated INGLO electric platform, the XEV 9e is offered with 59 kWh and 79 kWh battery packs, and the Stiluxe is tipped to use the larger unit, as the Cineluxe does, with a 286 hp rear-mounted motor driving the rear wheels and a claimed ARAI range of 656 km. Reports also suggest Mahindra could add a third 70 kWh battery option to the range. The standard XEV 9e is priced from Rs 21.90 lakh, while the Cineluxe costs Rs 29.35 lakh, so the Stiluxe is expected to sit slightly above that. The launch underlines how India's homegrown EV makers are now competing on cabin experience and design as much as on range and price."
-          ],
-          nguon: [
-            { ten: "Autocar India", link: "https://www.autocarindia.com/car-news/mahindra-xev-9e-stiluxe-teased-before-december-8-launch-441484" },
-            { ten: "NDTV Auto", link: "https://www.ndtv.com/auto/mahindra-xev-9e-stiluxe-edition-to-launch-in-india-tomorrow-what-to-expect-12429422" },
-            { ten: "CarWale", link: "https://www.carwale.com/news/mahindra-xev-9e-new-stiluxe-range-teased/" }
-          ],
-          gio: "Morning, Dec 8"
         },
 
 
