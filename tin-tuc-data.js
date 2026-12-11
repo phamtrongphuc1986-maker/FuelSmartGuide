@@ -17,12 +17,27 @@
 // turns those lines into H2 subheadings. Articles missing anh still
 // render (placeholder cover), but new articles must not omit it.
 window.TIN_TUC = {
-  capNhat: "Friday, December 11, 2026 — afternoon edition",
+  capNhat: "Saturday, December 12, 2026 — morning edition",
   nhom: [
     {
       id: "thi-truong-chinh-sach",
       ten: "📊 Vehicle Market & Policy",
       tin: [
+        {
+          tieuDe: "Europe's EVs Outsold Petrol Cars Over a Full Year for the First Time",
+          anh: ["https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c8/Volkswagen_ID.4.png/960px-Volkswagen_ID.4.png", "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/02/2020_Volkswagen_ID.4_Pro_%28Netherlands%29_front_view.jpg/960px-2020_Volkswagen_ID.4_Pro_%28Netherlands%29_front_view.jpg", "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/29/VW_ID.4_1st_%E2%80%93_f_26122020.jpg/960px-VW_ID.4_1st_%E2%80%93_f_26122020.jpg", "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a2/Renault_5_E-Tech_GIMS_2024_1X7A2227.jpg/960px-Renault_5_E-Tech_GIMS_2024_1X7A2227.jpg", "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cd/Renault_R5_E-Tech%2C_GIMS_2024%2C_Le_Grand-Saconnex_%28GIMS0105-2%29.jpg/960px-Renault_R5_E-Tech%2C_GIMS_2024%2C_Le_Grand-Saconnex_%28GIMS0105-2%29.jpg"],
+          baiViet: [
+            "## A first for the full year. Battery-electric cars outsold petrol cars across the European Union over the 12 months to October 2026 — 2.6 million fully electric cars against 2.5 million petrol cars, taking 23 percent of new registrations against petrol's 22 percent, according to energy think tank Ember. It is the first time electrics have won a full year: battery-electric registrations rose 49 percent over the period while petrol fell 20 percent, electrics have led in every month since June, and since August they have outsold petrol and diesel combined. October alone gave electrics a 29.6 percent share, just under September's record 29.7 percent.",
+            "## Germany and France did most of the work. Ember says Germany and France supplied 61 percent of the battery-electric growth, and the manufacturers' own association tells the same story: ACEA puts battery electrics at 2,211,071 registrations in the first ten months of 2026, a 23.4 percent share up from 16.4 percent a year earlier, while petrol fell to 1,962,607 cars, its share sliding from 27.4 percent to 20.8 percent. Electrics outsold petrol over the year in 12 of the EU's 27 member states, up from just three a year earlier, and Denmark's battery-electric share hit 81.3 percent. The gap is uneven, though: in Italy and Spain petrol still outsells electric by more than two to one, and by five to one in Poland.",
+            "## Hybrids still rule the showroom. The milestone needs proportion: conventional hybrids remain Europe's biggest slice of the market at 36 percent of January-to-October registrations, ahead of battery electrics at 23.4 percent and plug-in hybrids at 10.2 percent. Ember analyst Euan Graham points to EU emissions standards and higher fuel prices, helped by returning subsidies in Germany and France. And the milestone is about new sales, not the cars already on the road — the fleet will take years to turn over. Still, with electrics on course to outsell petrol and diesel combined on an annual basis in 2027, the direction of Europe's new-car market is no longer in doubt."
+          ],
+          nguon: [
+            { ten: "TechSpot", link: "https://www.techspot.com/news/114838-evs-outsell-gas-cars-eu-over-full-year.html" },
+            { ten: "VoltScoop", link: "https://voltscoop.com/sales-data/electric-cars-outsold-petrol-in-the-eu-over-a-full-year-for-the-first-time/" },
+            { ten: "Softonic", link: "https://en.softonic.com/articles/electric-cars-now-outsell-petrol-over-a-full-year-in-an-eu-first" }
+          ],
+          gio: "Morning, Dec 12"
+        },
         {
           tieuDe: "BYD Outsold Tesla in Europe's Four Biggest Markets in November — Hybrids Did the Work, Not Pure EVs",
           anh: ["https://thumb.wikimedia.org/wikipedia/commons/thumb/f/ff/BYD_Seal_IAA_2023_1X7A0371.jpg/960px-BYD_Seal_IAA_2023_1X7A0371.jpg", "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f6/BYD_Seal_IAA_2023_1X7A0502.jpg/960px-BYD_Seal_IAA_2023_1X7A0502.jpg", "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/34/BYD_Seal_IAA_2023_1X7A0026.jpg/960px-BYD_Seal_IAA_2023_1X7A0026.jpg", "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/44/BYD_Dolphin_IAA_2023_1X7A0634.jpg/960px-BYD_Dolphin_IAA_2023_1X7A0634.jpg", "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9f/BYD_Dolphin_%28Global_version%29_IMG_9507.jpg/960px-BYD_Dolphin_%28Global_version%29_IMG_9507.jpg"],
@@ -52,21 +67,6 @@ window.TIN_TUC = {
           ],
           gio: "Morning, Dec 11"
         },
-        {
-          tieuDe: "China's NEV Sales Top 2 Million in a Month for the First Time — BEVs Do the Heavy Lifting",
-          anh: ["https://thumb.wikimedia.org/wikipedia/commons/thumb/7/78/BYD_Atto_3_1X7A6495.jpg/960px-BYD_Atto_3_1X7A6495.jpg", "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7b/NIO_ET5_IMG_8291.jpg/960px-NIO_ET5_IMG_8291.jpg", "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8d/XPeng_P7%2B_IAA_2025_DSC_2059.jpg/960px-XPeng_P7%2B_IAA_2025_DSC_2059.jpg", "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/10/BYD_Atto_3_Evo_IMG_7851.jpg/960px-BYD_Atto_3_Evo_IMG_7851.jpg", "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/ca/NIO_ET5_Touring_Motorworld_Munich_1X7A0042.jpg/960px-NIO_ET5_Touring_Motorworld_Munich_1X7A0042.jpg"],
-          baiViet: [
-            "## Two million in a single month. China's new energy vehicle (NEV) sales topped 2 million units for the first time in November, reaching a record 2.05 million, according to data released on Thursday by the China Association of Automobile Manufacturers (CAAM). The figure was up 12.5 percent year on year and 5.7 percent on October's 1.94 million, setting a new monthly record. Battery electric vehicles did the heavy lifting: November BEV sales hit a record 1.493 million units, up 27.6 percent from a year earlier and 10.3 percent above October. Plug-in hybrids moved the other way, falling 14.5 percent to 557,000 units, widening the split inside the NEV market.",
-            "## Two in three new cars is now an NEV. NEVs accounted for a record 66.4 percent of China's total auto sales in November, up from 64.3 percent in October and above 60 percent for the fifth month in a row. The milestone came even as the overall market shrank: total vehicle sales fell 9.9 percent to 3.09 million units. Exports were the other engine of growth — NEV exports jumped 86.9 percent to 562,000 units, just below October's record and equal to 27.4 percent of all NEV sales. In the first eleven months of the year, cumulative NEV sales reached 16.46 million units, up 11.4 percent and accounting for 56 percent of total auto sales. Retail data from the China Passenger Car Association tells the same story from the showroom floor: NEVs took 72.6 percent of passenger-car retail sales in November, the first time above 70 percent, while retail sales of conventional cars fell 48 percent.",
-            "## A record built on exports, not the home market. Beneath the headline, the domestic market is still under pressure: domestic NEV sales slipped 2.2 percent year on year to 1.489 million units, the twelfth straight month of decline, and overall domestic auto sales have now fallen more than 20 percent year on year for eight consecutive months. CAAM said automakers rushed to capture policy windows and hit year-end targets in November, which lifted production and sales from October. The split matters for everyone else in the industry: with NEV exports up nearly 87 percent and total vehicle exports reaching 1.032 million units in November alone, China's electric transition is increasingly an export story — and the competition it brings to Europe, Southeast Asia and Latin America will only sharpen in 2027."
-          ],
-          nguon: [
-            { ten: "CnEVPost", link: "https://cnevpost.com/2026/12/10/china-nov-2026-nev-sales-caam/" },
-            { ten: "China EV Pulse", link: "https://www.chinaevpulse.com/posts/2026-12-10-china-november-nev-sales-reach-record-2-05-million-caam-says" },
-            { ten: "The Thursday Times", link: "https://thursdaytimes.com/2026/12/08/news/economy/china-car-sales-november-ev-share-passes-70/?tr=de" }
-          ],
-          gio: "Afternoon, Dec 10"
-        },
 
 
 
@@ -79,6 +79,21 @@ window.TIN_TUC = {
       id: "cong-nghe-mau-moi",
       ten: "🔋 Technology & New Models",
       tin: [
+        {
+          tieuDe: "BMW's New i3 Hits 468 Miles of EPA Range as the iX Bows Out After Five Years",
+          anh: ["https://thumb.wikimedia.org/wikipedia/commons/thumb/4/40/BMW_Vision_Neue_Klasse_IAA_2023_1X7A0221.jpg/960px-BMW_Vision_Neue_Klasse_IAA_2023_1X7A0221.jpg", "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3f/BMW_Vision_Neue_Klasse_IAA_2023_1X7A0224.jpg/960px-BMW_Vision_Neue_Klasse_IAA_2023_1X7A0224.jpg", "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f8/BMW_Vision_Neue_Klasse_IAA_2023_1X7A0101.jpg/960px-BMW_Vision_Neue_Klasse_IAA_2023_1X7A0101.jpg", "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8e/BMW_iX3_NA5_IAA_2025_DSC_1684.jpg/960px-BMW_iX3_NA5_IAA_2025_DSC_1684.jpg", "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/58/BMW_iX3_NA5_IMG_5333.jpg/960px-BMW_iX3_NA5_IMG_5333.jpg"],
+          baiViet: [
+            "## The longest-range BMW sedan yet. BMW has handed over the first two new i3 electric sedans to customers at its Munich plant, and the EPA numbers are in: the 2027 i3 50 xDrive is rated at up to 468 miles on a single charge — the second-highest EPA figure ever recorded for a mass-market EV, behind only the Tesla Model S Plaid. The 108.7 kWh battery, 800-volt Gen6 architecture and a 0.21 drag coefficient — the most aerodynamic BMW ever built — deliver 446 to 468 miles depending on wheel and tyre, with the standard 19-inch setup at 450 miles. DC fast charging peaks at 400 kW, adding close to 262 miles in about 10 minutes, and US cars get a built-in NACS port for Tesla Superchargers without an adaptor.",
+            "## A new car on an old badge. The i3 name returns on a very different machine: not the quirky 2013 city hatchback but the electric 3 Series, the second Neue Klasse model after the iX3. It starts at $61,500 in the US — $62,850 with destination — the same as the iX3, and at 65,900 euros in Germany with up to 566 miles of WLTP range. The i3 40 xDrive offers up to 441 miles WLTP from a smaller 82.8 kWh pack, and US deliveries begin in the first quarter of 2027. BMW says the iX3 drew over 100,000 European orders within a year, and i3 demand is running high after orders opened ahead of schedule in July.",
+            "## The iX exits, quietly. At the same time BMW confirmed the iX will be discontinued: production ends on December 31, 2026, five years after launch, with UK orders already closed and only stock cars left. The iX was BMW's EV technology flagship since 2021, but the Neue Klasse iX3 and the new iX5 — up to 528 miles of range — take its place. The 2027 line-up is a clean break: every new BMW EV now rides on sixth-generation eDrive, with cylindrical cells reaching an energy density of up to 765 Wh per litre and EPA ranges above 400 miles across the range."
+          ],
+          nguon: [
+            { ten: "Electrek", link: "https://electrek.co/2026/12/01/bmw-begins-delivering-new-i3-ultra-long-range-next-gen-ev-tech/" },
+            { ten: "Softonic", link: "https://en.softonic.com/articles/bmws-new-i3-reaches-first-customers-with-up-to-468-miles-of-epa-range" },
+            { ten: "Electron Motion", link: "http://electronmotion.com/2026/11/30/bmw-i3-epa-range/" }
+          ],
+          gio: "Morning, Dec 12"
+        },
         {
           tieuDe: "BYD's Whale MPV Promises 900 km of Range and a 10-to-97% Charge in Nine Minutes",
           anh: ["https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a6/Denza_D9_IAA_2023_1X7A0269.jpg/960px-Denza_D9_IAA_2023_1X7A0269.jpg", "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/89/Denza_D9_DM-i_Arctic_White_04.jpg/960px-Denza_D9_DM-i_Arctic_White_04.jpg", "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a5/Denza_D9_DM-i_Arctic_White_03.jpg/960px-Denza_D9_DM-i_Arctic_White_03.jpg", "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/08/BYD_Sealion_07_EV_DSC_8264.jpg/960px-BYD_Sealion_07_EV_DSC_8264.jpg", "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/be/BYD_Sealion_7_Classic-Gala_2025_DSC_0775.jpg/960px-BYD_Sealion_7_Classic-Gala_2025_DSC_0775.jpg"],
@@ -93,21 +108,6 @@ window.TIN_TUC = {
             { ten: "CarNewsChina", link: "https://carnewschina.com/2026/11/27/byd-whale-minivan-breaks-covers-with-900-km-range-at-the-guangzhou-auto-show-2026/" }
           ],
           gio: "Afternoon, Dec 11"
-        },
-        {
-          tieuDe: "Rivian Unveils the D2, a Purpose-Built Driverless Uber, for 2028 — Lidar in the Roof and 3,200 TOPS of Its Own Silicon",
-          anh: ["https://thumb.wikimedia.org/wikipedia/commons/thumb/7/78/Rivian-r1t-2021.jpg/960px-Rivian-r1t-2021.jpg", "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e5/Rivian_R1T_on_Sunset_Blvd_rear.jpg/960px-Rivian_R1T_on_Sunset_Blvd_rear.jpg", "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c7/Rivian_R1T_on_Sunset_Blvd.jpg/960px-Rivian_R1T_on_Sunset_Blvd.jpg", "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6a/Rivian_R1S%2C_Howard_Ave%2C_Burlingame.jpg/960px-Rivian_R1S%2C_Howard_Ave%2C_Burlingame.jpg", "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d8/Rivian_R1S_at_Hillsdale_Shopping_Center.jpg/960px-Rivian_R1S_at_Hillsdale_Shopping_Center.jpg"],
-          baiViet: [
-            "## A robotaxi designed from the inside out. Rivian unveiled the D2 on Wednesday at its Autonomy & AI Day in Palo Alto — a purpose-built driverless rideshare vehicle based on its R2 platform, developed with Uber and set to enter service exclusively on Uber's network in 2028. The first deployments are planned for San Francisco and Miami, ahead of a rollout to 25 cities. Unlike a converted consumer SUV, the D2 was rethought for a life of constant passenger turnover: full-colour light bars front and rear that riders can set from the app, translucent displays in the rear quarter glass showing the Uber logo and the rider's initials, and an interior with no pockets to cut down on lost items — Uber handles around 10 million of those a year.",
-            "## Lidar, hidden in plain sight. The most telling detail is where the sensors went. Rather than bolting a lidar pod onto the roof in the familiar robotaxi style, Rivian integrated the lidar directly into the roof header, above the windshield — a cleaner look that also keeps the hardware out of harm's way. The D2 wears exclusive wheels and a new Heron Grey exterior with Navi Blue accents, while the cabin — finished in a shade Rivian calls Karl Fog, a nod to San Francisco's famous weather — is built around electric doors and a layout with no driver's seat at all. Underneath, the D2 runs on Rivian's end-to-end 'large driving model', the same system behind the Point to Point hands-free driving now rolling out to existing owners.",
-            "## Uber's $1.25 billion bet — and its own chips. The partnership is backed by serious money: Uber has committed up to $1.25 billion to Rivian through 2031, released in stages against autonomy milestones, after Wednesday's successful point-to-point testing unlocked another $250 million tranche. The plan calls for an initial 10,000 vehicles and up to 50,000 over time. The compute story is equally ambitious: Rivian developed its own 800-TOPS inference chip with TSMC — two in consumer cars, four in the D2 for 3,200 TOPS. Investors, characteristically, sold the news, with Rivian shares down about 9 percent on the day. But the strategic picture is bigger than one session: the robotaxi race is no longer a two-car field, and 2028 will test whether Rivian and Uber arrived early enough — or too late."
-          ],
-          nguon: [
-            { ten: "Electrek", link: "https://electrek.co/2026/12/09/rivian-unveils-d2-its-lidar-equipped-uber-set-to-debut-in-2028/" },
-            { ten: "TechCrunch", link: "https://techcrunch.com/2026/12/09/rivians-answer-to-tesla-fsd-unlocks-an-investment-from-uber/" },
-            { ten: "MotorTrend", link: "https://www.motortrend.com/news/first-look-2028-rivian-d2-self-driving-uber" }
-          ],
-          gio: "Morning, Dec 11"
         },
 
 
