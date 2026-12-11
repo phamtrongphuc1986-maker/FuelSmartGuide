@@ -17,12 +17,27 @@
 // turns those lines into H2 subheadings. Articles missing anh still
 // render (placeholder cover), but new articles must not omit it.
 window.TIN_TUC = {
-  capNhat: "Friday, December 11, 2026 — morning edition",
+  capNhat: "Friday, December 11, 2026 — afternoon edition",
   nhom: [
     {
       id: "thi-truong-chinh-sach",
       ten: "📊 Vehicle Market & Policy",
       tin: [
+        {
+          tieuDe: "BYD Outsold Tesla in Europe's Four Biggest Markets in November — Hybrids Did the Work, Not Pure EVs",
+          anh: ["https://thumb.wikimedia.org/wikipedia/commons/thumb/f/ff/BYD_Seal_IAA_2023_1X7A0371.jpg/960px-BYD_Seal_IAA_2023_1X7A0371.jpg", "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f6/BYD_Seal_IAA_2023_1X7A0502.jpg/960px-BYD_Seal_IAA_2023_1X7A0502.jpg", "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/34/BYD_Seal_IAA_2023_1X7A0026.jpg/960px-BYD_Seal_IAA_2023_1X7A0026.jpg", "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/44/BYD_Dolphin_IAA_2023_1X7A0634.jpg/960px-BYD_Dolphin_IAA_2023_1X7A0634.jpg", "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9f/BYD_Dolphin_%28Global_version%29_IMG_9507.jpg/960px-BYD_Dolphin_%28Global_version%29_IMG_9507.jpg"],
+          baiViet: [
+            "## A headline win for BYD — with an asterisk. BYD registered more cars than Tesla in the UK, Germany, Italy and Spain in November 2026, according to national registration data from the four countries. The four-country total was 24,751 cars for BYD against 16,505 for Tesla, and BYD also leads the year-to-date race in all four markets — narrowest in Germany, where it has 55,642 registrations from January to November against Tesla's 54,034. Across Europe, BYD registered 322,818 cars in the first ten months of 2026, up 133 percent on the same period last year, according to the European Automobile Manufacturers' Association.",
+            "## Plug-in hybrids carried the lead. Most of BYD's advantage came from plug-in hybrids, not battery electrics. In Germany, BYD registered 7,681 cars — 3,022 fully electric and 4,658 plug-in hybrids — against Tesla's 6,292, all of them pure EVs. The pattern was sharper in Italy, where about 80 percent of BYD's 6,353 registrations were plug-in hybrids, and in Spain, where BYD split 2,264 EVs and 2,403 PHEVs against Tesla's 3,193. On battery-electric cars alone, Tesla still won Germany, Italy and Spain by more than two to one. BYD's best seller in Germany was the Seal U, with 2,603 registrations — 2,538 of them the plug-in hybrid DM-i — while Tesla's Model Y still took seventh place among all cars sold in the country, with 4,583 registrations.",
+            "## Quotas and a shifting map. The result lands just as the European Union's new safeguard quota on imported hybrids took effect on December 1, giving China a quota of 191,780 vehicles until June 18, 2027 — a cap that could bite into BYD's plug-in hybrid deliveries this month, since China-built EVs already pay the EU's anti-subsidy duty on top of the standard 10 percent import tariff. The wider picture, drawn by BloombergNEF and Benchmark Mineral Intelligence, is of a market tilting away from the United States and China: BNEF expects global passenger EV sales to rise 4 percent to 21 million vehicles in 2026, with Europe up 32 percent to 5 million through November on returning subsidies in Germany and the UK. BYD's November win is real — but the next test is whether it can hold the lead on pure electrics, not just on hybrids."
+          ],
+          nguon: [
+            { ten: "CarNewsChina", link: "https://carnewschina.com/2026/12/08/byd-outsold-tesla-in-four-european-markets-in-november-2026/" },
+            { ten: "EVStats", link: "https://evstats.org/europe-ev-registrations/2026-11" },
+            { ten: "Investor's Business Daily", link: "https://www.investors.com/news/electric-cars-2026-sales-ev-trends-new-models-2027-tesla-stock/" }
+          ],
+          gio: "Afternoon, Dec 11"
+        },
         {
           tieuDe: "Global EV Sales Hit a 2026 High in November — 2.26 Million Cars as Europe Offsets a Weaker China",
           anh: ["https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3c/2024_Tesla_Model_3_Highland_Performance_AWD.jpg/960px-2024_Tesla_Model_3_Highland_Performance_AWD.jpg", "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4e/Tesla_Model_3_Highland_Diamond_Black_%282%29.jpg/960px-Tesla_Model_3_Highland_Diamond_Black_%282%29.jpg", "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9f/Tesla_Model_3_%27Highland%27_%282024%29_3.jpg/960px-Tesla_Model_3_%27Highland%27_%282024%29_3.jpg", "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0f/Kia_EV3_GT-Line_Automesse_Ludwigsburg_2024_IMG_1674.jpg/960px-Kia_EV3_GT-Line_Automesse_Ludwigsburg_2024_IMG_1674.jpg", "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7e/Kia_EV3_DSC_7147.jpg/960px-Kia_EV3_DSC_7147.jpg"],
@@ -52,21 +67,6 @@ window.TIN_TUC = {
           ],
           gio: "Afternoon, Dec 10"
         },
-        {
-          tieuDe: "Electric Cars Outsell Petrol in the EU Over a Full Year for the First Time",
-          anh: ["https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7b/Volkswagen_ID.4_GTX_1X7A0301.jpg/960px-Volkswagen_ID.4_GTX_1X7A0301.jpg", "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/eb/Volkswagen_ID.7_Tourer_IMG_4198.jpg/960px-Volkswagen_ID.7_Tourer_IMG_4198.jpg", "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a2/Renault_5_E-Tech_GIMS_2024_1X7A2227.jpg/960px-Renault_5_E-Tech_GIMS_2024_1X7A2227.jpg", "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/94/Renault_5_E-Tech_Electric_DSC_7281.jpg/960px-Renault_5_E-Tech_Electric_DSC_7281.jpg", "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/67/Volkswagen_ID._Buzz_1X7A626_in_Munich.jpg/960px-Volkswagen_ID._Buzz_1X7A626_in_Munich.jpg"],
-          baiViet: [
-            "## A 23% to 22% crossover, twelve months in the making. Fully electric cars have outsold petrol-only cars across the European Union over a full 12-month period for the first time, according to new analysis from energy think tank Ember. In the twelve months to October 2026, drivers registered about 2.6 million battery-electric vehicles, giving them 23 percent of new car registrations, against roughly 2.5 million petrol cars at 22 percent. Battery-electric registrations rose 49 percent compared with the previous twelve months, while petrol registrations fell 20 percent. The lead is no longer a one-month curiosity: fully electric models have outsold petrol every month since June, and since August they have beaten petrol and diesel combined on a monthly basis. In October alone they reached a 29.6 percent share, just short of September's record 29.7 percent.",
-            "## Germany and France drove the shift — but the map is uneven. The two largest markets delivered 61 percent of the growth in electric registrations, and both now register more electric cars than petrol ones. Germany alone registered about 809,000 fully electric cars over the period, while in France electrics took nearly 31 percent of registrations, more than double petrol's share of just under 15 percent. Twelve of the 27 member states now sell more battery-electrics than petrol cars, up from just three a year earlier. Denmark led the bloc with an 81.3 percent electric share, followed by Finland at 50.3 percent and the Netherlands at 46.2 percent. The laggards remain stark: petrol still leads in Italy at 19 percent against 8 percent electric, in Spain at 21 percent against 11 percent, and in Poland at 29 percent against 6 percent. Ember's analysts credit a wave of cheaper models, tightening EU emissions standards and fuel prices that, while down from their 2022 peaks, remain about 9 percent above pre-war levels.",
-            "## Hybrids still lead — and oil is already losing. One qualification matters: hybrids that do not plug in remained the most popular powertrain, at roughly 34 to 36 percent of registrations, so combustion engines have not been beaten across the board. Even so, Ember expects battery-electrics to outsell petrol and diesel combined over a full year in 2027, and its tracker found electric cars hitting record market shares in 49 of the 56 countries it follows, from south-east Asia to Latin America. The shift already shows up in energy trade: electric cars on Europe's roads replaced crude oil worth around 3.1 billion dollars between March and August alone. As Ember's senior energy analyst Euan Graham put it, the milestone has been a long time coming — and every fully electric car on the road means less money spent on imported oil and less exposure to oil price shocks."
-          ],
-          nguon: [
-            { ten: "InsideEVs", link: "https://insideevs.com/news/817558/evs-outsell-gas-cars-europe/" },
-            { ten: "E&T (The IET)", link: "https://eandt.theiet.org/2026/12/02/electric-cars-outsell-petrol-eu-over-full-year-first-time" },
-            { ten: "Grist", link: "https://grist.org/transportation/electric-vehicles-are-now-outselling-gasoline-cars-in-europe/" }
-          ],
-          gio: "Afternoon, Dec 8"
-        },
 
 
 
@@ -79,6 +79,21 @@ window.TIN_TUC = {
       id: "cong-nghe-mau-moi",
       ten: "🔋 Technology & New Models",
       tin: [
+        {
+          tieuDe: "BYD's Whale MPV Promises 900 km of Range and a 10-to-97% Charge in Nine Minutes",
+          anh: ["https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a6/Denza_D9_IAA_2023_1X7A0269.jpg/960px-Denza_D9_IAA_2023_1X7A0269.jpg", "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/89/Denza_D9_DM-i_Arctic_White_04.jpg/960px-Denza_D9_DM-i_Arctic_White_04.jpg", "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a5/Denza_D9_DM-i_Arctic_White_03.jpg/960px-Denza_D9_DM-i_Arctic_White_03.jpg", "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/08/BYD_Sealion_07_EV_DSC_8264.jpg/960px-BYD_Sealion_07_EV_DSC_8264.jpg", "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/be/BYD_Sealion_7_Classic-Gala_2025_DSC_0775.jpg/960px-BYD_Sealion_7_Classic-Gala_2025_DSC_0775.jpg"],
+          baiViet: [
+            "## A flagship MPV for the Ocean family. BYD unveiled the Whale at the Guangzhou Auto Show on November 27 — the first flagship multi-purpose vehicle in its Ocean lineup, aimed at younger families. At 5,270 mm long with a 3,130 mm wheelbase, it matches the Fang Cheng Bao Ti 9 to the millimetre and becomes BYD's fourth MPV, joining the Dynasty Series Xia, the Linghui M9 and the Denza D9. The all-electric version claims more than 900 km of range on China's CLTC cycle, while the plug-in hybrid version offers more than 400 km of pure-electric range before its petrol engine is needed. Both use BYD's second-generation Blade Battery.",
+            "## Nine minutes, nearly a full battery. The headline number is the charging time. Both versions come standard with BYD's Flash Charging technology, introduced in March this year: 10 to 70 percent in about five minutes, and 10 to 97 percent in nine minutes. Even at minus 30 degrees Celsius, the full charge takes only about three minutes longer. For comparison, Geely's similarly sized Zeekr 009 needs a 140 kWh pack to reach the same 900 km CLTC figure. BYD has not disclosed the Whale's battery sizes, interior layout or seat count — but the car carries a roof-mounted lidar array and the next-generation God's Eye driver assistance package, which can navigate from a starting point to a set destination under the driver's supervision.",
+            "## On sale early next year. The Whale is scheduled to go on sale in China in the first quarter of 2027, with Chinese media expecting a price of around 300,000 yuan — roughly 45,000 US dollars — placing it below the Denza D9 at 359,800 yuan. It was one of the headline reveals of a Guangzhou show that also previewed Hyundai's Mercury Concept, a budget Ioniq SUV for China in 2027 with a CATL battery-swap option. The Whale's real test will be whether a 900 km claim and a nine-minute charge can move buyers in a segment where the Denza D9 already sets the pace — and whether the flash-charging network can keep up with the cars."
+          ],
+          nguon: [
+            { ten: "Electrek", link: "https://electrek.co/2026/11/27/byd-whale-flagship-electric-minivan-debuts-559-miles-range/" },
+            { ten: "Automotive World", link: "https://www.automotiveworld.com/?p=510055" },
+            { ten: "CarNewsChina", link: "https://carnewschina.com/2026/11/27/byd-whale-minivan-breaks-covers-with-900-km-range-at-the-guangzhou-auto-show-2026/" }
+          ],
+          gio: "Afternoon, Dec 11"
+        },
         {
           tieuDe: "Rivian Unveils the D2, a Purpose-Built Driverless Uber, for 2028 — Lidar in the Roof and 3,200 TOPS of Its Own Silicon",
           anh: ["https://thumb.wikimedia.org/wikipedia/commons/thumb/7/78/Rivian-r1t-2021.jpg/960px-Rivian-r1t-2021.jpg", "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e5/Rivian_R1T_on_Sunset_Blvd_rear.jpg/960px-Rivian_R1T_on_Sunset_Blvd_rear.jpg", "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c7/Rivian_R1T_on_Sunset_Blvd.jpg/960px-Rivian_R1T_on_Sunset_Blvd.jpg", "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6a/Rivian_R1S%2C_Howard_Ave%2C_Burlingame.jpg/960px-Rivian_R1S%2C_Howard_Ave%2C_Burlingame.jpg", "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d8/Rivian_R1S_at_Hillsdale_Shopping_Center.jpg/960px-Rivian_R1S_at_Hillsdale_Shopping_Center.jpg"],
@@ -93,21 +108,6 @@ window.TIN_TUC = {
             { ten: "MotorTrend", link: "https://www.motortrend.com/news/first-look-2028-rivian-d2-self-driving-uber" }
           ],
           gio: "Morning, Dec 11"
-        },
-        {
-          tieuDe: "Mercedes VLE Sets a Euro NCAP Record: 91% Crash Avoidance as 11 New Cars Take Five Stars",
-          anh: ["https://thumb.wikimedia.org/wikipedia/commons/thumb/8/85/2019_Mercedes-Benz_V-Class_%28W447%29_1X7A1743.jpg/960px-2019_Mercedes-Benz_V-Class_%28W447%29_1X7A1743.jpg", "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ef/2023_Mercedes-Benz_V-Class_300d_%28W447%29_IMG_9812.jpg/960px-2023_Mercedes-Benz_V-Class_300d_%28W447%29_IMG_9812.jpg", "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d6/IIHS_crash_test_dummy_in_Hyundai_Tucson.jpg/960px-IIHS_crash_test_dummy_in_Hyundai_Tucson.jpg", "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3c/Fiat_500_Crash_Test_%28Torino_Museo_Nazionale_Automobile_%29.jpg/960px-Fiat_500_Crash_Test_%28Torino_Museo_Nazionale_Automobile_%29.jpg", "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a9/Female_Crash_Test_Dummy_-_THOR_5th.jpg/960px-Female_Crash_Test_Dummy_-_THOR_5th.jpg"],
-          baiViet: [
-            "## A record for the family MPV. The new Mercedes-Benz VLE has achieved the highest score yet in Euro NCAP's Crash Avoidance tests, the organisation announced on December 9. The electric large family vehicle, a multi-purpose vehicle seating up to eight, scored 91 percent for Crash Avoidance — the best result since the category was introduced under Euro NCAP's updated 2026 testing protocols — and took an overall five-star rating. It scored 90 percent or more in twelve of the fifteen crash-avoidance scenarios, including the demanding turning and crossing situations. Its speed assistance system was also tested over a roughly 2,000 km on-road drive through Spain, Portugal and France, correctly identifying the speed limit in 84 percent of cases, covering around 95 percent of the distance.",
-            "## Eleven five-star cars, one warning about options. The VLE was one of eleven new vehicles to earn five stars in this round, alongside the BYD Atto 2 DM-i, Changan Nevo Q05, Geely Monjaro EM-i, Hyundai Ioniq 3, Jaecoo 5, Leapmotor B03X, Lexus ES, Omoda 7, Toyota RAV4 and Volkswagen ID.Polo. But the ID.Polo carries an asterisk that matters for buyers: in standard trim the electric hatchback manages four stars, with 55 percent for Safe Driving and 65 percent for Crash Avoidance. Only with the optional Assistance Package ACC does it reach five stars, rising to 66 percent Safe Driving and 76 percent Crash Avoidance, with 91 percent Crash Protection and 95 percent Post Crash Safety. At the other end of the scale, the Dacia Striker station wagon earned three stars overall, with 51 percent Safe Driving and 49 percent Crash Avoidance — a reminder of what is lost when active safety is left out.",
-            "## The 2026 protocols reward cars that avoid the crash. This is the first batch of results under Euro NCAP's 2026 protocols, which place more weight on crash avoidance, control ergonomics and rescue access after a collision than the old regime did. That shift is deliberate: the organisation wants manufacturers to invest in systems that prevent accidents, not just survive them, and to make those systems standard rather than optional extras. Programme director Dr. Aled Williams singled out the VLE, saying that 91 percent in a large family MPV shows what is possible when advanced technology is thoroughly developed to work seamlessly in the real world. For shoppers, the message of this round is simple: the star count still matters, but the fine print — which safety kit is standard and which costs extra — now matters just as much."
-          ],
-          nguon: [
-            { ten: "Euro NCAP", link: "https://www.euroncap.com/press-media/new-mercedes-vle-achieves-highest-score-ever-in-crash-avoidance-tests/" },
-            { ten: "The News Market", link: "https://www.thenewsmarket.com/news/new-mercedes-vle-achieves-highest-score-ever-in-crash-avoidance-tests/s/e0309ebe-0b8e-435b-9ce2-7b7346d30f00" },
-            { ten: "MotorClaw", link: "https://motorclaw.news/article/mercedes-benz-vle-posts-record-91-euro-ncap-crash-avoidance-score-as-11-new-cars-take-five-stars" }
-          ],
-          gio: "Afternoon, Dec 10"
         },
 
 
