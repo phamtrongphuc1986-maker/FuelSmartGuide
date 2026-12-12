@@ -17,12 +17,27 @@
 // turns those lines into H2 subheadings. Articles missing anh still
 // render (placeholder cover), but new articles must not omit it.
 window.TIN_TUC = {
-  capNhat: "Saturday, December 12, 2026 — morning edition",
+  capNhat: "Saturday, December 12, 2026 — afternoon edition",
   nhom: [
     {
       id: "thi-truong-chinh-sach",
       ten: "📊 Vehicle Market & Policy",
       tin: [
+        {
+          tieuDe: "EU States Fail to Agree on 2035 Car CO2 Target and 'Made in Europe' Rules — Ireland Tries Again on December 16",
+          anh: ["https://thumb.wikimedia.org/wikipedia/commons/thumb/1/14/European_Parliament_building_Brussels_3.jpg/960px-European_Parliament_building_Brussels_3.jpg", "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8d/European_Parliament_building_in_Brussels%2C_Belgium%2C_July_2026_03.jpg/960px-European_Parliament_building_in_Brussels%2C_Belgium%2C_July_2026_03.jpg", "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/61/European_Parliament_building_Brussels_1.jpg/960px-European_Parliament_building_Brussels_1.jpg", "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/10/European_Union_Flags_2.jpg/960px-European_Union_Flags_2.jpg", "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/39/Entrance_of_the_European_Parliament_building%2C_Brussels%2C_Belgium.jpg/960px-Entrance_of_the_European_Parliament_building%2C_Brussels%2C_Belgium.jpg"],
+          baiViet: [
+            "## No deal in the Council. EU member states failed on Wednesday, 9 December, to agree on proposals to soften the 2035 CO2 target for new cars and vans and to settle the planned 'Made in Europe' local-content rules, Reuters reported. Ireland, which holds the six-month rotating Council presidency, tabled a compromise setting a 90 percent CO2 cut by 2035 with no requirement for carmakers to compensate for the remaining 10 percent through low-carbon steel or renewable fuels — against the 100 percent cut in the law as it stands today. Dublin said it would try again at a meeting next Wednesday, 16 December.",
+            "## Two disputes, opposite directions. The deadlock has two linked fronts. On emissions, France objects to extending 'Made in Europe' eligibility beyond European countries, while Italy and Poland want more room for vehicles running exclusively on eligible renewable fuels, and Denmark, Sweden, Spain, the Netherlands, Luxembourg and Portugal warn against weakening the rules further. On geography, the Irish text would treat electric vehicles built in Britain and the EFTA states — Iceland, Liechtenstein, Norway and Switzerland — plus components from Japan and South Korea as 'Made in Europe' for planned local-content rules. The European Parliament reached a preliminary deal on Tuesday, 8 December, on the same country list, but proposed a tougher formula: an 87.5 percent cut by 2035 plus a 7.5-point credit for EU low-carbon steel, totalling 95 percent.",
+            "## The clock is running. Governments must agree on a common position before they can negotiate the final texts with Parliament, whose plenary is expected to vote in its 14–17 December session — so every week of Council deadlock delays the trilogue that reconciles the two versions. The irony is that the market has already moved: battery-electric cars outsold petrol cars across the EU over the 12 months to October, the first time electrics have won a full year. But the rules that decide how fast the transition must go, and whose factories count as European, are still unwritten — and the 16 December meeting is now the near-term test of whether Ireland can bring France, Italy, Poland and the sceptics inside a single position."
+          ],
+          nguon: [
+            { ten: "Reuters", link: "https://live.euronext.com/en/financial-news/eu-members-fail-agree-car-co2-targets-made-europe-rules" },
+            { ten: "e-v.news", link: "https://e-v.news/2026/12/eu-2035-car-co2-target-council-stalls/" },
+            { ten: "Statement", link: "https://statement.com/1386295/eu-fails-to-agree-on-car-emissions-rules" }
+          ],
+          gio: "Afternoon, Dec 12"
+        },
         {
           tieuDe: "Europe's EVs Outsold Petrol Cars Over a Full Year for the First Time",
           anh: ["https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c8/Volkswagen_ID.4.png/960px-Volkswagen_ID.4.png", "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/02/2020_Volkswagen_ID.4_Pro_%28Netherlands%29_front_view.jpg/960px-2020_Volkswagen_ID.4_Pro_%28Netherlands%29_front_view.jpg", "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/29/VW_ID.4_1st_%E2%80%93_f_26122020.jpg/960px-VW_ID.4_1st_%E2%80%93_f_26122020.jpg", "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a2/Renault_5_E-Tech_GIMS_2024_1X7A2227.jpg/960px-Renault_5_E-Tech_GIMS_2024_1X7A2227.jpg", "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cd/Renault_R5_E-Tech%2C_GIMS_2024%2C_Le_Grand-Saconnex_%28GIMS0105-2%29.jpg/960px-Renault_R5_E-Tech%2C_GIMS_2024%2C_Le_Grand-Saconnex_%28GIMS0105-2%29.jpg"],
@@ -53,20 +68,6 @@ window.TIN_TUC = {
           ],
           gio: "Afternoon, Dec 11"
         },
-        {
-          tieuDe: "Global EV Sales Hit a 2026 High in November — 2.26 Million Cars as Europe Offsets a Weaker China",
-          anh: ["https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3c/2024_Tesla_Model_3_Highland_Performance_AWD.jpg/960px-2024_Tesla_Model_3_Highland_Performance_AWD.jpg", "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4e/Tesla_Model_3_Highland_Diamond_Black_%282%29.jpg/960px-Tesla_Model_3_Highland_Diamond_Black_%282%29.jpg", "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9f/Tesla_Model_3_%27Highland%27_%282024%29_3.jpg/960px-Tesla_Model_3_%27Highland%27_%282024%29_3.jpg", "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0f/Kia_EV3_GT-Line_Automesse_Ludwigsburg_2024_IMG_1674.jpg/960px-Kia_EV3_GT-Line_Automesse_Ludwigsburg_2024_IMG_1674.jpg", "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7e/Kia_EV3_DSC_7147.jpg/960px-Kia_EV3_DSC_7147.jpg"],
-          baiViet: [
-            "## A record month, led by Europe. Global electric vehicle sales rose 11 percent from a year earlier to 2.26 million units in November, the highest monthly total of 2026, according to data from UK-based research firm Benchmark Mineral Intelligence published on Thursday. The figure was up 8 percent on October and brought year-to-date volumes to 19.9 million units. Battery electrics did the heavy lifting: global BEV sales rose more than 20 percent year on year, while plug-in hybrid sales fell 13 percent — a split that is now defining the market on both sides of the Atlantic and in Asia.",
-            "## Europe surges while China cools. European EV sales jumped 34 percent from a year earlier to 550,000 vehicles, the second-highest monthly total of the year, driven by an 81 percent surge in France and 51 percent growth in Germany. North American sales rose 22 percent to 130,000 units, helped by weak year-earlier comparisons after US federal EV tax credits expired in September last year. China moved the other way: sales fell 6 percent to 1.28 million vehicles as domestic demand stayed soft — even though Chinese brands still dominate global volumes. Sales in the rest of the world surged 87 percent to 300,000 units, supported by strong growth in India, Japan, Thailand and Australia.",
-            "## The growth map is being redrawn. The November numbers cap a year in which the centre of EV growth has visibly shifted: Europe's policy-driven rebound and rising demand in emerging markets are now doing the work that China's once-unstoppable domestic boom used to do alone. For automakers, the message is mixed — a record global month, but one built on very different regional stories. With China still soft and Europe's momentum tied to incentives and model launches, the question for 2027 is whether the rest of the world can keep growing fast enough to carry the market if the two biggest regions move in opposite directions again."
-          ],
-          nguon: [
-            { ten: "Reuters", link: "https://srnnews.com/global-ev-sales-hit-2026-high-in-november-as-europe-offsets-china-weakness/" },
-            { ten: "Global Banking and Finance", link: "https://www.globalbankingandfinance.com/global-ev-sales-hit-2026-high-november-europe-offsets-china/" }
-          ],
-          gio: "Morning, Dec 11"
-        },
 
 
 
@@ -79,6 +80,21 @@ window.TIN_TUC = {
       id: "cong-nghe-mau-moi",
       ten: "🔋 Technology & New Models",
       tin: [
+        {
+          tieuDe: "BYD Brings 1,500 kW FLASH Charging to Norway — First Public-Operator Deal in Europe, 100 Sites Planned by End of 2027",
+          anh: ["https://thumb.wikimedia.org/wikipedia/commons/thumb/6/64/Fast-Charging_Station_at_Selfoss_in_south_Iceland.jpg/960px-Fast-Charging_Station_at_Selfoss_in_south_Iceland.jpg", "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/82/DC_fast_charging_at_Ikea_College_Park_MD_2026-01-20_13-23-57.jpg/960px-DC_fast_charging_at_Ikea_College_Park_MD_2026-01-20_13-23-57.jpg", "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/10/BYD_Atto_3_1X7A6494.jpg/960px-BYD_Atto_3_1X7A6494.jpg", "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2c/BYD_Seal_IAA_2023_1X7A0505.jpg/960px-BYD_Seal_IAA_2023_1X7A0505.jpg", "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/36/BYD_Atto_3_Evo_IMG_7846.jpg/960px-BYD_Atto_3_Evo_IMG_7846.jpg"],
+          baiViet: [
+            "## Norway first. BYD has signed an agreement with Norwegian charging operator Kople to deploy its FLASH Charging technology at public charging locations in Norway, the company announced on 9 December — its first partnership with a public charging operator in Europe. The first site is already under installation at the Innlandsporten rest area on the E6 motorway at Kolomoen in Stange, north of Oslo, and is expected to open within weeks. BYD and Kople are aiming for around 100 FLASH Charging locations in Norway by December 2027, with further European partnerships to follow. Separately, BYD commissioned its first FLASH Charger in the DACH region, in Austria, in November.",
+            "## Five minutes to 70 percent. The headline number is 1,500 kW through a single connector — a standard CCS2 plug, so any compatible car can use the chargers, though only vehicles with BYD's second-generation Blade Battery can take the full output. BYD sums up the promise as 'Ready in 5, Full in 9, Cold add 3': 10 to 70 percent in five minutes, 10 to 97 percent in nine, and 20 to 97 percent in 12 minutes even at minus 30 degrees Celsius. The full-power models named so far are the Denza Z9GT, D9 and Z, plus the BYD Atto 8 — the first BYD-badged model in Europe able to use the system at full speed. Each charger carries a 370 kWh battery bank that fills up when demand is low, smoothing the load on the grid.",
+            "## Why Norway, why now. BYD chose the world's most electrified market as its launchpad deliberately: pure battery-electric cars made up 98 percent of Norway's new-car sales through the end of October 2026. Kople, one of Norway's largest operators with more than 7,500 public charge points, called the deal a natural step for introducing new technology across its network. 'Norway is only the beginning,' BYD executive vice president Stella Li said in the announcement. The wider ambition is thousands of FLASH Charging stations across Europe by the end of 2027 — a bet that five-minute charging, not bigger batteries, is what finally removes range anxiety for mainstream buyers."
+          ],
+          nguon: [
+            { ten: "electrive", link: "https://www.electrive.com/2026/12/10/byd-brings-flash-charging-to-norway/" },
+            { ten: "Electric Cars Report", link: "https://electriccarsreport.com/2026/12/byd-flash-charging-europe-norway-9-minute-ev-charging/" },
+            { ten: "ElekHub", link: "https://elekhub.com/news/byd-flash-charging-norway-kople" }
+          ],
+          gio: "Afternoon, Dec 12"
+        },
         {
           tieuDe: "BMW's New i3 Hits 468 Miles of EPA Range as the iX Bows Out After Five Years",
           anh: ["https://thumb.wikimedia.org/wikipedia/commons/thumb/4/40/BMW_Vision_Neue_Klasse_IAA_2023_1X7A0221.jpg/960px-BMW_Vision_Neue_Klasse_IAA_2023_1X7A0221.jpg", "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3f/BMW_Vision_Neue_Klasse_IAA_2023_1X7A0224.jpg/960px-BMW_Vision_Neue_Klasse_IAA_2023_1X7A0224.jpg", "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f8/BMW_Vision_Neue_Klasse_IAA_2023_1X7A0101.jpg/960px-BMW_Vision_Neue_Klasse_IAA_2023_1X7A0101.jpg", "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8e/BMW_iX3_NA5_IAA_2025_DSC_1684.jpg/960px-BMW_iX3_NA5_IAA_2025_DSC_1684.jpg", "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/58/BMW_iX3_NA5_IMG_5333.jpg/960px-BMW_iX3_NA5_IMG_5333.jpg"],
@@ -93,21 +109,6 @@ window.TIN_TUC = {
             { ten: "Electron Motion", link: "http://electronmotion.com/2026/11/30/bmw-i3-epa-range/" }
           ],
           gio: "Morning, Dec 12"
-        },
-        {
-          tieuDe: "BYD's Whale MPV Promises 900 km of Range and a 10-to-97% Charge in Nine Minutes",
-          anh: ["https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a6/Denza_D9_IAA_2023_1X7A0269.jpg/960px-Denza_D9_IAA_2023_1X7A0269.jpg", "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/89/Denza_D9_DM-i_Arctic_White_04.jpg/960px-Denza_D9_DM-i_Arctic_White_04.jpg", "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a5/Denza_D9_DM-i_Arctic_White_03.jpg/960px-Denza_D9_DM-i_Arctic_White_03.jpg", "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/08/BYD_Sealion_07_EV_DSC_8264.jpg/960px-BYD_Sealion_07_EV_DSC_8264.jpg", "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/be/BYD_Sealion_7_Classic-Gala_2025_DSC_0775.jpg/960px-BYD_Sealion_7_Classic-Gala_2025_DSC_0775.jpg"],
-          baiViet: [
-            "## A flagship MPV for the Ocean family. BYD unveiled the Whale at the Guangzhou Auto Show on November 27 — the first flagship multi-purpose vehicle in its Ocean lineup, aimed at younger families. At 5,270 mm long with a 3,130 mm wheelbase, it matches the Fang Cheng Bao Ti 9 to the millimetre and becomes BYD's fourth MPV, joining the Dynasty Series Xia, the Linghui M9 and the Denza D9. The all-electric version claims more than 900 km of range on China's CLTC cycle, while the plug-in hybrid version offers more than 400 km of pure-electric range before its petrol engine is needed. Both use BYD's second-generation Blade Battery.",
-            "## Nine minutes, nearly a full battery. The headline number is the charging time. Both versions come standard with BYD's Flash Charging technology, introduced in March this year: 10 to 70 percent in about five minutes, and 10 to 97 percent in nine minutes. Even at minus 30 degrees Celsius, the full charge takes only about three minutes longer. For comparison, Geely's similarly sized Zeekr 009 needs a 140 kWh pack to reach the same 900 km CLTC figure. BYD has not disclosed the Whale's battery sizes, interior layout or seat count — but the car carries a roof-mounted lidar array and the next-generation God's Eye driver assistance package, which can navigate from a starting point to a set destination under the driver's supervision.",
-            "## On sale early next year. The Whale is scheduled to go on sale in China in the first quarter of 2027, with Chinese media expecting a price of around 300,000 yuan — roughly 45,000 US dollars — placing it below the Denza D9 at 359,800 yuan. It was one of the headline reveals of a Guangzhou show that also previewed Hyundai's Mercury Concept, a budget Ioniq SUV for China in 2027 with a CATL battery-swap option. The Whale's real test will be whether a 900 km claim and a nine-minute charge can move buyers in a segment where the Denza D9 already sets the pace — and whether the flash-charging network can keep up with the cars."
-          ],
-          nguon: [
-            { ten: "Electrek", link: "https://electrek.co/2026/11/27/byd-whale-flagship-electric-minivan-debuts-559-miles-range/" },
-            { ten: "Automotive World", link: "https://www.automotiveworld.com/?p=510055" },
-            { ten: "CarNewsChina", link: "https://carnewschina.com/2026/11/27/byd-whale-minivan-breaks-covers-with-900-km-range-at-the-guangzhou-auto-show-2026/" }
-          ],
-          gio: "Afternoon, Dec 11"
         },
 
 
