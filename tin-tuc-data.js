@@ -17,12 +17,27 @@
 // turns those lines into H2 subheadings. Articles missing anh still
 // render (placeholder cover), but new articles must not omit it.
 window.TIN_TUC = {
-  capNhat: "Sunday, December 13, 2026 — morning edition",
+  capNhat: "Sunday, December 13, 2026 — afternoon edition",
   nhom: [
     {
       id: "thi-truong-chinh-sach",
       ten: "📊 Vehicle Market & Policy",
       tin: [
+        {
+          tieuDe: "Global EV Sales Hit a 2026 High in November — 2.26 Million Cars as Europe's Surge Offset China's Slide",
+          anh: ["https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c1/Hyundai_Ioniq_5_IAA_2021_1X7A0189.jpg/960px-Hyundai_Ioniq_5_IAA_2021_1X7A0189.jpg", "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2f/Hyundai_Ioniq_5_1X7A7085.jpg/960px-Hyundai_Ioniq_5_1X7A7085.jpg", "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4d/Hyundai_Ioniq_5.jpg/960px-Hyundai_Ioniq_5.jpg", "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f6/Hyundai_Ioniq_5_Leonberg_2022_1X7A0510.jpg/960px-Hyundai_Ioniq_5_Leonberg_2022_1X7A0510.jpg", "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5a/Volkswagen_ID._Buzz_Cargo_1X7A7460.jpg/960px-Volkswagen_ID._Buzz_Cargo_1X7A7460.jpg"],
+          baiViet: [
+            "## Europe did the heavy lifting. Global sales of electric and plug-in hybrid vehicles reached 2.26 million in November, the best month of 2026 so far, according to Benchmark Mineral Intelligence, which published the figures on 10 December. The total was up 11% on a year earlier and 8% on October, taking sales for the first 11 months of the year to 19.9 million — up 5% on the same period in 2025 and on course to pass 20 million in the first days of December. Europe was the engine: the region sold 550,000 EVs in November, up 34% year on year and its second-strongest month of the year after September's record. France stood out, with EV sales up 81% to almost 87,000 units and battery-electric registrations more than doubling, while Germany recorded its best month of the year at more than 132,000 EVs, up 51%, with pure electrics up 79%.",
+            "## China cooled, but exports soared. China remained the world's biggest EV market, but its 1.28 million November sales were down 6% on a year earlier, even though they were the highest monthly total of 2026 and up 11% on October. The split inside the Chinese market widened: battery-electric sales rose 6% while plug-in hybrid sales fell 27%. With domestic demand weak, Chinese makers leaned on exports instead — 550,000 new-energy passenger vehicles shipped abroad in November, up 93.5% on a year earlier. Outside China, Europe and North America, sales surged 87% to 300,000, helped by strong growth in India, Japan, Thailand and Australia. Two policy headwinds now loom over the trade: the EU's provisional quota on hybrid imports from China took effect on 1 December, capping imports at 191,780 vehicles until June 2027, and China plans to cut its VAT export rebate for new-energy vehicles from 13% to 9% on 1 April 2027.",
+            "## A record year, with an asterisk. The November numbers confirm that 2026 will be another record year for EV sales — but the growth is no longer evenly spread. Europe's 32% year-to-date gain and the rest of the world's 93% surge are doing the work that China's market, down 12% over the first 11 months, no longer does. The industry's centre of gravity is shifting from outright volume in China to a more contested map: European buyers drawn by cheaper models, social leasing schemes and high fuel prices, and Chinese brands hunting growth abroad as home demand softens. December's figures, due in January, will show whether the 20-million mark was crossed — and whether Europe's year-end push, like Britain's record November, was built on discounts that cannot last."
+          ],
+          nguon: [
+            { ten: "Electrek", link: "https://electrek.co/2026/12/09/global-ev-sales-hit-a-2026-high-as-plug-in-hybrids-stumble/" },
+            { ten: "e-v.news", link: "https://e-v.news/2026/12/global-ev-sales-november-2026/" },
+            { ten: "Fleet News", link: "https://www.fleetnews.co.uk/news/france-doubles-ev-uptake-as-global-sales-reach-22-million-in-november" }
+          ],
+          gio: "Afternoon, Dec 13"
+        },
         {
           tieuDe: "UK EVs Hit a Record 34.3% Share in November — Just 476 Cars Behind Petrol as Discounts Hit £9,300 a Car",
           anh: ["https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a8/2022.07.19_Fully_electric_car_Tesla_Model_3_Dual_motor_in_Tomasz%C3%B3w_Mazowiecki%2C_Poland_%281%29.jpg/960px-2022.07.19_Fully_electric_car_Tesla_Model_3_Dual_motor_in_Tomasz%C3%B3w_Mazowiecki%2C_Poland_%281%29.jpg", "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1c/Tesla_Model_3_CRI_12_2021_2602.jpg/960px-Tesla_Model_3_CRI_12_2021_2602.jpg", "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d9/A_sea_of_Tesla_Model_S_electric_cars.jpg/960px-A_sea_of_Tesla_Model_S_electric_cars.jpg", "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d9/Electric_car_charging_points_-_geograph.org.uk_-_7322507.jpg/960px-Electric_car_charging_points_-_geograph.org.uk_-_7322507.jpg", "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/77/Electric_car_charging_station%2C_St.Andrews_-_geograph.org.uk_-_5178856.jpg/960px-Electric_car_charging_station%2C_St.Andrews_-_geograph.org.uk_-_5178856.jpg"],
@@ -53,21 +68,6 @@ window.TIN_TUC = {
           ],
           gio: "Afternoon, Dec 12"
         },
-        {
-          tieuDe: "Europe's EVs Outsold Petrol Cars Over a Full Year for the First Time",
-          anh: ["https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c8/Volkswagen_ID.4.png/960px-Volkswagen_ID.4.png", "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/02/2020_Volkswagen_ID.4_Pro_%28Netherlands%29_front_view.jpg/960px-2020_Volkswagen_ID.4_Pro_%28Netherlands%29_front_view.jpg", "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/29/VW_ID.4_1st_%E2%80%93_f_26122020.jpg/960px-VW_ID.4_1st_%E2%80%93_f_26122020.jpg", "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a2/Renault_5_E-Tech_GIMS_2024_1X7A2227.jpg/960px-Renault_5_E-Tech_GIMS_2024_1X7A2227.jpg", "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cd/Renault_R5_E-Tech%2C_GIMS_2024%2C_Le_Grand-Saconnex_%28GIMS0105-2%29.jpg/960px-Renault_R5_E-Tech%2C_GIMS_2024%2C_Le_Grand-Saconnex_%28GIMS0105-2%29.jpg"],
-          baiViet: [
-            "## A first for the full year. Battery-electric cars outsold petrol cars across the European Union over the 12 months to October 2026 — 2.6 million fully electric cars against 2.5 million petrol cars, taking 23 percent of new registrations against petrol's 22 percent, according to energy think tank Ember. It is the first time electrics have won a full year: battery-electric registrations rose 49 percent over the period while petrol fell 20 percent, electrics have led in every month since June, and since August they have outsold petrol and diesel combined. October alone gave electrics a 29.6 percent share, just under September's record 29.7 percent.",
-            "## Germany and France did most of the work. Ember says Germany and France supplied 61 percent of the battery-electric growth, and the manufacturers' own association tells the same story: ACEA puts battery electrics at 2,211,071 registrations in the first ten months of 2026, a 23.4 percent share up from 16.4 percent a year earlier, while petrol fell to 1,962,607 cars, its share sliding from 27.4 percent to 20.8 percent. Electrics outsold petrol over the year in 12 of the EU's 27 member states, up from just three a year earlier, and Denmark's battery-electric share hit 81.3 percent. The gap is uneven, though: in Italy and Spain petrol still outsells electric by more than two to one, and by five to one in Poland.",
-            "## Hybrids still rule the showroom. The milestone needs proportion: conventional hybrids remain Europe's biggest slice of the market at 36 percent of January-to-October registrations, ahead of battery electrics at 23.4 percent and plug-in hybrids at 10.2 percent. Ember analyst Euan Graham points to EU emissions standards and higher fuel prices, helped by returning subsidies in Germany and France. And the milestone is about new sales, not the cars already on the road — the fleet will take years to turn over. Still, with electrics on course to outsell petrol and diesel combined on an annual basis in 2027, the direction of Europe's new-car market is no longer in doubt."
-          ],
-          nguon: [
-            { ten: "TechSpot", link: "https://www.techspot.com/news/114838-evs-outsell-gas-cars-eu-over-full-year.html" },
-            { ten: "VoltScoop", link: "https://voltscoop.com/sales-data/electric-cars-outsold-petrol-in-the-eu-over-a-full-year-for-the-first-time/" },
-            { ten: "Softonic", link: "https://en.softonic.com/articles/electric-cars-now-outsell-petrol-over-a-full-year-in-an-eu-first" }
-          ],
-          gio: "Morning, Dec 12"
-        },
 
 
 
@@ -80,6 +80,21 @@ window.TIN_TUC = {
       id: "cong-nghe-mau-moi",
       ten: "🔋 Technology & New Models",
       tin: [
+        {
+          tieuDe: "Mahindra Relaunches Its Flagship Electric SUV as the XEV 9e STILUXE — New 70 kWh Battery, Prices From ₹22.75 Lakh",
+          anh: ["https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3e/Mahindra_XEV_9E.jpg/960px-Mahindra_XEV_9E.jpg", "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/27/Mahindra_BE_6_Batman_Edition.jpg/960px-Mahindra_BE_6_Batman_Edition.jpg", "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/92/Mahindra_BE6_pic_2.jpg/960px-Mahindra_BE6_pic_2.jpg", "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/02/Mahindra_BE6_pic_1.jpg/960px-Mahindra_BE6_pic_1.jpg", "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ef/2023_Mahindra_XUV_400_EL_EV_%2C_Ashiana_Brahmananda%2C_Jamshedpur%2C_Jharkhand%2C_India_%28_Ank_Kumar%2C_Infosys_Limited_%29_01.jpg/960px-2023_Mahindra_XUV_400_EL_EV_%2C_Ashiana_Brahmananda%2C_Jamshedpur%2C_Jharkhand%2C_India_%28_Ank_Kumar%2C_Infosys_Limited_%29_01.jpg"],
+          baiViet: [
+            "## A new name, a new entry battery. Mahindra & Mahindra has relaunched its flagship electric SUV as the XEV 9e STILUXE, replacing the entire existing XEV 9e line-up, the company announced on 8 December. The range now starts at ₹22.75 lakh (ex-showroom) and runs to ₹30.45 lakh across four variants — ONE, TWO, THREE and FOUR — each offered with a choice of two batteries. The big change is under the floor: a new 70 kWh pack becomes the entry option, while the old 59 kWh battery is dropped entirely and the 79 kWh pack carries over. Bookings opened on the day of the launch, and deliveries are scheduled to begin in January 2027.",
+            "## More battery for a little more money. The entry price rises by ₹85,000 against the outgoing 59 kWh car, which started at ₹21.90 lakh — but buyers now get 11 kWh more battery for that money. The 70 kWh version is claimed to deliver up to 500 km of range, with 450 km in real-world city driving, while the 79 kWh car is rated at 500 km in the city. Both packs support DC fast charging from 20% to 80% in 20 minutes, at up to 160 kW for the 70 kWh battery and 180 kW for the 79 kWh. Mahindra is also keeping its Battery-as-a-Service option, which cuts the purchase price to between ₹13.65 lakh and ₹20.25 lakh with a battery rental of ₹3.75 per kilometre. The top-spec FOUR 79 kWh car, at ₹30.45 lakh, is actually ₹5,000 cheaper than the equivalent outgoing model.",
+            "## Software that reads the road. Beyond the battery, the STILUXE brings updated interiors and additional software features, and Mahindra says it will add SixthSense Drive — a system that reads the road ahead — through an over-the-air update in April 2027. The relaunch lands as India's EV market reports record sales: vehicle retail sales rose 21.2% in November to a record 4.2 million units, driven by strong rural demand. Mahindra is betting that a sharper line-up, a cheaper entry battery and a lower effective price through BaaS will keep its flagship electric SUV ahead of a fast-growing field of rivals — and that buyers will accept a higher sticker price when the battery underneath it is bigger."
+          ],
+          nguon: [
+            { ten: "Autocar India", link: "https://www.autocarindia.com/car-news/mahindra-xev-9e-stiluxe-launched-at-rs-2275-lakh-441526" },
+            { ten: "The Economic Times", link: "https://economictimes.indiatimes.com/industry/auto/auto-news/mahindras-xev-9e-launched-at-rs-22-75-lakh-stiluxe-brings-a-new-identity-cheaper-battery-and-a-car-that-can-read-the-road-ahead/articleshow/136551559.cms" },
+            { ten: "Team-BHP", link: "https://www.team-bhp.com/news/mahindra-xev-9e-stiluxe-teased-ahead-dec-8-launch" }
+          ],
+          gio: "Afternoon, Dec 13"
+        },
         {
           tieuDe: "Six of the World's 10 Biggest Automakers Are Now Betting on Factorial's Solid-State Batteries",
           anh: ["https://thumb.wikimedia.org/wikipedia/commons/thumb/5/56/18650_and_21700_lithium_ion_battery_cell.jpg/960px-18650_and_21700_lithium_ion_battery_cell.jpg", "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b6/Lithium_Iron_Phosphate_LiFePO4_Cells_700_Ah_Amp_Hours_3.25_Volts_-_7.jpg/960px-Lithium_Iron_Phosphate_LiFePO4_Cells_700_Ah_Amp_Hours_3.25_Volts_-_7.jpg", "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/92/Mercedes-Benz_EQS_450%2B%2C_IAA_Open_Space_2023%2C_Munich_%28P1120197%29.jpg/960px-Mercedes-Benz_EQS_450%2B%2C_IAA_Open_Space_2023%2C_Munich_%28P1120197%29.jpg", "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ae/Mercedes-Benz_EQS_450%2B._IAA_2021%2C_Munich_%28IAA10172%29.jpg/960px-Mercedes-Benz_EQS_450%2B._IAA_2021%2C_Munich_%28IAA10172%29.jpg", "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/56/Felix-car-batteries-full.jpg/960px-Felix-car-batteries-full.jpg"],
@@ -94,21 +109,6 @@ window.TIN_TUC = {
             { ten: "Electric & Hybrid Vehicle Technology", link: "https://www.electrichybridvehicletechnology.com/news/factorial-signs-solid-state-battery-development-deal-with-unnamed-top-10-global-automaker.html" }
           ],
           gio: "Morning, Dec 13"
-        },
-        {
-          tieuDe: "BYD Brings 1,500 kW FLASH Charging to Norway — First Public-Operator Deal in Europe, 100 Sites Planned by End of 2027",
-          anh: ["https://thumb.wikimedia.org/wikipedia/commons/thumb/6/64/Fast-Charging_Station_at_Selfoss_in_south_Iceland.jpg/960px-Fast-Charging_Station_at_Selfoss_in_south_Iceland.jpg", "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/82/DC_fast_charging_at_Ikea_College_Park_MD_2026-01-20_13-23-57.jpg/960px-DC_fast_charging_at_Ikea_College_Park_MD_2026-01-20_13-23-57.jpg", "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/10/BYD_Atto_3_1X7A6494.jpg/960px-BYD_Atto_3_1X7A6494.jpg", "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2c/BYD_Seal_IAA_2023_1X7A0505.jpg/960px-BYD_Seal_IAA_2023_1X7A0505.jpg", "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/36/BYD_Atto_3_Evo_IMG_7846.jpg/960px-BYD_Atto_3_Evo_IMG_7846.jpg"],
-          baiViet: [
-            "## Norway first. BYD has signed an agreement with Norwegian charging operator Kople to deploy its FLASH Charging technology at public charging locations in Norway, the company announced on 9 December — its first partnership with a public charging operator in Europe. The first site is already under installation at the Innlandsporten rest area on the E6 motorway at Kolomoen in Stange, north of Oslo, and is expected to open within weeks. BYD and Kople are aiming for around 100 FLASH Charging locations in Norway by December 2027, with further European partnerships to follow. Separately, BYD commissioned its first FLASH Charger in the DACH region, in Austria, in November.",
-            "## Five minutes to 70 percent. The headline number is 1,500 kW through a single connector — a standard CCS2 plug, so any compatible car can use the chargers, though only vehicles with BYD's second-generation Blade Battery can take the full output. BYD sums up the promise as 'Ready in 5, Full in 9, Cold add 3': 10 to 70 percent in five minutes, 10 to 97 percent in nine, and 20 to 97 percent in 12 minutes even at minus 30 degrees Celsius. The full-power models named so far are the Denza Z9GT, D9 and Z, plus the BYD Atto 8 — the first BYD-badged model in Europe able to use the system at full speed. Each charger carries a 370 kWh battery bank that fills up when demand is low, smoothing the load on the grid.",
-            "## Why Norway, why now. BYD chose the world's most electrified market as its launchpad deliberately: pure battery-electric cars made up 98 percent of Norway's new-car sales through the end of October 2026. Kople, one of Norway's largest operators with more than 7,500 public charge points, called the deal a natural step for introducing new technology across its network. 'Norway is only the beginning,' BYD executive vice president Stella Li said in the announcement. The wider ambition is thousands of FLASH Charging stations across Europe by the end of 2027 — a bet that five-minute charging, not bigger batteries, is what finally removes range anxiety for mainstream buyers."
-          ],
-          nguon: [
-            { ten: "electrive", link: "https://www.electrive.com/2026/12/10/byd-brings-flash-charging-to-norway/" },
-            { ten: "Electric Cars Report", link: "https://electriccarsreport.com/2026/12/byd-flash-charging-europe-norway-9-minute-ev-charging/" },
-            { ten: "ElekHub", link: "https://elekhub.com/news/byd-flash-charging-norway-kople" }
-          ],
-          gio: "Afternoon, Dec 12"
         },
 
 
