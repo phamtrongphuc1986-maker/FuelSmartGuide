@@ -17,12 +17,27 @@
 // turns those lines into H2 subheadings. Articles missing anh still
 // render (placeholder cover), but new articles must not omit it.
 window.TIN_TUC = {
-  capNhat: "Saturday, December 12, 2026 — afternoon edition",
+  capNhat: "Sunday, December 13, 2026 — morning edition",
   nhom: [
     {
       id: "thi-truong-chinh-sach",
       ten: "📊 Vehicle Market & Policy",
       tin: [
+        {
+          tieuDe: "UK EVs Hit a Record 34.3% Share in November — Just 476 Cars Behind Petrol as Discounts Hit £9,300 a Car",
+          anh: ["https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a8/2022.07.19_Fully_electric_car_Tesla_Model_3_Dual_motor_in_Tomasz%C3%B3w_Mazowiecki%2C_Poland_%281%29.jpg/960px-2022.07.19_Fully_electric_car_Tesla_Model_3_Dual_motor_in_Tomasz%C3%B3w_Mazowiecki%2C_Poland_%281%29.jpg", "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1c/Tesla_Model_3_CRI_12_2021_2602.jpg/960px-Tesla_Model_3_CRI_12_2021_2602.jpg", "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d9/A_sea_of_Tesla_Model_S_electric_cars.jpg/960px-A_sea_of_Tesla_Model_S_electric_cars.jpg", "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d9/Electric_car_charging_points_-_geograph.org.uk_-_7322507.jpg/960px-Electric_car_charging_points_-_geograph.org.uk_-_7322507.jpg", "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/77/Electric_car_charging_station%2C_St.Andrews_-_geograph.org.uk_-_5178856.jpg/960px-Electric_car_charging_station%2C_St.Andrews_-_geograph.org.uk_-_5178856.jpg"],
+          baiViet: [
+            "## A record by 476 cars. Battery-electric cars took a record 34.3% of UK new car registrations in November, with 54,711 registered — up 36.9% on a year earlier — according to the Society of Motor Manufacturers and Traders (SMMT), which published the figures on 4 December. Petrol cars still led the market, but only just: 55,187 registrations, down 16.6%, for a 34.6% share. The gap between the two fuel types was 476 cars. Plug-in hybrids also surged 36.2% to 24,524, taking 15.4%, so nearly half of all new cars registered in November had a plug. The overall market grew 5.6% to 159,681 cars, its 12th straight month of growth and the strongest November since 2017.",
+            "## Discounts did the heavy lifting. The SMMT was blunt about what drove the record: manufacturers pushed hard at year-end to close the gap between demand and the government's Zero Emission Vehicle mandate targets, backed by heavy discounting. Average discounts on battery-electric cars reached £9,300 in the first 11 months of 2026, against £6,700 for other established powertrains, and the SMMT estimates manufacturers have offered about £15 billion in electric car discounts since the mandate began in 2024. The Tesla Model 3 was November's best-selling car outright, with 3,503 registrations, ahead of the Jaecoo 7 and the Ford Puma. Across January to November, battery-electric registrations reached 558,516, up 31%, for a 27.2% share of the market.",
+            "## The mandate gap remains. Despite the record month, the SMMT warns that underlying electric demand is still not keeping pace with the mandate: it expects the gap between market demand and the headline targets to widen to 14.5 percentage points by 2028, and it is calling for the targets to be reset from 2027. The November surge, in other words, was the third year in a row in which a year-end push — not organic demand — lifted the electric share. Whether the UK can hold a share above one in three cars without £9,300 of discount on every sale is the question that will decide 2027."
+          ],
+          nguon: [
+            { ten: "electrive", link: "https://www.electrive.com/2026/12/04/uk-bev-registrations-reached-record-34-3-per-cent-market-share-in-november/" },
+            { ten: "The Car Expert", link: "https://www.thecarexpert.co.uk/electric-cars-almost-overtake-petrol-as-new-car-sales-rise-6/" },
+            { ten: "AJ Bell", link: "https://www.ajbell.co.uk/news/articles/uk-new-car-sales-have-strongest-november-9-years-led-electrics" }
+          ],
+          gio: "Morning, Dec 13"
+        },
         {
           tieuDe: "EU States Fail to Agree on 2035 Car CO2 Target and 'Made in Europe' Rules — Ireland Tries Again on December 16",
           anh: ["https://thumb.wikimedia.org/wikipedia/commons/thumb/1/14/European_Parliament_building_Brussels_3.jpg/960px-European_Parliament_building_Brussels_3.jpg", "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8d/European_Parliament_building_in_Brussels%2C_Belgium%2C_July_2026_03.jpg/960px-European_Parliament_building_in_Brussels%2C_Belgium%2C_July_2026_03.jpg", "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/61/European_Parliament_building_Brussels_1.jpg/960px-European_Parliament_building_Brussels_1.jpg", "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/10/European_Union_Flags_2.jpg/960px-European_Union_Flags_2.jpg", "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/39/Entrance_of_the_European_Parliament_building%2C_Brussels%2C_Belgium.jpg/960px-Entrance_of_the_European_Parliament_building%2C_Brussels%2C_Belgium.jpg"],
@@ -53,21 +68,6 @@ window.TIN_TUC = {
           ],
           gio: "Morning, Dec 12"
         },
-        {
-          tieuDe: "BYD Outsold Tesla in Europe's Four Biggest Markets in November — Hybrids Did the Work, Not Pure EVs",
-          anh: ["https://thumb.wikimedia.org/wikipedia/commons/thumb/f/ff/BYD_Seal_IAA_2023_1X7A0371.jpg/960px-BYD_Seal_IAA_2023_1X7A0371.jpg", "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f6/BYD_Seal_IAA_2023_1X7A0502.jpg/960px-BYD_Seal_IAA_2023_1X7A0502.jpg", "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/34/BYD_Seal_IAA_2023_1X7A0026.jpg/960px-BYD_Seal_IAA_2023_1X7A0026.jpg", "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/44/BYD_Dolphin_IAA_2023_1X7A0634.jpg/960px-BYD_Dolphin_IAA_2023_1X7A0634.jpg", "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9f/BYD_Dolphin_%28Global_version%29_IMG_9507.jpg/960px-BYD_Dolphin_%28Global_version%29_IMG_9507.jpg"],
-          baiViet: [
-            "## A headline win for BYD — with an asterisk. BYD registered more cars than Tesla in the UK, Germany, Italy and Spain in November 2026, according to national registration data from the four countries. The four-country total was 24,751 cars for BYD against 16,505 for Tesla, and BYD also leads the year-to-date race in all four markets — narrowest in Germany, where it has 55,642 registrations from January to November against Tesla's 54,034. Across Europe, BYD registered 322,818 cars in the first ten months of 2026, up 133 percent on the same period last year, according to the European Automobile Manufacturers' Association.",
-            "## Plug-in hybrids carried the lead. Most of BYD's advantage came from plug-in hybrids, not battery electrics. In Germany, BYD registered 7,681 cars — 3,022 fully electric and 4,658 plug-in hybrids — against Tesla's 6,292, all of them pure EVs. The pattern was sharper in Italy, where about 80 percent of BYD's 6,353 registrations were plug-in hybrids, and in Spain, where BYD split 2,264 EVs and 2,403 PHEVs against Tesla's 3,193. On battery-electric cars alone, Tesla still won Germany, Italy and Spain by more than two to one. BYD's best seller in Germany was the Seal U, with 2,603 registrations — 2,538 of them the plug-in hybrid DM-i — while Tesla's Model Y still took seventh place among all cars sold in the country, with 4,583 registrations.",
-            "## Quotas and a shifting map. The result lands just as the European Union's new safeguard quota on imported hybrids took effect on December 1, giving China a quota of 191,780 vehicles until June 18, 2027 — a cap that could bite into BYD's plug-in hybrid deliveries this month, since China-built EVs already pay the EU's anti-subsidy duty on top of the standard 10 percent import tariff. The wider picture, drawn by BloombergNEF and Benchmark Mineral Intelligence, is of a market tilting away from the United States and China: BNEF expects global passenger EV sales to rise 4 percent to 21 million vehicles in 2026, with Europe up 32 percent to 5 million through November on returning subsidies in Germany and the UK. BYD's November win is real — but the next test is whether it can hold the lead on pure electrics, not just on hybrids."
-          ],
-          nguon: [
-            { ten: "CarNewsChina", link: "https://carnewschina.com/2026/12/08/byd-outsold-tesla-in-four-european-markets-in-november-2026/" },
-            { ten: "EVStats", link: "https://evstats.org/europe-ev-registrations/2026-11" },
-            { ten: "Investor's Business Daily", link: "https://www.investors.com/news/electric-cars-2026-sales-ev-trends-new-models-2027-tesla-stock/" }
-          ],
-          gio: "Afternoon, Dec 11"
-        },
 
 
 
@@ -80,6 +80,21 @@ window.TIN_TUC = {
       id: "cong-nghe-mau-moi",
       ten: "🔋 Technology & New Models",
       tin: [
+        {
+          tieuDe: "Six of the World's 10 Biggest Automakers Are Now Betting on Factorial's Solid-State Batteries",
+          anh: ["https://thumb.wikimedia.org/wikipedia/commons/thumb/5/56/18650_and_21700_lithium_ion_battery_cell.jpg/960px-18650_and_21700_lithium_ion_battery_cell.jpg", "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b6/Lithium_Iron_Phosphate_LiFePO4_Cells_700_Ah_Amp_Hours_3.25_Volts_-_7.jpg/960px-Lithium_Iron_Phosphate_LiFePO4_Cells_700_Ah_Amp_Hours_3.25_Volts_-_7.jpg", "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/92/Mercedes-Benz_EQS_450%2B%2C_IAA_Open_Space_2023%2C_Munich_%28P1120197%29.jpg/960px-Mercedes-Benz_EQS_450%2B%2C_IAA_Open_Space_2023%2C_Munich_%28P1120197%29.jpg", "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ae/Mercedes-Benz_EQS_450%2B._IAA_2021%2C_Munich_%28IAA10172%29.jpg/960px-Mercedes-Benz_EQS_450%2B._IAA_2021%2C_Munich_%28IAA10172%29.jpg", "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/56/Felix-car-batteries-full.jpg/960px-Felix-car-batteries-full.jpg"],
+          baiViet: [
+            "## Six out of ten. US battery developer Factorial Energy has signed a joint development agreement with another top-10 global automaker to advance its Solstice all-solid-state battery platform, the company announced on 1 December. The deal takes Factorial's partner network to six of the world's ten largest carmakers: Mercedes-Benz, Stellantis, Hyundai, Kia and Volkswagen Group's battery arm PowerCo, plus one unnamed partner. Together the six accounted for about 49% of the electric vehicle market in the US and Europe last year. Two of the six moved from memorandums of understanding to formal joint development agreements during 2026 alone, a sign that the industry's interest in solid-state cells is shifting from watching to building.",
+            "## What Solstice promises. Solstice is a sulfide-based all-solid-state platform designed for energy density of up to 450 Wh/kg — roughly 80% more than good nickel-based lithium-ion cells today — with enhanced thermal stability at temperatures up to 90 degrees Celsius. Factorial will supply sample cells for the new partner to test against automotive performance requirements, while both sides study how the cells could be integrated into vehicle battery packs. The company's earlier FEST quasi-solid-state cells are already in road-going prototypes: Stellantis tested 77 Ah cells rated at 375 Wh/kg in a Dodge Charger Daytona, charging from 15 to 90 percent in 18 minutes, and a modified Mercedes-Benz EQS drove 1,205 kilometres on a single charge using Factorial cells in August 2025.",
+            "## From lab to road — slowly. For all the momentum, no car on sale anywhere yet uses a true all-solid-state battery, and Factorial has given no date for high-volume production with the new partner. The honest read is that solid-state has crossed from university labs into automotive-grade validation — six of the ten biggest carmakers are now paying to test it — but the path from a validated cell to a mass-market car still runs through years of pack engineering, safety testing and cost reduction. What changed on 1 December is the breadth of the bet: nearly half of the Western EV market is now, in one way or another, working on the same battery."
+          ],
+          nguon: [
+            { ten: "Electrek", link: "https://electrek.co/2026/12/01/6-of-worlds-10-biggest-automakers-betting-on-this-solid-state-ev-battery-maker/" },
+            { ten: "Notebookcheck", link: "https://www.notebookcheck.net/Factorial-Energy-6-top-automakers-test-solid-state-cells.1466989.0.html" },
+            { ten: "Electric & Hybrid Vehicle Technology", link: "https://www.electrichybridvehicletechnology.com/news/factorial-signs-solid-state-battery-development-deal-with-unnamed-top-10-global-automaker.html" }
+          ],
+          gio: "Morning, Dec 13"
+        },
         {
           tieuDe: "BYD Brings 1,500 kW FLASH Charging to Norway — First Public-Operator Deal in Europe, 100 Sites Planned by End of 2027",
           anh: ["https://thumb.wikimedia.org/wikipedia/commons/thumb/6/64/Fast-Charging_Station_at_Selfoss_in_south_Iceland.jpg/960px-Fast-Charging_Station_at_Selfoss_in_south_Iceland.jpg", "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/82/DC_fast_charging_at_Ikea_College_Park_MD_2026-01-20_13-23-57.jpg/960px-DC_fast_charging_at_Ikea_College_Park_MD_2026-01-20_13-23-57.jpg", "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/10/BYD_Atto_3_1X7A6494.jpg/960px-BYD_Atto_3_1X7A6494.jpg", "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2c/BYD_Seal_IAA_2023_1X7A0505.jpg/960px-BYD_Seal_IAA_2023_1X7A0505.jpg", "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/36/BYD_Atto_3_Evo_IMG_7846.jpg/960px-BYD_Atto_3_Evo_IMG_7846.jpg"],
@@ -94,21 +109,6 @@ window.TIN_TUC = {
             { ten: "ElekHub", link: "https://elekhub.com/news/byd-flash-charging-norway-kople" }
           ],
           gio: "Afternoon, Dec 12"
-        },
-        {
-          tieuDe: "BMW's New i3 Hits 468 Miles of EPA Range as the iX Bows Out After Five Years",
-          anh: ["https://thumb.wikimedia.org/wikipedia/commons/thumb/4/40/BMW_Vision_Neue_Klasse_IAA_2023_1X7A0221.jpg/960px-BMW_Vision_Neue_Klasse_IAA_2023_1X7A0221.jpg", "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3f/BMW_Vision_Neue_Klasse_IAA_2023_1X7A0224.jpg/960px-BMW_Vision_Neue_Klasse_IAA_2023_1X7A0224.jpg", "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f8/BMW_Vision_Neue_Klasse_IAA_2023_1X7A0101.jpg/960px-BMW_Vision_Neue_Klasse_IAA_2023_1X7A0101.jpg", "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8e/BMW_iX3_NA5_IAA_2025_DSC_1684.jpg/960px-BMW_iX3_NA5_IAA_2025_DSC_1684.jpg", "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/58/BMW_iX3_NA5_IMG_5333.jpg/960px-BMW_iX3_NA5_IMG_5333.jpg"],
-          baiViet: [
-            "## The longest-range BMW sedan yet. BMW has handed over the first two new i3 electric sedans to customers at its Munich plant, and the EPA numbers are in: the 2027 i3 50 xDrive is rated at up to 468 miles on a single charge — the second-highest EPA figure ever recorded for a mass-market EV, behind only the Tesla Model S Plaid. The 108.7 kWh battery, 800-volt Gen6 architecture and a 0.21 drag coefficient — the most aerodynamic BMW ever built — deliver 446 to 468 miles depending on wheel and tyre, with the standard 19-inch setup at 450 miles. DC fast charging peaks at 400 kW, adding close to 262 miles in about 10 minutes, and US cars get a built-in NACS port for Tesla Superchargers without an adaptor.",
-            "## A new car on an old badge. The i3 name returns on a very different machine: not the quirky 2013 city hatchback but the electric 3 Series, the second Neue Klasse model after the iX3. It starts at $61,500 in the US — $62,850 with destination — the same as the iX3, and at 65,900 euros in Germany with up to 566 miles of WLTP range. The i3 40 xDrive offers up to 441 miles WLTP from a smaller 82.8 kWh pack, and US deliveries begin in the first quarter of 2027. BMW says the iX3 drew over 100,000 European orders within a year, and i3 demand is running high after orders opened ahead of schedule in July.",
-            "## The iX exits, quietly. At the same time BMW confirmed the iX will be discontinued: production ends on December 31, 2026, five years after launch, with UK orders already closed and only stock cars left. The iX was BMW's EV technology flagship since 2021, but the Neue Klasse iX3 and the new iX5 — up to 528 miles of range — take its place. The 2027 line-up is a clean break: every new BMW EV now rides on sixth-generation eDrive, with cylindrical cells reaching an energy density of up to 765 Wh per litre and EPA ranges above 400 miles across the range."
-          ],
-          nguon: [
-            { ten: "Electrek", link: "https://electrek.co/2026/12/01/bmw-begins-delivering-new-i3-ultra-long-range-next-gen-ev-tech/" },
-            { ten: "Softonic", link: "https://en.softonic.com/articles/bmws-new-i3-reaches-first-customers-with-up-to-468-miles-of-epa-range" },
-            { ten: "Electron Motion", link: "http://electronmotion.com/2026/11/30/bmw-i3-epa-range/" }
-          ],
-          gio: "Morning, Dec 12"
         },
 
 
