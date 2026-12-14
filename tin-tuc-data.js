@@ -17,12 +17,26 @@
 // turns those lines into H2 subheadings. Articles missing anh still
 // render (placeholder cover), but new articles must not omit it.
 window.TIN_TUC = {
-  capNhat: "Monday, December 14, 2026 — afternoon edition",
+  capNhat: "Tuesday, December 15, 2026 — morning edition",
   nhom: [
     {
       id: "thi-truong-chinh-sach",
       ten: "📊 Vehicle Market & Policy",
       tin: [
+        {
+          tieuDe: "EU Lawmakers Vote to Count British EVs and Japanese and Korean Parts as 'Made in Europe'",
+          anh: ["https://thumb.wikimedia.org/wikipedia/commons/thumb/6/62/2017_Nissan_LEAF_%28ZE0_MY17%29_hatchback_%282018-11-02%29_01.jpg/960px-2017_Nissan_LEAF_%28ZE0_MY17%29_hatchback_%282018-11-02%29_01.jpg", "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b9/Hemicycle_of_European_Parliament%2C_Strasbourg%2C_with_chamber_orchestra_performing.jpg/960px-Hemicycle_of_European_Parliament%2C_Strasbourg%2C_with_chamber_orchestra_performing.jpg", "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/33/Kia_Niro_EV_%28SG2%29_1X7A7189.jpg/960px-Kia_Niro_EV_%28SG2%29_1X7A7189.jpg", "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cb/Kia_Niro_EV_%28SG2%29_1X7A7188.jpg/960px-Kia_Niro_EV_%28SG2%29_1X7A7188.jpg", "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c0/Nissan_Leaf%2C_GIMS_2019%2C_Le_Grand-Saconnex_%28GIMS0734%29.jpg/960px-Nissan_Leaf%2C_GIMS_2019%2C_Le_Grand-Saconnex_%28GIMS0734%29.jpg"],
+          baiViet: [
+            "## A wider definition of European. Three European Parliament committees approved draft legislation on Monday that sets local-content rules for electric vehicles and other products seeking eligibility for public procurement and support schemes — and voted to write Britain, Norway and Switzerland into the definition for EVs, with components from Japan and South Korea also eligible. The draft sits inside the EU's planned Industrial Accelerator Act, which covers aluminium, cement and steel plus cleantech products including wind turbines, electrolysers and electric vehicles, and requires them to be 'Made in Europe' to be bought by EU public bodies or benefit from incentives such as tax breaks.",
+            "## Supply chains pushed back. EU trading partners including Japan and South Korea had been pressing for their production to be covered, particularly in the automotive sector, given how deeply existing global supply chains are intertwined. The compromise keeps UK-built electric cars and Asian non-battery components inside the incentive perimeter rather than forcing carmakers to re-source everything within EU borders at once — a relief for European transplant plants of Japanese and Korean brands that still draw parts from their home markets, and for British EV production that sells heavily into the EU.",
+            "## Nothing is law yet. Monday's vote sets the European Parliament's position ahead of negotiations with EU governments on a final legislative text, and member states are due to vote their own common position on Wednesday. The final thresholds — how much local content a vehicle needs, and exactly which components count — will decide whether the wider definition is a genuine opening or a narrow exception. For buyers, the practical effect runs through incentives: if British EVs and cars with Japanese or Korean parts keep qualifying for subsidies and fleet schemes, prices and model availability in Europe stay steadier than under a strict EU-only rule."
+          ],
+          nguon: [
+            { ten: "Reuters", link: "https://www.reuters.com/business/eu-lawmakers-back-including-british-evs-asian-auto-parts-made-europe-2026-12-14/" },
+            { ten: "Global Banking & Finance Review", link: "https://www.globalbankingandfinance.com/eu-lawmakers-back-including-british-evs-asian-auto-parts/" }
+          ],
+          gio: "Morning, Dec 15"
+        },
         {
           tieuDe: "Hyundai India Raises Prices by up to ₹30,000 From January 2027 — Its Sixth Hike of the Year as Steel and Aluminium Costs Bite",
           anh: ["https://thumb.wikimedia.org/wikipedia/commons/thumb/b/be/HYUNDAI_CRETA_%2C_iX25_%28SU2%29_China_%281%29.jpg/960px-HYUNDAI_CRETA_%2C_iX25_%28SU2%29_China_%281%29.jpg", "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f2/Hyundai_Ioniq_5_N_Line_IMG_3869.jpg/960px-Hyundai_Ioniq_5_N_Line_IMG_3869.jpg", "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/82/Hyundai_i20_%28BC3%29_Facelift_Auto_Zuerich_2023_1X7A0968.jpg/960px-Hyundai_i20_%28BC3%29_Facelift_Auto_Zuerich_2023_1X7A0968.jpg", "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/55/HYUNDAI_CRETA_%2C_iX25_%28SU2%29_China_%284%29.jpg/960px-HYUNDAI_CRETA_%2C_iX25_%28SU2%29_China_%284%29.jpg", "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7b/HYUNDAI_CRETA_%2C_iX25_%28SU2%29_China.jpg/960px-HYUNDAI_CRETA_%2C_iX25_%28SU2%29_China.jpg"],
@@ -53,21 +67,6 @@ window.TIN_TUC = {
           ],
           gio: "Morning, Dec 14"
         },
-        {
-          tieuDe: "Global EV Sales Hit a 2026 High in November — 2.26 Million Cars as Europe's Surge Offset China's Slide",
-          anh: ["https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c1/Hyundai_Ioniq_5_IAA_2021_1X7A0189.jpg/960px-Hyundai_Ioniq_5_IAA_2021_1X7A0189.jpg", "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2f/Hyundai_Ioniq_5_1X7A7085.jpg/960px-Hyundai_Ioniq_5_1X7A7085.jpg", "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4d/Hyundai_Ioniq_5.jpg/960px-Hyundai_Ioniq_5.jpg", "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f6/Hyundai_Ioniq_5_Leonberg_2022_1X7A0510.jpg/960px-Hyundai_Ioniq_5_Leonberg_2022_1X7A0510.jpg", "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5a/Volkswagen_ID._Buzz_Cargo_1X7A7460.jpg/960px-Volkswagen_ID._Buzz_Cargo_1X7A7460.jpg"],
-          baiViet: [
-            "## Europe did the heavy lifting. Global sales of electric and plug-in hybrid vehicles reached 2.26 million in November, the best month of 2026 so far, according to Benchmark Mineral Intelligence, which published the figures on 10 December. The total was up 11% on a year earlier and 8% on October, taking sales for the first 11 months of the year to 19.9 million — up 5% on the same period in 2025 and on course to pass 20 million in the first days of December. Europe was the engine: the region sold 550,000 EVs in November, up 34% year on year and its second-strongest month of the year after September's record. France stood out, with EV sales up 81% to almost 87,000 units and battery-electric registrations more than doubling, while Germany recorded its best month of the year at more than 132,000 EVs, up 51%, with pure electrics up 79%.",
-            "## China cooled, but exports soared. China remained the world's biggest EV market, but its 1.28 million November sales were down 6% on a year earlier, even though they were the highest monthly total of 2026 and up 11% on October. The split inside the Chinese market widened: battery-electric sales rose 6% while plug-in hybrid sales fell 27%. With domestic demand weak, Chinese makers leaned on exports instead — 550,000 new-energy passenger vehicles shipped abroad in November, up 93.5% on a year earlier. Outside China, Europe and North America, sales surged 87% to 300,000, helped by strong growth in India, Japan, Thailand and Australia. Two policy headwinds now loom over the trade: the EU's provisional quota on hybrid imports from China took effect on 1 December, capping imports at 191,780 vehicles until June 2027, and China plans to cut its VAT export rebate for new-energy vehicles from 13% to 9% on 1 April 2027.",
-            "## A record year, with an asterisk. The November numbers confirm that 2026 will be another record year for EV sales — but the growth is no longer evenly spread. Europe's 32% year-to-date gain and the rest of the world's 93% surge are doing the work that China's market, down 12% over the first 11 months, no longer does. The industry's centre of gravity is shifting from outright volume in China to a more contested map: European buyers drawn by cheaper models, social leasing schemes and high fuel prices, and Chinese brands hunting growth abroad as home demand softens. December's figures, due in January, will show whether the 20-million mark was crossed — and whether Europe's year-end push, like Britain's record November, was built on discounts that cannot last."
-          ],
-          nguon: [
-            { ten: "Electrek", link: "https://electrek.co/2026/12/09/global-ev-sales-hit-a-2026-high-as-plug-in-hybrids-stumble/" },
-            { ten: "e-v.news", link: "https://e-v.news/2026/12/global-ev-sales-november-2026/" },
-            { ten: "Fleet News", link: "https://www.fleetnews.co.uk/news/france-doubles-ev-uptake-as-global-sales-reach-22-million-in-november" }
-          ],
-          gio: "Afternoon, Dec 13"
-        },
 
 
 
@@ -80,6 +79,21 @@ window.TIN_TUC = {
       id: "cong-nghe-mau-moi",
       ten: "🔋 Technology & New Models",
       tin: [
+        {
+          tieuDe: "Stellantis Will Build Only About 51,000 Fiat 500s This Year — Half the Plan, Even With a Hybrid Added",
+          anh: ["https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e8/2026_Fiat_500e_Pop_in_Tuxedo_Black%2C_front_left%2C_2026-07-31.jpg/960px-2026_Fiat_500e_Pop_in_Tuxedo_Black%2C_front_left%2C_2026-07-31.jpg", "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/15/2026_Fiat_500e_Pop_in_Tuxedo_Black%2C_rear_left%2C_2026-07-31.jpg/960px-2026_Fiat_500e_Pop_in_Tuxedo_Black%2C_rear_left%2C_2026-07-31.jpg", "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e2/Fiat-new-500-front.jpg/960px-Fiat-new-500-front.jpg", "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/75/Fiat-new-500-back.jpg/960px-Fiat-new-500-back.jpg", "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2d/Fiat_500_badge.jpg/960px-Fiat_500_badge.jpg"],
+          baiViet: [
+            "## Half the forecast. Stellantis is set to produce just over 51,000 Fiat 500s this year, about half what it initially expected for the slow-selling city car, Italy's FIM Cisl union said on Monday. The 2026 production forecast had been set at over 100,000 when a hybrid version of the Fiat 500 was launched late last year to sit alongside the electric one — a bet that adding a petrol-hybrid option would revive volumes. Instead, the Franco-Italian automaker has repeatedly halted the Mirafiori plant's lines in Turin during 2026, especially in the second half of the year, citing both weak demand and parts shortages.",
+            "## A plant winding down for the year. Stellantis has extended a temporary furlough scheme for Mirafiori workers until December 31, and production will only resume after January 6, the union said. The automaker last week terminated temporary contracts for 330 Mirafiori workers and said the plant would operate on a single shift from next month. Unions dispute the parts-shortage explanation and point back to slow sales, arguing that even staffing one shift will be difficult without the temporary workers and that the plant's volume targets for 2027 now look remote.",
+            "## What it says about small EVs. The Fiat 500 story is a warning about the economics of small electric cars in Europe: the electric 500e never reached the volumes its maker hoped for, and adding a hybrid sibling did not fix the underlying problem of a premium-priced city car in a market where buyers increasingly choose larger, cheaper-to-run alternatives. For Stellantis, the question for 2027 is whether a single-shift Mirafiori can build the 500 profitably at roughly 50,000 units a year — or whether the nameplate needs a cheaper platform, a lower price, or both."
+          ],
+          nguon: [
+            { ten: "Reuters", link: "https://www.reuters.com/business/autos-transportation/stellantis-make-only-51000-fiat-500s-this-year-union-says-2026-12-14/" },
+            { ten: "Euronext (Reuters)", link: "https://live.euronext.com/en/financial-news/stellantis-make-only-51000-fiat-500s-year-union-says" },
+            { ten: "ETAuto", link: "https://auto.economictimes.indiatimes.com/news/passenger-vehicle/stellantis-to-make-only-51000-fiat-500s-this-year-says-union/136729082" }
+          ],
+          gio: "Morning, Dec 15"
+        },
         {
           tieuDe: "BMW's Gen6 Cylindrical Cells Deliver 765 Wh/L — and a 468-Mile EPA Rating for the 2027 i3",
           anh: ["https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ed/BMW_iX3%2C_IAA_Summit_2025%2C_Munich_%2820250908-P1049823%29.jpg/960px-BMW_iX3%2C_IAA_Summit_2025%2C_Munich_%2820250908-P1049823%29.jpg", "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f2/BMW_iX3_50%2C_IAA_Summit_2025%2C_Munich_%28P1049826%29.jpg/960px-BMW_iX3_50%2C_IAA_Summit_2025%2C_Munich_%28P1049826%29.jpg", "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c8/BMW_iX3%2C_IAA_Summit_2025%2C_Munich_%2820250908-P1049824-2%29.jpg/960px-BMW_iX3%2C_IAA_Summit_2025%2C_Munich_%2820250908-P1049824-2%29.jpg", "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bd/BMW_iX3_50%2C_IAA_Summit_2025%2C_Munich_%2820250908-P1049825%29.jpg/960px-BMW_iX3_50%2C_IAA_Summit_2025%2C_Munich_%2820250908-P1049825%29.jpg", "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/52/BMW_i7_xDrive60_1X7A6834.jpg/960px-BMW_i7_xDrive60_1X7A6834.jpg"],
@@ -94,21 +108,6 @@ window.TIN_TUC = {
             { ten: "Hi-Tech.ua", link: "https://hi-tech.ua/en/bmw-gen6-battery-tech-unlocks-700-km-range-and-ultra-fast-charging/" }
           ],
           gio: "Afternoon, Dec 14"
-        },
-        {
-          tieuDe: "Electric Mercedes-AMG C 53 Unveiled: 671 hp, a Simulated Straight-Six Soundtrack and 414 Miles of Range",
-          anh: ["https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4c/Mercedes-AMG_EQE_43_%28V295%29_1X7A5782.jpg/960px-Mercedes-AMG_EQE_43_%28V295%29_1X7A5782.jpg", "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a2/Mercedes-AMG_EQE_43_%28V295%29_1X7A6059.jpg/960px-Mercedes-AMG_EQE_43_%28V295%29_1X7A6059.jpg", "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f8/Mercedes-AMG_EQE_53_%28V295%29_1X7A7355.jpg/960px-Mercedes-AMG_EQE_53_%28V295%29_1X7A7355.jpg", "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/75/Mercedes-AMG_EQE%2C_IAA_Open_Space_2023%2C_Munich_%28P1120184%29.jpg/960px-Mercedes-AMG_EQE%2C_IAA_Open_Space_2023%2C_Munich_%28P1120184%29.jpg", "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9d/Mercedes-Benz_Electric_CLA_001.jpg/960px-Mercedes-Benz_Electric_CLA_001.jpg"],
-          baiViet: [
-            "## The C-Class AMG goes electric — with a recording of the old engine. Mercedes-AMG has unveiled the C 53 4MATIC Electric, the first AMG version of the new electric C-Class, revealed on 8–9 December. Two permanently excited synchronous motors, one on each axle, deliver up to 671 hp and 797 lb-ft of torque, enough for 0–60 mph in 3.1 seconds (0–62 mph in 3.2) and a top speed of 155 mph with the optional AMG Dynamic Plus package, or about 142–143 mph as standard. That peak matches the discontinued plug-in hybrid C 63 flagship — but it is a boost figure: continuous output is a more modest 415–421 hp, as Autocar, Auto Express and evo all noted.",
-            "## Range and charging survive the performance. The C 53 keeps the regular electric C-Class's 94 kWh usable battery and 800-volt system, with a two-speed gearbox at the rear and a disconnect unit that decouples the front motor under light load. WLTP range is up to 666 km (414 miles), down from 473 miles in the C 400 thanks to the extra power and stickier tyres, and DC charging peaks at 330 kW: 10–80% in about 22 minutes, or up to 285 km of range added in 10 minutes. Air suspension with adaptive dampers can drop the ride height by 10 mm in sportier modes or above 75 mph and raise it 20 mm for rough surfaces.",
-            "## Theatre is part of the specification. In its AMGFORCE Sport+ mode the car simulates gear changes and plays an AMG six-cylinder soundtrack — Mercedes recorded a real straight-six with 16 microphones across more than 100 measurements, because there is no engine under the bonnet to make the noise. German pricing starts at €81,991 including VAT, roughly a 20% premium over the C 400 and pointing to around £68,000–£70,000 in the UK; US dealerships receive the car, as a 2028 model, in the second half of 2027, with no US price announced yet. The C 53 is the new entry point to the electric AMG line-up, sitting below the dedicated AMG.EA cars — and a test of whether AMG buyers will accept simulated gears and a recorded soundtrack in exchange for 414 miles of range."
-          ],
-          nguon: [
-            { ten: "Electrek", link: "https://electrek.co/2026/12/09/mercedes-amg-c-53-electric-671-hp-414-mile-range/" },
-            { ten: "Autocar", link: "https://www.autocar.co.uk/car-news/new-cars/new-mercedes-amg-c53-brings-671bhp-and-simulated-straight-six" },
-            { ten: "Auto Express", link: "https://www.autoexpress.co.uk/mercedes/c-class-electric/371105/new-mercedes-amg-c-53-revealed-more-power-outgoing-c-63" }
-          ],
-          gio: "Morning, Dec 14"
         },
 
 
