@@ -17,12 +17,45 @@
 // turns those lines into H2 subheadings. Articles missing anh still
 // render (placeholder cover), but new articles must not omit it.
 window.TIN_TUC = {
-  capNhat: "Friday, December 18, 2026 — morning edition",
+  capNhat: "Friday, December 18, 2026 — evening edition",
   nhom: [
     {
       id: "thi-truong-chinh-sach",
       ten: "📊 Vehicle Market & Policy",
       tin: [
+        {
+          tieuDe: "UK Car Production Falls 16.1% in November to Its Weakest November Since 1952, Even as Electrified Models Reach 46.9% of Output",
+          anh: [
+            "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b5/NMUK.JPG/960px-NMUK.JPG",
+            "https://upload.wikimedia.org/wikipedia/commons/7/78/Nissan_Motor_Works_from_the_Air_-_geograph.org.uk_-_486110.jpg",
+            "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/00/Mini_Factory_Museum_-_geograph.org.uk_-_7925424.jpg/960px-Mini_Factory_Museum_-_geograph.org.uk_-_7925424.jpg",
+            "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/30/Electric_car_charging_in_Westminster_April_2008.jpg/960px-Electric_car_charging_in_Westminster_April_2008.jpg",
+            "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e6/Electric_car_charging_points%2C_St_Aubyn%27s_Road%2C_Crystal_Palace%2C_southeast_London_-_geograph.org.uk_-_6656272.jpg/960px-Electric_car_charging_points%2C_St_Aubyn%27s_Road%2C_Crystal_Palace%2C_southeast_London_-_geograph.org.uk_-_6656272.jpg"
+          ],
+          baiViet: [
+            "## Three months of growth end abruptly",
+            "British vehicle production fell 16.1% year on year in November, ending three consecutive months of growth, as a shutdown at a major UK plant and falling exports weighed on output, Reuters reported from Society of Motor Manufacturers and Traders (SMMT) data released on Friday. Total production dropped to 55,369 cars and commercial vehicles. Car output alone fell 17.4% to 52,176 units — its lowest November level since 1952 — after supply-chain shortages forced a temporary shutdown at a major plant, while production for the UK market plunged 33.5% and export output fell 12.6%, according to the SMMT and Motor Trader.",
+            "## A higher electrified share of a smaller pie",
+            "Electrified vehicles — battery-electric, plug-in hybrid and hybrid models combined — accounted for 46.9% of total car production, the highest share since September 2025, even though their own output fell 4.1% in the month, the SMMT said. The ratio rose because conventional production declined more steeply, a pattern that flatters the transition headline while factories build fewer cars overall. Across the first eleven months of 2026, UK plants produced 684,047 cars and commercial vehicles, down 3.6% year on year.",
+            "## Policy pressure into 2027",
+            "The SMMT warned that a forecast return to growth in 2027, as new models enter production, is at risk from a perfect storm of domestic and trade pressures. The industry body reiterated that manufacturers need substantive reform of the Zero Emission Vehicle mandate from 2027 and urgent action to protect tariff-free trade with the EU, as tougher EU rules of origin take effect from January. For buyers, the message is mixed: electrified choice from British lines keeps widening as a share of output, but the overall industrial base building those cars is shrinking."
+          ],
+          nguon: [
+            {
+              ten: "Reuters",
+              link: "https://www.reuters.com/world/uk/uk-auto-production-ends-three-month-growth-run-shipments-fall-smmt-data-shows-2026-12-18/"
+            },
+            {
+              ten: "SMMT",
+              link: "https://www.smmt.co.uk/vehicle-production-falls-in-november-as-perfect-storm-looms-for-industry/"
+            },
+            {
+              ten: "Motor Trader",
+              link: "https://www.motortrader.com/motor-trader-news/automotive-news/uk-vehicle-production-falls-in-november-amid-industry-challenges-18-12-2026"
+            }
+          ],
+          gio: "Evening, Dec 18"
+        },
         {
           tieuDe: "US Congress Votes 405–7 to Ban Chinese Cars Until at Least 2042: The Connected Vehicle Security Act Heads to Trump",
           anh: [
@@ -88,39 +121,6 @@ window.TIN_TUC = {
             }
           ],
           gio: "Afternoon, Dec 17"
-        },
-        {
-          tieuDe: "EU 'Made in Europe' Fight Turns Against Japan and South Korea: Ireland's Compromise Drops Asian Parts to Break the Deadlock",
-          anh: [
-            "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2c/European_Parliament_Strasbourg_Hemicycle_-_Diliff.jpg/960px-European_Parliament_Strasbourg_Hemicycle_-_Diliff.jpg",
-            "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cb/Berlaymont_building_2024.jpg/960px-Berlaymont_building_2024.jpg",
-            "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/79/Nissan_Leaf_charging_Assembly_Square_July_2025.jpg/960px-Nissan_Leaf_charging_Assembly_Square_July_2025.jpg",
-            "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e5/Bremerhaven%2C_%C3%9Cberseehafen%2C_Kaiserhafen_--_2024_--_2256.jpg/960px-Bremerhaven%2C_%C3%9Cberseehafen%2C_Kaiserhafen_--_2024_--_2256.jpg",
-            "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a9/Nissan_Leaf_at_a_Chargefox_charging_station_in_Kings_Meadows%2C_Tasmania.jpg/960px-Nissan_Leaf_at_a_Chargefox_charging_station_in_Kings_Meadows%2C_Tasmania.jpg"
-          ],
-          baiViet: [
-            "## Ireland rewrites the eligibility map",
-            "Ireland, which holds the EU rotating presidency, on Wednesday circulated a revised \"Made in Europe\" proposal that drops Japan and South Korea from the list of countries whose components can count toward local-content eligibility, ahead of a planned Thursday vote by EU governments. The sixth draft of the Industrial Accelerator Act sets local-content requirements for products to qualify for public procurement and subsidies, covering aluminium, cement, steel and clean technologies including wind turbines, electrolysers and electric vehicles. Under the text seen by Reuters, EVs made in Britain or the EFTA countries — Iceland, Liechtenstein, Norway and Switzerland — would still qualify, but Japanese and Korean components have been removed, a concession to France, which has consistently opposed extending eligibility to non-European countries.",
-            "## Parliament had opened the door to Asia",
-            "The move puts member states on a collision course with the European Parliament. Only on Monday, three Parliament committees voted 106 to 54, with 15 abstentions, for a negotiating text that counts UK-built EVs and non-battery components from Japan and South Korea as \"Made in Europe\", while raising the European-made share of non-battery parts in publicly backed EVs to 75%, up from the Commission proposed 70%. The committees also tightened foreign-investment screening in strategic sectors to deals from €70 million, and €30 million for hydrogen, and would bar subsidised firms from relocating production outside the bloc for five years. Japan and South Korea had lobbied hard for coverage, arguing their carmakers supply chains are deeply woven into European plants.",
-            "## Emissions compromise rides along",
-            "Dublin is trying to break a wider deadlock over how fast the car industry must cut emissions and whether public money should support foreign-made EVs. The same package expands eligible renewable fuels to include biofuels and would let automakers count vehicles running exclusively on eligible fuels as zero-emission, helping them meet targets such as the 90% cut by 2035 — a demand pressed by countries including Italy and Poland. Whatever governments agree on Thursday becomes their position for negotiations with Parliament, so the final map of who counts as \"European\" for EV subsidies is still very much contested."
-          ],
-          nguon: [
-            {
-              ten: "Reuters",
-              link: "https://www.reuters.com/sustainability/climate-energy/eu-countries-vote-made-europe-proposal-dropping-japan-south-korea-2026-12-16/"
-            },
-            {
-              ten: "electrive",
-              link: "https://www.electrive.com/2026/12/15/eu-parliament-committees-refine-made-in-europe-rules/"
-            },
-            {
-              ten: "Channel News Asia (Reuters)",
-              link: "https://www.channelnewsasia.com/business/eu-lawmakers-back-including-british-evs-asian-auto-parts-made-in-europe-6715916"
-            }
-          ],
-          gio: "Morning, Dec 17"
         }
       ]
     },
@@ -128,6 +128,39 @@ window.TIN_TUC = {
       id: "cong-nghe-mau-moi",
       ten: "🔋 Technology & New Models",
       tin: [
+        {
+          tieuDe: "Horse Powertrain F20: One Bolt-In Unit That Turns a Native EV Platform Into a Hybrid, Plug-In Hybrid or Range-Extender From 2028",
+          anh: [
+            "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6f/Renault_Arkana_Hybrid_2021.jpg/960px-Renault_Arkana_Hybrid_2021.jpg",
+            "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a4/Geely_Geometry_A.jpg/960px-Geely_Geometry_A.jpg",
+            "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b5/Geely_Emgrand_GSe_is_charging_electric_cars_in_Kyiv%2C_Ukraine.jpg/960px-Geely_Emgrand_GSe_is_charging_electric_cars_in_Kyiv%2C_Ukraine.jpg",
+            "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ea/2026_Prius_Plug-in_Hybrid_plugged_into_a_charging_station.jpg/960px-2026_Prius_Plug-in_Hybrid_plugged_into_a_charging_station.jpg",
+            "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0c/Toyota_Prius_%28XW35%29_Plug-in_Hybrid_charging_in_Finland.jpg/960px-Toyota_Prius_%28XW35%29_Plug-in_Hybrid_charging_in_Finland.jpg"
+          ],
+          baiViet: [
+            "## Replace the front motor, keep the platform",
+            "Horse Powertrain, the Renault–Geely powertrain joint venture, has revealed the HORSE F20, an all-in-one hybrid drive unit designed to replace the front electric drive unit of a battery-electric vehicle so the same architecture can also be sold as a hybrid, plug-in hybrid or range-extended EV, InsideEVs and Automotive Manufacturing Solutions reported. The pitch is aimed at carmakers whose dedicated EV programmes are struggling: instead of cancelling them, the platform gains a petrol-assisted variant with minimal structural change, while still leaving room for a high-voltage battery.",
+            "## What is inside the unit",
+            "The transverse F20 combines a 2.0-litre four-cylinder engine, a P1 motor-generator on the crankshaft, a dedicated hybrid transmission with either one or four speeds, and a P3 traction motor on the transmission output with parking lock and clutch disconnect, plus an 800-volt power-electronics package bundling inverter, DC-to-DC converter and control unit, according to Horse Powertrain. Provisional specifications list combined output of 185 kW and 400 Nm, with the P1 motor at 165 kW peak and the P3 at 230 kW. A second layout swaps the pair for a single P2 motor between engine and transmission.",
+            "## Production in Sweden from 2028",
+            "Final F20 assemblies are planned to start at Horse Powertrain’s Skövde plant in Sweden in 2028, the company said, with the unit developed jointly by its Aurobay Technologies and Horse Technologies divisions as an evolution of the smaller F15 concept shown during 2025. No customer or pricing has been announced. For fuel-conscious buyers, the significance is strategic: if one platform can serve every powertrain, manufacturers can keep hybrid and range-extender versions alive alongside EVs wherever charging, price or driving patterns still favour a fuel tank."
+          ],
+          nguon: [
+            {
+              ten: "InsideEVs",
+              link: "https://insideevs.com/news/819176/all-in-one-powertrain-turns-evs-to-hybrid-horse-f20"
+            },
+            {
+              ten: "Horse Powertrain",
+              link: "https://news.cision.com/horse-powertrain/r/horse-powertrain-reveals-horse-f20-hybrid-drive-unit,c4438165"
+            },
+            {
+              ten: "Automotive Manufacturing Solutions",
+              link: "https://www.automotivemanufacturingsolutions.com/powertrain/horses-f20-turns-electric-platforms-into-hybrid-ones/2784808"
+            }
+          ],
+          gio: "Evening, Dec 18"
+        },
         {
           tieuDe: "Scout Motors Will Build a Rugged Audi SUV in South Carolina: $800 Million Expansion, First US-Built Audi, Production Around 2030",
           anh: [
@@ -160,39 +193,6 @@ window.TIN_TUC = {
             }
           ],
           gio: "Morning, Dec 18"
-        },
-        {
-          tieuDe: "Kim Long and BYD Open $130 Million Battery Plant in Hue: 3 GWh of Blade Packs for Buses and Trucks, Passenger Cars Next",
-          anh: [
-            "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/77/Futa_City_Bus_-_Route_16_-_Kim_Long_B60EV.jpg/960px-Futa_City_Bus_-_Route_16_-_Kim_Long_B60EV.jpg",
-            "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e3/TransJakarta_BYD_K9_Electric_Bus_%28MYS-22339%29.jpg/960px-TransJakarta_BYD_K9_Electric_Bus_%28MYS-22339%29.jpg",
-            "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/78/BYD_Atto_3_1X7A6495.jpg/960px-BYD_Atto_3_1X7A6495.jpg",
-            "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ea/Lithium-Ion_Battery_for_BMW_i3_-_Battery_Pack.JPG/960px-Lithium-Ion_Battery_for_BMW_i3_-_Battery_Pack.JPG",
-            "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/88/Hue_Vietnam_Perfume-River-01.jpg/960px-Hue_Vietnam_Perfume-River-01.jpg"
-          ],
-          baiViet: [
-            "## Eleven months from pact to production",
-            "Vietnamese automaker Kim Long Motor and China's BYD jointly opened a $130 million electric-vehicle battery plant in Hue City, central Vietnam, on Thursday, Reuters reported, citing a Vietnamese government statement. Phase one brings 3 gigawatt-hours of annual capacity on 4.4 hectares, producing battery packs for electric buses, trucks and vans. The two companies signed their cooperation pact in January, and TechNode Global reported the plant began operating 11 months after construction started — a fast build that puts BYD lithium iron phosphate Blade battery technology into local production rather than imported packs.",
-            "## Blade technology, Vietnamese assembly",
-            "Production follows BYD Battery standards from module and pack assembly through testing, with digital production, warehouse and quality systems and cleanrooms at key stages, according to TechNode Global. The company claims the cell-to-pack design adds 5–10% driving range, operates from −35°C to 65°C, fully charges in 18 minutes and rates cells for up to 12,000 cycles — figures attributed to the company rather than independently verified. First packs serve Kim Long-branded vehicles, and the firm says BYD batteries now power its whole pure-electric range, sold in Vietnam and exported to markets including Thailand, the Philippines, Costa Rica and Myanmar. Phase two expands the site to 10 hectares, doubles capacity to 6 GWh and adds passenger-vehicle battery lines.",
-            "## Localisation is the strategic prize",
-            "Kim Long general director Dao Viet Anh aims to raise the localisation rate of its vehicles to 90%, TechNode Global reported; electrive noted in November that 60% localisation had been achieved, with motors, batteries and chips the priorities. The Hue plant was already supplying packs for the Kimlong99 EV-G34 electric sleeper bus — 34 berths, a 357 kWh battery and roughly 400 km quoted range — of which 100 units were handed to Futa Bus Lines for intercity routes, alongside an earlier order of 700 electric city buses for Ho Chi Minh City and Da Nang. For BYD, the venture plants its battery technology inside Southeast Asia's commercial-vehicle supply chain; for Vietnam, it is a step from assembling electric buses toward making their most valuable component at home."
-          ],
-          nguon: [
-            {
-              ten: "Reuters",
-              link: "https://www.reuters.com/markets/emerging/kim-long-byd-open-130-million-ev-battery-plant-vietnam-2026-12-17/"
-            },
-            {
-              ten: "TechNode Global",
-              link: "https://technode.global/2026/12/17/vietnams-kim-long-motor-opens-130m-battery-factory-with-byd-technology/"
-            },
-            {
-              ten: "electrive",
-              link: "https://www.electrive.com/2026/11/26/kim-long-motor-delivers-100-electric-sleeper-buses-in-vietnam/"
-            }
-          ],
-          gio: "Afternoon, Dec 17"
         }
       ]
     }
