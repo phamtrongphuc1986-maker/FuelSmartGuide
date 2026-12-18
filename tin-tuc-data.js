@@ -17,12 +17,45 @@
 // turns those lines into H2 subheadings. Articles missing anh still
 // render (placeholder cover), but new articles must not omit it.
 window.TIN_TUC = {
-  capNhat: "Thursday, December 17, 2026 — afternoon edition",
+  capNhat: "Friday, December 18, 2026 — morning edition",
   nhom: [
     {
       id: "thi-truong-chinh-sach",
       ten: "📊 Vehicle Market & Policy",
       tin: [
+        {
+          tieuDe: "US Congress Votes 405–7 to Ban Chinese Cars Until at Least 2042: The Connected Vehicle Security Act Heads to Trump",
+          anh: [
+            "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1f/BYD_Seal_U_IAA_2023_1X7A0045.jpg/960px-BYD_Seal_U_IAA_2023_1X7A0045.jpg",
+            "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4f/US_Capitol_west_side.JPG/960px-US_Capitol_west_side.JPG",
+            "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3d/BYD_Han_EV_IAA_2023_1X7A0646.jpg/960px-BYD_Han_EV_IAA_2023_1X7A0646.jpg",
+            "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ab/Car_carrier_vessel_LIBERTY_PEACE%2C_sailing_in_the_Puget_Sound_%2820240219%29.jpg/960px-Car_carrier_vessel_LIBERTY_PEACE%2C_sailing_in_the_Puget_Sound_%2820240219%29.jpg",
+            "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0d/BYD_Seal%2C_IAA_Open_Space_2023%2C_Munich_%28P1120203%29.jpg/960px-BYD_Seal%2C_IAA_Open_Space_2023%2C_Munich_%28P1120203%29.jpg"
+          ],
+          baiViet: [
+            "## A 405–7 vote that locks the door for a generation",
+            "The US House of Representatives voted 405–7 on Thursday to give final approval to the Connected Vehicle Security Act of 2026, sending to President Donald Trump legislation that would ban Chinese cars from the American market until at least 2042, Al Jazeera reported from Reuters. The Senate had approved the bill unanimously the night before. The ban also covers vehicles from Russia, Iran and North Korea, extends to Chinese heavy-duty trucks and buses by 2032, and lets the Commerce Department prolong the prohibition indefinitely on national-security grounds — effectively keeping Chinese brands out of the world's most profitable car market for at least a generation.",
+            "## The Mercedes-Benz carve-out that unlocked passage",
+            "The final text writes existing connected-vehicle restrictions into law: from 1 January 2027, vehicles designed or made in the covered countries, or by companies with significant ownership from them, could not be sold in the United States, and the same logic applies to the software and hardware that transmit vehicle data, according to the Detroit Free Press. Passage hinged on a Senate tweak raising the Chinese-ownership trigger for automakers to 25% from 2027, falling to 20% in 2030 — a change that keeps Mercedes-Benz, roughly 20% owned by China's BAIC and Geely, outside the ban. Violators face minimum fines of $1.5 million or five times the transaction value per vehicle.",
+            "## Cheap EVs stay out while US prices stay high",
+            "Critics argue the law blocks low-cost, high-quality electric vehicles just as US makers abandon EV models, while supporters frame it as protecting jobs and preventing connected cars from collecting geospatial and operational data for foreign adversaries. The timing matters for buyers: the average advertised new-car price in the US reached $52,144 in November, USA Today reported from Catalyst IQ data. Trump has not publicly said he will sign — he has previously suggested openness to Chinese cars built in America — but lawmakers expect a signature, with one sponsor hoping for a White House ceremony on Monday 21 December."
+          ],
+          nguon: [
+            {
+              ten: "Al Jazeera (Reuters)",
+              link: "https://www.aljazeera.com/amp/economy/2026/12/17/us-house-votes-to-approve-chinese-car-ban-sends-to-trump"
+            },
+            {
+              ten: "Detroit Free Press",
+              link: "https://www.freep.com/story/news/politics/2026/12/17/congress-passes-bill-banning-chinese-cars-linked-software/93278629007/"
+            },
+            {
+              ten: "USA Today",
+              link: "https://www.usatoday.com/story/cars/news/2026/12/17/congress-chinese-car-ban-trump-2042/93278902007/"
+            }
+          ],
+          gio: "Morning, Dec 18"
+        },
         {
           tieuDe: "Battery EVs Take a Third of Europe's New-Car Market: 34.4% Share in November as Germany and France Surge",
           anh: [
@@ -88,36 +121,6 @@ window.TIN_TUC = {
             }
           ],
           gio: "Morning, Dec 17"
-        },
-        {
-          tieuDe: "Chinese Pickups Storm Australia's Beloved Ute Segment: BYD Shark 6 Tops 35,000 Sales as Chery and Great Wall Move In",
-          anh: [
-            "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5d/2025_BYD_Shark_6_DMO_front_view_01.png/960px-2025_BYD_Shark_6_DMO_front_view_01.png",
-            "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/11/2025_BYD_Shark_6_DMO_rear_view.png/960px-2025_BYD_Shark_6_DMO_rear_view.png",
-            "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/28/Ford_Ranger_%28T6%2C_P703%29_Wildtrak_IMG_7320.jpg/960px-Ford_Ranger_%28T6%2C_P703%29_Wildtrak_IMG_7320.jpg",
-            "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3f/Ford_Ranger_Raptor_%28P703%29_1X7A6774.jpg/960px-Ford_Ranger_Raptor_%28P703%29_1X7A6774.jpg",
-            "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7a/2025_BYD_Shark_6_with_optional_accessories.png/960px-2025_BYD_Shark_6_with_optional_accessories.png"
-          ],
-          baiViet: [
-            "## A fifth of the market is up for grabs. Pickup trucks — 'utes' to Australians — account for around 20% of new-car sales in a market with more than 60 brands on offer, and Chinese automakers BYD, Chery and Great Wall Motor are now pushing hard into a segment long dominated by the Ford Ranger and Toyota HiLux. Reuters reports that fast-moving BYD has sold more than 35,000 Shark 6 plug-in hybrid trucks in Australia since last year and has become the second-ranked brand by sales overall, behind only Toyota.",
-            "## Towing capacity was the first fix. The initial Shark 6 could tow just 2.5 metric tons, short of the 3.5 tons Australian ute buyers expect; BYD now offers three versions, including one rated for the full 3.5 tons, at prices around A$57,800 with equipment such as leather seats that rivals rarely include at that level. Chery, which re-entered Australia in 2023 after an aborted attempt a decade earlier, plans to start deliveries of its diesel plug-in hybrid Stockman ute in February, a model developed after chairman Yin Tongyue asked the local team what it needed and sent engineers from China for a crash course in ute usage; the Stockman will also be sold in China and South Africa.",
-            "## Australia as the proving ground. Great Wall Motor has hired veteran local engineer Rob Trubiani to tune vehicles for Australian conditions, put a 3.0-litre diesel through thousands of kilometres of testing, and aims to launch about 15 new models next year. Zeekr International chief Mars Chen calls Australia a strategic market the company has to get right, expecting it to become a top-three market for the brand. For buyers, the lesson travels well beyond Australia: a credible pickup now needs genuine 3.5-ton towing, local chassis tuning and hybrid running-cost savings — exactly the formula Chinese brands are using to crack pickup markets from Latin America to South Africa."
-          ],
-          nguon: [
-            {
-              ten: "Reuters",
-              link: "https://www.reuters.com/business/autos-transportation/china-chases-aussie-utes-2026-12-16/"
-            },
-            {
-              ten: "SRN News (Reuters)",
-              link: "https://srnnews.com/chinese-brands-take-aim-at-australias-beloved-ute-trucks/"
-            },
-            {
-              ten: "Sowetan",
-              link: "https://www.sowetan.co.za/motoring/2026-12-11-chinese-carmakers-take-aim-at-australias-beloved-ute-pickups/"
-            }
-          ],
-          gio: "Afternoon, Dec 16"
         }
       ]
     },
@@ -125,6 +128,39 @@ window.TIN_TUC = {
       id: "cong-nghe-mau-moi",
       ten: "🔋 Technology & New Models",
       tin: [
+        {
+          tieuDe: "Scout Motors Will Build a Rugged Audi SUV in South Carolina: $800 Million Expansion, First US-Built Audi, Production Around 2030",
+          anh: [
+            "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b0/Audi_e-tron_55_quattro_IAA_2019_JM_0496.jpg/960px-Audi_e-tron_55_quattro_IAA_2019_JM_0496.jpg",
+            "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e9/Wolfsburg_-_Volkswagen_Assembly_Line.jpg/960px-Wolfsburg_-_Volkswagen_Assembly_Line.jpg",
+            "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/be/Audi%2C_Paris_Motor_Show_2018%2C_Paris_%281Y7A1756%29.jpg/960px-Audi%2C_Paris_Motor_Show_2018%2C_Paris_%281Y7A1756%29.jpg",
+            "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0c/Wolfsburg_-_Inside_the_Volkswagen_Plant.jpg/960px-Wolfsburg_-_Inside_the_Volkswagen_Plant.jpg",
+            "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9f/Audi%2C_Paris_Motor_Show_2018%2C_Paris_%281Y7A1763%29.jpg/960px-Audi%2C_Paris_Motor_Show_2018%2C_Paris_%281Y7A1763%29.jpg"
+          ],
+          baiViet: [
+            "## Scout becomes a contract manufacturer for Audi",
+            "Volkswagen's Scout Motors unit will invest $800 million to expand its Blythewood, South Carolina plant so it can build a new Audi vehicle there, the companies announced on Thursday, Reuters reported. The rugged SUV, designed specifically for North American customers on Scout's body-on-frame platform, will be the first Audi ever manufactured in the United States, with production scheduled around the turn of the decade and volumes of roughly 20,000 to 25,000 vehicles a year. The expansion adds one million square feet to the site and up to 800 jobs.",
+            "## A $2.8 billion site and a second US Audi plant",
+            "The Audi project builds on Scout's existing commitment of more than $2 billion and 4,000 jobs at the 1,100-acre Production Center, taking planned investment past $2.8 billion and headcount toward 4,800, according to TechCrunch and InsideEVs. It is separate from Audi's $4 billion Georgia factory, approved by Volkswagen this week with capacity around 200,000 vehicles a year — together the two plants mark a decisive localisation push by the German group as tariffs and politics reward building cars where they are sold.",
+            "## Scout's own trucks still come first",
+            "Scout, reviving the historic International Harvester off-road brand as an electrified marque, began building early validation prototypes this year and says customer deliveries of its Traveler SUV and Terra pickup begin in 2028, after earlier delays linked to technical challenges. The brand launched as fully electric in 2022 before adding extended-range versions with gasoline generators in 2024 as US EV growth cooled. Audi, for its part, pairs Scout's off-road hardware with its own design and technology — a pragmatic shortcut into America's lucrative rugged-SUV segment without developing a dedicated platform."
+          ],
+          nguon: [
+            {
+              ten: "Reuters",
+              link: "https://www.reuters.com/business/autos-transportation/vw-unit-invest-800-million-south-carolina-plant-build-audi-vehicle-2026-12-17/"
+            },
+            {
+              ten: "InsideEVs",
+              link: "https://insideevs.com/news/819255/scout-does-audi-factory-expansion/"
+            },
+            {
+              ten: "TechCrunch",
+              link: "https://techcrunch.com/2026/12/17/vw-spinoff-scout-motors-will-build-an-off-road-audi-for-the-us-market/"
+            }
+          ],
+          gio: "Morning, Dec 18"
+        },
         {
           tieuDe: "Kim Long and BYD Open $130 Million Battery Plant in Hue: 3 GWh of Blade Packs for Buses and Trucks, Passenger Cars Next",
           anh: [
@@ -157,39 +193,6 @@ window.TIN_TUC = {
             }
           ],
           gio: "Afternoon, Dec 17"
-        },
-        {
-          tieuDe: "Foxconn Bets €600 Million on a Polish EV Hub: 120,000 Cars a Year From Jaworzno, First Model in Late 2029",
-          anh: [
-            "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/90/Making_a_Jaguar_car_-_Thinktank_Birmingham_Science_Museum_-_robotic_arms_at_work_%288613701077%29.jpg/960px-Making_a_Jaguar_car_-_Thinktank_Birmingham_Science_Museum_-_robotic_arms_at_work_%288613701077%29.jpg",
-            "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/da/Making_a_Jaguar_car_-_Thinktank_Birmingham_Science_Museum_-_robotic_arms_at_work_%288613698407%29.jpg/960px-Making_a_Jaguar_car_-_Thinktank_Birmingham_Science_Museum_-_robotic_arms_at_work_%288613698407%29.jpg",
-            "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/17/Making_a_Jaguar_car_-_Thinktank_Birmingham_Science_Museum_-_robotic_arms_at_work_%288614802172%29.jpg/960px-Making_a_Jaguar_car_-_Thinktank_Birmingham_Science_Museum_-_robotic_arms_at_work_%288614802172%29.jpg",
-            "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/53/Making_a_Jaguar_car_-_Thinktank_Birmingham_Science_Museum_-_robotic_arms_at_work_%288614810366%29.jpg/960px-Making_a_Jaguar_car_-_Thinktank_Birmingham_Science_Museum_-_robotic_arms_at_work_%288614810366%29.jpg",
-            "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9d/Sunset_in_Upper_Silesia_in_Mys%C5%82owice_in_the_area_of_the_post-industrial_pond_Hubertus_III.jpg/960px-Sunset_in_Upper_Silesia_in_Mys%C5%82owice_in_the_area_of_the_post-industrial_pond_Hubertus_III.jpg"
-          ],
-          baiViet: [
-            "## A state-backed brand gets its factory partner",
-            "ElectroMobility Poland and Taiwan Foxconn on Wednesday signed a joint-venture agreement to build an electric-vehicle production hub in Jaworzno, southern Poland, aimed at growing European demand. EMP, the state-owned EV developer, keeps a 67.4% majority stake while Foxconn takes 32.6%, contributing €600 million through its Lin Yin International Investment subsidiary toward €1.8 billion in combined capital for the venture company, EMP Auto. The project envisions a new local brand for the European market, headquartered and strategically run from Poland — a long-delayed ambition for a country that builds cars for foreign groups but has no marque of its own.",
-            "## Capacity, jobs and a 2029 start",
-            "Construction is due to begin in spring 2027, with the first car rolling off the line in late 2029. Initial capacity is planned at about 120,000 cars a year, potentially rising to 400,000, with local suppliers accounting for at least 70% of the project. The plant is to combine body welding, paint, battery-pack and electric-drive assembly and final vehicle assembly, initially for three electric models. Backed by 4.5 billion zloty from Poland National Recovery and Resilience Plan, the hub is expected to create around 4,500 jobs at the plant and R&D centre and up to 20,000 more across the supply chain, though closing of the transaction, expected in the second quarter of 2027, still needs regulatory approvals.",
-            "## Why it matters beyond Poland",
-            "For Foxconn, the world largest contract electronics manufacturer, Jaworzno is a strategic beachhead for its mobility ambitions inside the EU tariff and local-content wall, just as Brussels tightens \"Made in Europe\" rules for subsidised EVs. For Poland, the deal is one of the biggest boosts to its automotive industry in years — provided the venture is built as a genuine development centre with Polish engineers and suppliers, not a screwdriver assembly plant. The 2029 timeline means the brand will arrive in a far more crowded European EV market than the one EMP first imagined, making Foxconn manufacturing scale and cost discipline the decisive test."
-          ],
-          nguon: [
-            {
-              ten: "Reuters",
-              link: "https://www.reuters.com/business/polands-emp-taiwans-foxconn-sign-ev-production-hub-joint-venture-2026-12-16/"
-            },
-            {
-              ten: "Poland Insight",
-              link: "https://polandinsight.com/emp-foxconn-ev-venture-85470/"
-            },
-            {
-              ten: "DZP",
-              link: "https://www.dzp.pl/en/deals-corner/505-dzp-advises-electromobility-poland-on-the-formation-of-a-joint-venture-with-foxconn"
-            }
-          ],
-          gio: "Morning, Dec 17"
         }
       ]
     }
