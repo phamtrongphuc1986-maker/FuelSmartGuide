@@ -17,12 +17,78 @@
 // turns those lines into H2 subheadings. Articles missing anh still
 // render (placeholder cover), but new articles must not omit it.
 window.TIN_TUC = {
-  capNhat: "Friday, December 18, 2026 — evening edition",
+  capNhat: "Saturday, December 19, 2026 — evening edition",
   nhom: [
     {
       id: "thi-truong-chinh-sach",
       ten: "📊 Vehicle Market & Policy",
       tin: [
+        {
+          tieuDe: "More Than 40% of Stellantis Plants Will Go Dark: 19 of 45 Assembly Sites Idled as Inventories Pile Up on Both Sides of the Atlantic",
+          anh: [
+            "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/35/Peugeot_Sochaux%2C_2013_%2807%29.jpg/960px-Peugeot_Sochaux%2C_2013_%2807%29.jpg",
+            "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6c/Peugeot_Sochaux%2C_2013_%2805%29.jpg/960px-Peugeot_Sochaux%2C_2013_%2805%29.jpg",
+            "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5b/Peugeot_Sochaux%2C_2013_%2801%29.jpg/960px-Peugeot_Sochaux%2C_2013_%2801%29.jpg",
+            "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3d/Peugeot_Sochaux%2C_2013_%2803%29.jpg/960px-Peugeot_Sochaux%2C_2013_%2803%29.jpg",
+            "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c3/Peugeot_Sochaux%2C_2013_%2804%29.jpg/960px-Peugeot_Sochaux%2C_2013_%2804%29.jpg"
+          ],
+          baiViet: [
+            "## Nineteen plants, two continents, one inventory problem",
+            "Stellantis will idle production at 19 of its 45 assembly plants in the first quarter of 2027 — more than 40% of its factory network — as weak demand and unsold inventory force stoppages across Europe and North America, Le Monde tallied on Friday, December 18. The affected sites sit in France, Italy, Spain, the United States, Canada and Mexico. A Stellantis spokesperson described the European moves as proactive measures to adapt production to market demand and reduce stocks, and the group also cited difficulties obtaining parts.",
+            "## France and Italy show how deep the cuts run",
+            "In France, Sochaux — which builds the Peugeot 3008 and 5008 including their electric versions — stops from December 19 to January 10, Mulhouse from December 19 to January 11, the Citroën plant at Rennes has been idle since December 16 until January 18, and Poissy closes for ten days from Christmas Eve; Le Monde puts the four French plants, employing about 8,000 people, at 105 lost production days over three months. In Italy, the Melfi plant assembling the new Jeep Compass and DS N°7 stops from December 21 to February 10, 2027, with about 4,400 employees facing nearly two months of shutdown, while Fiat 500 output at Mirafiori in Turin ran for only one week from the start of October, unions and Bloomberg reporting indicate.",
+            "## North America was already on this path",
+            "Stellantis announced on December 14 that all nine of its North American assembly plants would take downtime in the first quarter, with Windsor in Canada — home of the Chrysler Pacifica and Dodge Charger — idle for eight of the quarter’s thirteen weeks and Toluca in Mexico for six; AutoForecast Solutions estimates the pauses remove about 80,000 vehicles from the schedule, Reuters reported. US dealer inventory reached a 168-day supply, nearly double the industry average of about 90 days, according to Cox Automotive, after US sales fell 9% in October and 19% in November. The financial backdrop is stark: third-quarter 2026 revenue of 37.6 billion euros, up only 1%, with a net loss of 453 million euros and negative industrial free cash flow of about 4 billion euros in the quarter alone."
+          ],
+          nguon: [
+            {
+              ten: "Le Monde tally via The Vitória Post",
+              link: "https://www.thevitoriapost.com/2026/12/more-than-40-of-stellantis-plants-will.html"
+            },
+            {
+              ten: "Reuters (Dec 14–15)",
+              link: "https://krro.com/2026/12/15/stellantis-factory-cuts-put-us-turnaround-efforts-in-focus/"
+            },
+            {
+              ten: "Reuters via MWC Radio",
+              link: "https://cpanel.mwcradio.com/news/articles/2026/dec/14/stellantis-to-cut-production-at-nine-north-american-plants-in-early-2027/1562593/?refer-section=business"
+            }
+          ],
+          gio: "Evening, Dec 19"
+        },
+        {
+          tieuDe: "EU and Britain Set to Delay Post-Brexit EV Tariffs by Two More Years, as Neither Side Has the Battery Supply Chain the Rules Demand",
+          anh: [
+            "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f8/Dover_-_Eastern_Docks_%28Cars_leaving_Sealink_Ferry%29_-_geograph.org.uk_-_6400165.jpg/960px-Dover_-_Eastern_Docks_%28Cars_leaving_Sealink_Ferry%29_-_geograph.org.uk_-_6400165.jpg",
+            "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/38/Channel_Tunnel_car_train.jpg/960px-Channel_Tunnel_car_train.jpg",
+            "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c8/A_train_of_new_cars_heads_towards_the_Channel_Tunnel_-_geograph.org.uk_-_7114740.jpg/960px-A_train_of_new_cars_heads_towards_the_Channel_Tunnel_-_geograph.org.uk_-_7114740.jpg",
+            "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/57/E-Car_Plug_GB20234.2-2015.jpg/960px-E-Car_Plug_GB20234.2-2015.jpg",
+            "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7b/Waiting_to_embark_-_Dover_Eastern_Docks_-_geograph.org.uk_-_5527608.jpg/960px-Waiting_to_embark_-_Dover_Eastern_Docks_-_geograph.org.uk_-_5527608.jpg"
+          ],
+          baiViet: [
+            "## A Monday decision to dodge 10% tariffs",
+            "The European Union and Britain are expected to agree on Monday to a two-year delay to their post-Brexit trade pact on electric vehicles, avoiding 10% tariffs that were due to take effect in January, Reuters reported on Friday citing three people familiar with the matter. Under the original rules of origin, EVs would need 45% EU or UK content, with a 50% to 60% requirement for battery cells and packs, or face import tariffs of 10% on either side of the Channel. EU member states approved the deal on Thursday, and the EU–UK Partnership Council is expected to give final approval on Monday; the European Commission declined to comment.",
+            "## Bookkeeping instead of physical batteries",
+            "The mechanism is more subtle than a simple postponement. Under the new agreement, automakers will be allowed to trade EVs between Britain and the EU using 2026 supplier declarations through to the end of 2028, and a separate bookkeeping flexibility — counting compliant batteries fitted to cars sold elsewhere as if they were in exported cars — runs through to the end of 2029, according to Reuters and earlier reporting of the Council compromise text. From January the permanent tests still formally require 55% of a vehicle’s value added in the EU or UK, 70% for the battery pack and 65% for cells and modules, but compliance can be shown on paper rather than car by car.",
+            "## The battery gap that forced the delay",
+            "The reason is industrial, not diplomatic: carmakers in neither Britain nor the EU have enough battery supply chains to meet the requirements, as Europe’s efforts to compete with China, which dominates battery supply, have not progressed far enough. The European Automobile Manufacturers’ Association and the SMMT estimate that applying the tariffs would mean levies of €400 million on UK exports to the EU in 2027 and €1.4 billion on EU exports to the UK. Battery startups such as Britain’s Britishvolt and Sweden’s Northvolt collapsed before scaling up, Tata unit Agratas’ UK plant may not make batteries until 2028, and industry sources warn that even a two- or three-year delay will not be enough time to build sufficient supply — meaning the same cliff edge could return in late 2028."
+          ],
+          nguon: [
+            {
+              ten: "Reuters",
+              link: "https://www.reuters.com/business/retail-consumer/eu-uk-expected-agree-two-year-delay-post-brexit-ev-trade-deal-avoid-tariffs-2026-12-18/"
+            },
+            {
+              ten: "Reuters (via LSE)",
+              link: "https://www.lse.co.uk/news/eu-uk-expected-to-agree-two-year-delay-to-post-brexit-ev-trade-deal-to-avoid-tariffs-sources-say-c4zfqyih8l69mfa.html"
+            },
+            {
+              ten: "EV Compared",
+              link: "https://www.evcompared.co.uk/news/eu-uk-ev-tariff-rules-of-origin-2027/"
+            }
+          ],
+          gio: "Morning, Dec 19"
+        },
         {
           tieuDe: "UK Car Production Falls 16.1% in November to Its Weakest November Since 1952, Even as Electrified Models Reach 46.9% of Output",
           anh: [
@@ -55,72 +121,6 @@ window.TIN_TUC = {
             }
           ],
           gio: "Evening, Dec 18"
-        },
-        {
-          tieuDe: "US Congress Votes 405–7 to Ban Chinese Cars Until at Least 2042: The Connected Vehicle Security Act Heads to Trump",
-          anh: [
-            "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1f/BYD_Seal_U_IAA_2023_1X7A0045.jpg/960px-BYD_Seal_U_IAA_2023_1X7A0045.jpg",
-            "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4f/US_Capitol_west_side.JPG/960px-US_Capitol_west_side.JPG",
-            "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3d/BYD_Han_EV_IAA_2023_1X7A0646.jpg/960px-BYD_Han_EV_IAA_2023_1X7A0646.jpg",
-            "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ab/Car_carrier_vessel_LIBERTY_PEACE%2C_sailing_in_the_Puget_Sound_%2820240219%29.jpg/960px-Car_carrier_vessel_LIBERTY_PEACE%2C_sailing_in_the_Puget_Sound_%2820240219%29.jpg",
-            "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0d/BYD_Seal%2C_IAA_Open_Space_2023%2C_Munich_%28P1120203%29.jpg/960px-BYD_Seal%2C_IAA_Open_Space_2023%2C_Munich_%28P1120203%29.jpg"
-          ],
-          baiViet: [
-            "## A 405–7 vote that locks the door for a generation",
-            "The US House of Representatives voted 405–7 on Thursday to give final approval to the Connected Vehicle Security Act of 2026, sending to President Donald Trump legislation that would ban Chinese cars from the American market until at least 2042, Al Jazeera reported from Reuters. The Senate had approved the bill unanimously the night before. The ban also covers vehicles from Russia, Iran and North Korea, extends to Chinese heavy-duty trucks and buses by 2032, and lets the Commerce Department prolong the prohibition indefinitely on national-security grounds — effectively keeping Chinese brands out of the world's most profitable car market for at least a generation.",
-            "## The Mercedes-Benz carve-out that unlocked passage",
-            "The final text writes existing connected-vehicle restrictions into law: from 1 January 2027, vehicles designed or made in the covered countries, or by companies with significant ownership from them, could not be sold in the United States, and the same logic applies to the software and hardware that transmit vehicle data, according to the Detroit Free Press. Passage hinged on a Senate tweak raising the Chinese-ownership trigger for automakers to 25% from 2027, falling to 20% in 2030 — a change that keeps Mercedes-Benz, roughly 20% owned by China's BAIC and Geely, outside the ban. Violators face minimum fines of $1.5 million or five times the transaction value per vehicle.",
-            "## Cheap EVs stay out while US prices stay high",
-            "Critics argue the law blocks low-cost, high-quality electric vehicles just as US makers abandon EV models, while supporters frame it as protecting jobs and preventing connected cars from collecting geospatial and operational data for foreign adversaries. The timing matters for buyers: the average advertised new-car price in the US reached $52,144 in November, USA Today reported from Catalyst IQ data. Trump has not publicly said he will sign — he has previously suggested openness to Chinese cars built in America — but lawmakers expect a signature, with one sponsor hoping for a White House ceremony on Monday 21 December."
-          ],
-          nguon: [
-            {
-              ten: "Al Jazeera (Reuters)",
-              link: "https://www.aljazeera.com/amp/economy/2026/12/17/us-house-votes-to-approve-chinese-car-ban-sends-to-trump"
-            },
-            {
-              ten: "Detroit Free Press",
-              link: "https://www.freep.com/story/news/politics/2026/12/17/congress-passes-bill-banning-chinese-cars-linked-software/93278629007/"
-            },
-            {
-              ten: "USA Today",
-              link: "https://www.usatoday.com/story/cars/news/2026/12/17/congress-chinese-car-ban-trump-2042/93278902007/"
-            }
-          ],
-          gio: "Morning, Dec 18"
-        },
-        {
-          tieuDe: "Battery EVs Take a Third of Europe's New-Car Market: 34.4% Share in November as Germany and France Surge",
-          anh: [
-            "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a2/Renault_5_E-Tech_GIMS_2024_1X7A2227.jpg/960px-Renault_5_E-Tech_GIMS_2024_1X7A2227.jpg",
-            "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e9/Volkswagen_ID.3_in_ricarica%2C_colonnina_Be_Power%2C_piazzale_Appiotti%2C_Rovigo.jpg/960px-Volkswagen_ID.3_in_ricarica%2C_colonnina_Be_Power%2C_piazzale_Appiotti%2C_Rovigo.jpg",
-            "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bc/Electric_vehicle_charging_station_Ladestasjon_for_elbil_Nissan_VW_e-golf_Storgaten_T%C3%B8nsberg_kommune_Norway_2017-09-20_02.jpg/960px-Electric_vehicle_charging_station_Ladestasjon_for_elbil_Nissan_VW_e-golf_Storgaten_T%C3%B8nsberg_kommune_Norway_2017-09-20_02.jpg",
-            "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f0/Tesla-Model-Y-Long-Range-Dual-front-left.jpg/960px-Tesla-Model-Y-Long-Range-Dual-front-left.jpg",
-            "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a3/CCS_%28Type2_Combo%29_Charging_Plug.jpg/960px-CCS_%28Type2_Combo%29_Charging_Plug.jpg"
-          ],
-          baiViet: [
-            "## A third of all new cars, battery-only",
-            "Battery-electric cars accounted for 34.4% of new-car sales across 19 key European markets in November, their highest share this year and up from 23.8% a year earlier, Reuters reported from E-Mobility Europe, New Automotive and Fier Automotive data. Registrations jumped 55% year on year, taking the January–November total past 2.5 million BEVs, up 42%. Pure electrics outsold every other powertrain type in at least 11 of the markets, including the two biggest, Germany and France — a threshold moment for a continent where petrol cars defined the market for a century.",
-            "## Germany and France do the heavy lifting",
-            "Germany registered 99,660 BEVs in November, up 80% year on year, while French registrations more than doubled to 70,048 and Spain doubled to 19,378, according to the same dataset. Norway and Denmark remained in a league of their own at 97.7% and 90.4% BEV share. A separate, broader count from Benchmark Mineral Intelligence, covering BEVs and plug-in hybrids across wider Europe, put November EV sales at 550,000, up 34% year on year and the second-strongest month of 2026 after September, with BEVs up more than 40% and PHEVs up 13%; Electrek, reporting the Benchmark figures, noted France hit a record 49% plug-in share helped by its reopened social-leasing scheme, cheaper models and high fuel prices. Italy was the counterpoint, with EV sales down 4% against an incentive-boosted November 2025.",
-            "## Momentum meets a policy fight",
-            "The record arrived even as EU lawmakers backed easing the bloc's car CO2 rules, and it lands in the middle of negotiations over how fast emissions targets should bite. E-Mobility Europe secretary general Chris Heron urged Parliament and governments to give the momentum certainty rather than weaken the targets that helped create it. Globally, Benchmark counted 2.26 million EVs sold in November, up 11% and the best month of 2026, with pure BEVs up more than 20% while plug-in hybrids fell 13% — Europe's battery-only surge is part of a worldwide tilt away from hybrids toward full electrics."
-          ],
-          nguon: [
-            {
-              ten: "Reuters",
-              link: "https://www.reuters.com/markets/europe/evs-notch-record-share-new-european-car-sales-november-2026-12-16/"
-            },
-            {
-              ten: "Benchmark Mineral Intelligence",
-              link: "https://source.benchmarkminerals.com/article/global-ev-sales-reach-2-26-million-units-in-november-2026"
-            },
-            {
-              ten: "Electrek",
-              link: "https://electrek.co/2026/12/09/global-ev-sales-hit-a-2026-high-as-plug-in-hybrids-stumble/"
-            }
-          ],
-          gio: "Afternoon, Dec 17"
         }
       ]
     },
@@ -129,70 +129,70 @@ window.TIN_TUC = {
       ten: "🔋 Technology & New Models",
       tin: [
         {
-          tieuDe: "Horse Powertrain F20: One Bolt-In Unit That Turns a Native EV Platform Into a Hybrid, Plug-In Hybrid or Range-Extender From 2028",
+          tieuDe: "JAC Recalls 25,321 Huawei-Backed Maextro EVs: Regulators Confirm the Brake-Pedal Bracket Was Never Designed Strong Enough",
           anh: [
-            "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6f/Renault_Arkana_Hybrid_2021.jpg/960px-Renault_Arkana_Hybrid_2021.jpg",
-            "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a4/Geely_Geometry_A.jpg/960px-Geely_Geometry_A.jpg",
-            "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b5/Geely_Emgrand_GSe_is_charging_electric_cars_in_Kyiv%2C_Ukraine.jpg/960px-Geely_Emgrand_GSe_is_charging_electric_cars_in_Kyiv%2C_Ukraine.jpg",
-            "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ea/2026_Prius_Plug-in_Hybrid_plugged_into_a_charging_station.jpg/960px-2026_Prius_Plug-in_Hybrid_plugged_into_a_charging_station.jpg",
-            "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0c/Toyota_Prius_%28XW35%29_Plug-in_Hybrid_charging_in_Finland.jpg/960px-Toyota_Prius_%28XW35%29_Plug-in_Hybrid_charging_in_Finland.jpg"
+            "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6c/Maextro_S800_002.jpg/960px-Maextro_S800_002.jpg",
+            "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/44/Maextro_V800_001.jpg/960px-Maextro_V800_001.jpg",
+            "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8c/Maextro_V680_001.jpg/960px-Maextro_V680_001.jpg",
+            "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a1/Maextro_S800_005.jpg/960px-Maextro_S800_005.jpg",
+            "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e9/Maextro_S800_006.jpg/960px-Maextro_S800_006.jpg"
           ],
           baiViet: [
-            "## Replace the front motor, keep the platform",
-            "Horse Powertrain, the Renault–Geely powertrain joint venture, has revealed the HORSE F20, an all-in-one hybrid drive unit designed to replace the front electric drive unit of a battery-electric vehicle so the same architecture can also be sold as a hybrid, plug-in hybrid or range-extended EV, InsideEVs and Automotive Manufacturing Solutions reported. The pitch is aimed at carmakers whose dedicated EV programmes are struggling: instead of cancelling them, the platform gains a petrol-assisted variant with minimal structural change, while still leaving room for a high-voltage battery.",
-            "## What is inside the unit",
-            "The transverse F20 combines a 2.0-litre four-cylinder engine, a P1 motor-generator on the crankshaft, a dedicated hybrid transmission with either one or four speeds, and a P3 traction motor on the transmission output with parking lock and clutch disconnect, plus an 800-volt power-electronics package bundling inverter, DC-to-DC converter and control unit, according to Horse Powertrain. Provisional specifications list combined output of 185 kW and 400 Nm, with the P1 motor at 165 kW peak and the P3 at 230 kW. A second layout swaps the pair for a single P2 motor between engine and transmission.",
-            "## Production in Sweden from 2028",
-            "Final F20 assemblies are planned to start at Horse Powertrain’s Skövde plant in Sweden in 2028, the company said, with the unit developed jointly by its Aurobay Technologies and Horse Technologies divisions as an evolution of the smaller F15 concept shown during 2025. No customer or pricing has been announced. For fuel-conscious buyers, the significance is strategic: if one platform can serve every powertrain, manufacturers can keep hybrid and range-extender versions alive alongside EVs wherever charging, price or driving patterns still favour a fuel tank."
-          ],
-          nguon: [
-            {
-              ten: "InsideEVs",
-              link: "https://insideevs.com/news/819176/all-in-one-powertrain-turns-evs-to-hybrid-horse-f20"
-            },
-            {
-              ten: "Horse Powertrain",
-              link: "https://news.cision.com/horse-powertrain/r/horse-powertrain-reveals-horse-f20-hybrid-drive-unit,c4438165"
-            },
-            {
-              ten: "Automotive Manufacturing Solutions",
-              link: "https://www.automotivemanufacturingsolutions.com/powertrain/horses-f20-turns-electric-platforms-into-hybrid-ones/2784808"
-            }
-          ],
-          gio: "Evening, Dec 18"
-        },
-        {
-          tieuDe: "Scout Motors Will Build a Rugged Audi SUV in South Carolina: $800 Million Expansion, First US-Built Audi, Production Around 2030",
-          anh: [
-            "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b0/Audi_e-tron_55_quattro_IAA_2019_JM_0496.jpg/960px-Audi_e-tron_55_quattro_IAA_2019_JM_0496.jpg",
-            "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e9/Wolfsburg_-_Volkswagen_Assembly_Line.jpg/960px-Wolfsburg_-_Volkswagen_Assembly_Line.jpg",
-            "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/be/Audi%2C_Paris_Motor_Show_2018%2C_Paris_%281Y7A1756%29.jpg/960px-Audi%2C_Paris_Motor_Show_2018%2C_Paris_%281Y7A1756%29.jpg",
-            "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0c/Wolfsburg_-_Inside_the_Volkswagen_Plant.jpg/960px-Wolfsburg_-_Inside_the_Volkswagen_Plant.jpg",
-            "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9f/Audi%2C_Paris_Motor_Show_2018%2C_Paris_%281Y7A1763%29.jpg/960px-Audi%2C_Paris_Motor_Show_2018%2C_Paris_%281Y7A1763%29.jpg"
-          ],
-          baiViet: [
-            "## Scout becomes a contract manufacturer for Audi",
-            "Volkswagen's Scout Motors unit will invest $800 million to expand its Blythewood, South Carolina plant so it can build a new Audi vehicle there, the companies announced on Thursday, Reuters reported. The rugged SUV, designed specifically for North American customers on Scout's body-on-frame platform, will be the first Audi ever manufactured in the United States, with production scheduled around the turn of the decade and volumes of roughly 20,000 to 25,000 vehicles a year. The expansion adds one million square feet to the site and up to 800 jobs.",
-            "## A $2.8 billion site and a second US Audi plant",
-            "The Audi project builds on Scout's existing commitment of more than $2 billion and 4,000 jobs at the 1,100-acre Production Center, taking planned investment past $2.8 billion and headcount toward 4,800, according to TechCrunch and InsideEVs. It is separate from Audi's $4 billion Georgia factory, approved by Volkswagen this week with capacity around 200,000 vehicles a year — together the two plants mark a decisive localisation push by the German group as tariffs and politics reward building cars where they are sold.",
-            "## Scout's own trucks still come first",
-            "Scout, reviving the historic International Harvester off-road brand as an electrified marque, began building early validation prototypes this year and says customer deliveries of its Traveler SUV and Terra pickup begin in 2028, after earlier delays linked to technical challenges. The brand launched as fully electric in 2022 before adding extended-range versions with gasoline generators in 2024 as US EV growth cooled. Audi, for its part, pairs Scout's off-road hardware with its own design and technology — a pragmatic shortcut into America's lucrative rugged-SUV segment without developing a dedicated platform."
+            "## A design flaw, confirmed by three regulators",
+            "Chinese automaker JAC has recalled 25,321 Maextro luxury electric vehicles after a joint investigation by the industry ministry, the cyberspace regulator and the market regulator found a structural design flaw in the brake-pedal bracket, Reuters, CnEVPost and CarNewsChina reported on Saturday, December 19. The bracket fractured at the pin hole connecting the pedal arm, in a pattern consistent with sudden overload at room temperature. Investigators traced the root cause to development rather than factory quality: JAC adapted the V800 pedal assembly from another model on the same platform without adequately assessing how the structural changes affected load-bearing capacity.",
+            "## All three Maextro models are covered",
+            "The recall, filed with the State Administration for Market Regulation and effective immediately, covers 21,161 S800 sedans built between April 21, 2025 and September 27, 2026 — 83.6% of the total — plus 3,667 V800 MPVs and 493 V680 MPVs built in mid-to-late 2026. The recall notice warns the brake pedal could fail under extreme conditions, posing a safety risk. JAC will replace the pedal assemblies with a redesigned, tested version free of charge, said it accepts the findings, apologized to customers, and would complete the rectification as soon as possible, according to its Shanghai Stock Exchange filing.",
+            "## The video that started it",
+            "The defect drew national scrutiny on October 8, when ByteDance-owned automotive platform Dongchedi published closed-course emergency-braking footage from 100 km/h in which all three low-mileage Maextro V800 test vehicles broke their brake-pedal brackets on the second, third and fourth stops. Maextro is the flagship brand jointly developed by Huawei and JAC under Huawei’s HIMA alliance, so the episode is a reputational test for China’s premium EV push as much as a mechanical one: the investigation concluded the bracket simply was not designed to be sufficiently strong."
           ],
           nguon: [
             {
               ten: "Reuters",
-              link: "https://www.reuters.com/business/autos-transportation/vw-unit-invest-800-million-south-carolina-plant-build-audi-vehicle-2026-12-17/"
+              link: "https://www.reuters.com/legal/litigation/chinas-jac-recalls-over-25000-maextro-evs-due-brake-pedal-flaw-2026-12-19/"
             },
             {
-              ten: "InsideEVs",
-              link: "https://insideevs.com/news/819255/scout-does-audi-factory-expansion/"
+              ten: "CnEVPost",
+              link: "https://cnevpost.com/2026/12/19/jac-recalls-maextro-vehicles-probe-brake-pedal-design-flaw/"
             },
             {
-              ten: "TechCrunch",
-              link: "https://techcrunch.com/2026/12/17/vw-spinoff-scout-motors-will-build-an-off-road-audi-for-the-us-market/"
+              ten: "CarNewsChina",
+              link: "https://carnewschina.com/2026/12/19/regulators-find-design-flaw-in-huawei-backed-maextro-v800-brake-pedal-25321-vehicles-are-recalled/"
             }
           ],
-          gio: "Morning, Dec 18"
+          gio: "Evening, Dec 19"
+        },
+        {
+          tieuDe: "Toyota Recalls 50,191 bZ3X Electric SUVs in China: Parking Assist Can Switch Off Without the Parking Brake Holding the Car",
+          anh: [
+            "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1f/Toyota_bZ4X_spotted_in_Bandung_City%2C_JA_%2823_Feb_%2724%29.jpg/960px-Toyota_bZ4X_spotted_in_Bandung_City%2C_JA_%2823_Feb_%2724%29.jpg",
+            "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/29/Toyota_electric_car_-_NS125LA.jpg/960px-Toyota_electric_car_-_NS125LA.jpg",
+            "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/56/Toyota_Rhombus_at_NYIAS_2022%2C_front_left.jpg/960px-Toyota_Rhombus_at_NYIAS_2022%2C_front_left.jpg",
+            "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/99/Mall_of_America_Car_Park_-_Bloomington%2C_MN_-_panoramio.jpg/960px-Mall_of_America_Car_Park_-_Bloomington%2C_MN_-_panoramio.jpg",
+            "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a1/Amsterdam_car_charging_station%2C_for_two_cars%2C_Oudezijds_Voorburgwal%2C_2_July_2014.jpg/960px-Amsterdam_car_charging_station%2C_for_two_cars%2C_Oudezijds_Voorburgwal%2C_2_July_2014.jpg"
+          ],
+          baiViet: [
+            "## A software exit that leaves the car unheld",
+            "GAC Toyota, Toyota’s joint venture with Chinese state-owned automaker GAC, is recalling 50,191 bZ3X electric SUVs in China over a parking-assist software defect, China’s market regulator said on Friday, Reuters reported. The fault sits in the system’s control logic, which does not fully account for certain conditions: when the parking-assist system decides its working conditions are no longer met and disengages mid-manoeuvre, the parking brake may not be effectively applied, increasing the risk of collisions. The recall, filed with the State Administration for Market Regulation under campaign number S2026M0156V and effective immediately, covers cars built between 17 April and 20 November 2026.",
+            "## Fixed over the air, free of charge",
+            "Most owners will not need a dealer visit: GAC Toyota will push corrected parking-assist software free of charge through over-the-air updates, with dealership repairs for cars that cannot receive the update remotely, according to the regulator’s notice. This is the second bZ3X recall in six weeks — a 4 November campaign covered 100,175 of the SUVs — taking the two campaigns together to about 150,366 cars built between February 2025 and November 2026. The timing is awkward because GAC Toyota markets a three-liability policy for the bZ3X and bZ7 under which it accepts responsibility for accidents during smart-parking use when the system is found at fault.",
+            "## Why it matters beyond China",
+            "The bZ3X, a budget compact SUV launched in March 2025, is the best-selling model in Toyota’s beyond zero EV series developed with GAC, and a flagship of Toyota’s China-for-China strategy as its overall China sales fell 19.6% year on year to just over 1.1 million units in the first ten months of 2026. The case is a reminder that in modern EVs, safety-critical behaviour — including whether a parked car stays parked — is defined by software logic, and that over-the-air fixes have become the first line of recall remedy. Buyers of any assisted-parking system should check that a manual parking-brake habit still backs up the automation."
+          ],
+          nguon: [
+            {
+              ten: "Reuters",
+              link: "https://www.reuters.com/world/toyotas-china-jv-fix-parking-assist-software-50000-electric-suvs-2026-12-18/"
+            },
+            {
+              ten: "CNBC-TV18 (Reuters)",
+              link: "https://www.cnbctv18.com/auto/toyotas-china-jv-to-fix-parking-assist-software-in-50000-electric-suvs-20057220.htm"
+            },
+            {
+              ten: "Toyota Report",
+              link: "https://toyotareport.com/2026/12/a-50000-car-recall-tests-toyotas-promise-to-pay-for-self-parking-crashes/"
+            }
+          ],
+          gio: "Morning, Dec 19"
         }
       ]
     }
