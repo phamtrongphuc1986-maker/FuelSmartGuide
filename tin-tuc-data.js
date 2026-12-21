@@ -17,110 +17,83 @@
 // turns those lines into H2 subheadings. Articles missing anh still
 // render (placeholder cover), but new articles must not omit it.
 window.TIN_TUC = {
-  capNhat: "Sunday, December 20, 2026 — afternoon edition",
+  capNhat: "Monday, December 21, 2026 — morning edition",
   nhom: [
     {
       id: "thi-truong-chinh-sach",
       ten: "📊 Vehicle Market & Policy",
       tin: [
         {
-          tieuDe: "CATL Sues the Pentagon Over Its Chinese Military Company Label: The World’s Biggest Battery Maker Says It Builds Civilian Cells and Lost US Business to the Designation",
+          tieuDe: "Tesla Model Y Leads South Korea With 90,497 Sales to November, 1,901 Ahead of Kia Sorento: An Imported EV Is Poised to Top the Home Market of Hyundai and Kia",
           anh: [
-            "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a0/CATL%2C_IAA_2024%2C_Hanover_%28P1190827%29.jpg/960px-CATL%2C_IAA_2024%2C_Hanover_%28P1190827%29.jpg",
-            "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d2/The_Pentagon_US_Department_of_Defense_building.jpg/960px-The_Pentagon_US_Department_of_Defense_building.jpg",
-            "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c6/CATL_in_Arnstadt_2.jpg/960px-CATL_in_Arnstadt_2.jpg",
-            "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/92/CATL_Lifepo4_302Ah.jpg/960px-CATL_Lifepo4_302Ah.jpg",
-            "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/22/Arlington_-_Pentagon_from_the_Air.jpg/960px-Arlington_-_Pentagon_from_the_Air.jpg"
+            "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/68/%2720_Tesla_Model_Y.jpg/960px-%2720_Tesla_Model_Y.jpg",
+            "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/af/%2722-%2724_Kia_Sorento.JPG/960px-%2722-%2724_Kia_Sorento.JPG",
+            "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4d/Hyundai_Ioniq_5.jpg/960px-Hyundai_Ioniq_5.jpg",
+            "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c8/Kia_EV3_Auto_Zuerich_2024_DSC_6599.jpg/960px-Kia_EV3_Auto_Zuerich_2024_DSC_6599.jpg",
+            "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bb/Skyline_view_from_Seoul_City_%28South_Korea%29.jpg/960px-Skyline_view_from_Seoul_City_%28South_Korea%29.jpg"
           ],
           baiViet: [
-            "## A civilian battery maker, the complaint says",
-            "China’s CATL filed suit late on Thursday, December 17 against the Pentagon, challenging the US government’s designation of the world’s biggest battery maker as a Chinese military company, Reuters via Nikkei Asia and Channel News Asia and Dow Jones via Morningstar reported. In its filing in US District Court in Washington, Contemporary Amperex Technology Co. Ltd. said it develops batteries for civilian use and is not owned or controlled, directly or indirectly, by the Chinese government or military. The company called the designation arbitrary and capricious, contrary to law, unsupported by substantial evidence and in violation of due process, and asked the court to order its removal from the list.",
-            "## How CATL got on the list — and what the label actually does",
-            "CATL was first added to the Defense Department’s list of Chinese military companies in January 2025, according to the complaint; the department cited two Chinese government awards to a subsidiary, the company’s participation in a consortium and its ties to state-owned oil company Sinopec, which holds a small stake. A June update to the list also swept in Alibaba, Baidu and automakers BYD and NIO. The designation is not a formal sanction and does not stop CATL doing business in the United States, but it bars the Pentagon from entering, renewing or extending procurement contracts directly with listed firms — and from 2027 the restriction extends to Pentagon contracts with third parties whose goods or services were produced or developed by CATL.",
-            "## Reputation, lost deals and 300 US workers",
-            "CATL, which has about 300 workers in the United States, said it has suffered serious reputational injury and lost business opportunities because of the label, while telling Reuters its operations in the US and globally remain fully operational as it pursues legal and other remedies. The Pentagon did not immediately respond to requests for comment, and CATL’s Hong Kong-listed shares ended 1.5% lower on Friday. For the EV industry the case matters beyond one supplier: CATL cells and licensing deals sit inside supply chains of Western carmakers and energy-storage projects, so a court ruling on what counts as military affiliation could redraw how far Washington’s restrictions reach into civilian battery supply."
+            "## 90,497 Model Ys against 88,596 Sorentos",
+            "Tesla’s Model Y sold 90,497 units in South Korea from January through November 2026, putting it 1,901 vehicles ahead of Kia’s Sorento at 88,596 and on course to become both the first imported car and the first fully electric car to top the country’s annual sales chart, the Kyunghyang Shinmun reported on December 20, citing trade ministry figures, with NewsWorks reaching the same conclusion in its 2026 auto review. The final ranking is not locked in: December Tesla shipments into Korean ports, Kia’s year-end promotions and whether local governments still have subsidy funds left could all move a margin this thin. Tesla’s wider Korean registrations reached 111,019 over the same eleven months, roughly double the year-earlier level.",
+            "## Hyundai’s home lead shrank from 149,089 to 17,721",
+            "The deeper story is how fast the domestic order is compressing. Hyundai sold 554,033 vehicles at home in January–November, down 14.8% year on year, while Kia rose 7.0% to 536,312, cutting Hyundai’s lead from 149,089 vehicles a year earlier to just 17,721, both Korean reports found; Hyundai also cut its annual wholesale target from 4,158,300 to 4 million after a third quarter in which domestic sales fell 27.2% amid price rises and production disruption. The electric gap is wider than the total gap: Kia sold 125,116 EVs at home, up 108.7% and 23.3% of its domestic mix, against about 60,962–64,795 for Hyundai including Genesis depending on the count, roughly half Kia’s volume.",
+            "## Subsidies, tax credits and a market that flipped to electric",
+            "Policy is now being pulled into the fight. Electrek reported on December 14 that Hyundai and Kia signed a memorandum with South Korea’s trade ministry to pass a new domestic EV production tax credit, passed on December 2 and effective from 2027, through to buyers and suppliers, alongside about 8.5 trillion won ($6.5 billion) of supplier support by 2030; a vice minister warned that even a 50% domestic share of the EV market could no longer be guaranteed, after Korean brands’ share of domestic passenger EV sales fell from 69% in 2022 to 49% in the first ten months of 2026. That is happening in a market that has already flipped: about 332,000 EVs were sold in Korea through October, above the roughly 221,000 of all of 2025, taking EVs to 24.2% of car sales from 13% a year earlier — so the Model Y’s lead is less an import anomaly than a sign of where Korean demand now sits."
           ],
           nguon: [
-            {
-              ten: "Reuters via Nikkei Asia",
-              link: "https://asia.nikkei.com/politics/international-relations/us-china-tensions/chinese-battery-company-catl-sues-us-over-military-designation"
-            },
-            {
-              ten: "Channel News Asia (Reuters)",
-              link: "https://www.channelnewsasia.com/east-asia/china-battery-company-catl-sues-us-military-designation-6724556"
-            },
-            {
-              ten: "Morningstar (Dow Jones Newswires)",
-              link: "https://www.morningstar.com/news/dow-jones/202612181561/catl-sues-pentagon-over-chinese-military-company-designation"
-            }
+            { ten: "Kyunghyang Shinmun (English)", link: "https://www.khan.co.kr/en/article/202612200929007" },
+            { ten: "NewsWorks Korea", link: "https://www.newsworks.co.kr/en/articleView.html?idxno=907024" },
+            { ten: "Electrek", link: "https://electrek.co/2026/12/14/hyundai-kia-offer-bigger-ev-incentives-tesla-byd-shake-up-home-turf/" }
           ],
-          gio: "Afternoon, Dec 20"
+          gio: "Morning, Dec 21"
         },
         {
-          tieuDe: "Congress Sends Chinese-Car Ban to Trump: No Imports, Sales or US Factories Until at Least 2042, With Fines of $1.5 Million per Car",
+          tieuDe: "Volvo Hands Ghent and Chengdu to Geely in $580 Million Restructuring: 75% of the Belgian EV Plant and All of Its First Chinese Factory Change Owners",
           anh: [
-            "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/27/Capitol_Building_Full_View.jpg/960px-Capitol_Building_Full_View.jpg",
-            "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/60/2022_BYD_Seal.jpg/960px-2022_BYD_Seal.jpg",
-            "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/ff/BYD_Seal_IAA_2023_1X7A0371.jpg/960px-BYD_Seal_IAA_2023_1X7A0371.jpg",
-            "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f6/BYD_Seal_IAA_2023_1X7A0502.jpg/960px-BYD_Seal_IAA_2023_1X7A0502.jpg",
-            "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/97/Mercedes-Benz_Werk_Untert%C3%BCrkheim_Neckarpark_Stuttgart_2015_02.jpg/960px-Mercedes-Benz_Werk_Untert%C3%BCrkheim_Neckarpark_Stuttgart_2015_02.jpg"
+            "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ec/Volvo_EX30_1X7A1950.jpg/960px-Volvo_EX30_1X7A1950.jpg",
+            "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/da/Volvo_EX40%2C_Auto_2024%2C_Zurich_%28PANA0853%29.jpg/960px-Volvo_EX40%2C_Auto_2024%2C_Zurich_%28PANA0853%29.jpg",
+            "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d7/Volvo_EC40_Crystal_White_Pearl_-_front.jpg/960px-Volvo_EC40_Crystal_White_Pearl_-_front.jpg",
+            "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/38/2024_Geely_EX5_3.jpg/960px-2024_Geely_EX5_3.jpg",
+            "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f5/Volvo_Logo.jpg/960px-Volvo_Logo.jpg"
           ],
           baiViet: [
-            "## A 15-year wall around the world’s most profitable car market",
-            "The US House of Representatives voted on Thursday, December 17 to ban the import, manufacture, sale and resale of Chinese cars and connected-vehicle technology until at least 2042, sending the Connected Vehicle Security Act of 2026 to President Donald Trump for his signature, USA TODAY, Reuters via The Straits Times and CNBC TV18 reported. The Senate had passed the bill unanimously the night before, December 16, after lawmakers softened the ownership thresholds that trigger the ban. Automakers call it the most significant US auto legislation in decades: the Commerce Department could extend the prohibition indefinitely in five-year increments on national-security grounds, potentially keeping Chinese brands out of the American market for a generation.",
-            "## The Mercedes-Benz fix: 25% now, 20% from 2030",
-            "The final text applies until 2029 to automakers with 25% or more Chinese ownership, dropping to 20% from 2030 — a revision designed to spare Mercedes-Benz, whose Chinese investors BAIC Group and Geely together hold about 20% of its stock, Reuters reported. Earlier drafts would have caught companies at 15–20% ownership. The ban covers vehicles \"primarily designed, primarily developed, or manufactured in, or supplied from\" China with communications software, extends to Russia, Iran and North Korea, phases software limits in from model year 2027 and hardware limits from January 1, 2030, and must reach heavy-duty trucks and buses by 2032. Violators face a minimum fine of $1.5 million or five times the transaction value per car.",
-            "## Cheap cars locked out as US prices top $52,000",
-            "Supporters in both parties, backed by domestic automaker and parts lobbies, argue connected cars collect camera, microphone and sensor data that could be sent to China, and that Chinese rivals benefit from looser labor and data rules; one sponsor warned of up to a million US auto jobs at risk. The immediate market effect is small — Chinese brands have almost no direct US presence, and a Biden-era 2025 rule already effectively barred most of them over driver-data fears. The cost falls on shoppers: average advertised new-car prices reached $52,144 in November 2026, while BYD, Geely and SAIC typically sell cars at $20,000–$25,000 abroad. Beijing objected strongly, and Trump administration officials have previously signalled support for the ban."
+            "## Two plants, $580 million, one parent company",
+            "Volvo Cars agreed on Friday, December 18 to transfer control of two major factories to its Chinese majority owner Geely in deals worth a combined $580 million (6.1 billion kronor), Electrek, Transport Topics and ETAuto reported over the weekend. In Belgium, Volvo will divest a 75% stake in its Ghent plant to a joint venture of Geely Holding (40%), Geely Auto (35%) and Volvo itself (25%) at a preliminary equity value of 343 million euros ($367 million). In China, it will sell the Chengdu plant outright to Zhejiang Haoqing Automobile Manufacturing, an indirect Geely Auto subsidiary, for 1.428 billion yuan ($213 million). Neither deal is closed: Ghent needs approval at Volvo’s 2027 annual general meeting plus regulatory clearance, with closing targeted for June 2027 and joint-venture operations from July 2027.",
+            "## Ghent keeps building EX30s — and gains a high-volume model",
+            "Production does not stop at either site. Ghent, which builds the XC40, V60 and the fully electric EX30, EX40 and EC40, will continue under the joint venture, and Volvo said the proceeds are earmarked for product development with Geely, including a new Volvo in a high-volume segment to be built at Ghent. Chengdu, opened in 2013 as Volvo’s first Chinese factory and originally home to the long-wheelbase S60L, will keep building Volvos under a contract-manufacturing agreement while Volvo retains its Taizhou and Daqing plants in China. Chief executive Håkan Samuelsson framed the Belgian deal as securing the Ghent plant’s future and continued investment in Belgian carmaking, and said the overhaul leaves Volvo focused on five plants globally.",
+            "## Asset-light survival, with the risks still on the table",
+            "The structure tells its own story about Volvo’s position: a Swedish brand owned by a Chinese group is converting fixed factory assets into development capital and variable assembly fees, while Geely entities take majority control of a European EV plant and full control of a Chinese one. Electrek described a company buying time in a critical existential squeeze, with EV production only now picking up and a low-cost, high-volume electric model due into production in 2027 riding on the restructuring. For buyers, nothing changes immediately — the same EX30, EX40 and EC40 keep coming out of Ghent — but for Europe’s auto map, the deal is another marker of Chinese groups moving from owning European brands to directly operating the European plants that build their electric cars, subject to shareholder and regulatory votes still to come."
           ],
           nguon: [
-            {
-              ten: "USA TODAY",
-              link: "https://www.usatoday.com/story/cars/news/2026/12/17/congress-chinese-car-ban-trump-2042/93278902007/"
-            },
-            {
-              ten: "Reuters via The Straits Times",
-              link: "https://www.straitstimes.com/world/united-states/us-senate-passes-ban-on-chinese-cars-through-at-least-2042"
-            },
-            {
-              ten: "CNBC TV18",
-              link: "https://www.cnbctv18.com/world/us-senate-passes-bill-that-could-keep-chinese-automakers-out-until-2042-20056031.htm"
-            }
+            { ten: "Electrek", link: "https://electrek.co/2026/12/19/volvo-cars-offloads-factories-in-chengdu-and-ghent-in-struggle-for-survival/" },
+            { ten: "Transport Topics", link: "https://www.ttnews.com/articles/volvo-sale-plants-geely" },
+            { ten: "ETAuto (Economic Times)", link: "https://auto.economictimes.indiatimes.com/news/passenger-vehicle/volvo-cars-to-sell-two-factories-to-chinas-geely/136869147" }
           ],
-          gio: "Morning, Dec 20"
+          gio: "Evening, Dec 20"
         },
         {
-          tieuDe: "More Than 40% of Stellantis Plants Will Go Dark: 19 of 45 Assembly Sites Idled as Inventories Pile Up on Both Sides of the Atlantic",
+          tieuDe: "EU Parliament Votes 363–189 to Soften the 2035 Car CO2 Target From 100% to 87.5% Plus Steel Credits: Small EVs Under 4.2 Metres Would Count as 1.4 Cars",
           anh: [
-            "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/35/Peugeot_Sochaux%2C_2013_%2807%29.jpg/960px-Peugeot_Sochaux%2C_2013_%2807%29.jpg",
-            "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6c/Peugeot_Sochaux%2C_2013_%2805%29.jpg/960px-Peugeot_Sochaux%2C_2013_%2805%29.jpg",
-            "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5b/Peugeot_Sochaux%2C_2013_%2801%29.jpg/960px-Peugeot_Sochaux%2C_2013_%2801%29.jpg",
-            "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3d/Peugeot_Sochaux%2C_2013_%2803%29.jpg/960px-Peugeot_Sochaux%2C_2013_%2803%29.jpg",
-            "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c3/Peugeot_Sochaux%2C_2013_%2804%29.jpg/960px-Peugeot_Sochaux%2C_2013_%2804%29.jpg"
+            "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2c/European_Parliament_Strasbourg_Hemicycle_-_Diliff.jpg/960px-European_Parliament_Strasbourg_Hemicycle_-_Diliff.jpg",
+            "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8f/Renault_5_E-Tech_Electric_Auto_Zuerich_2024_DSC_6501.jpg/960px-Renault_5_E-Tech_Electric_Auto_Zuerich_2024_DSC_6501.jpg",
+            "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/94/Renault_5_E-Tech_Electric_DSC_7281.jpg/960px-Renault_5_E-Tech_Electric_DSC_7281.jpg",
+            "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/54/Car2Go_Charging_Station_Stuttgart_2013_01.jpg/960px-Car2Go_Charging_Station_Stuttgart_2013_01.jpg",
+            "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b5/Electric_vehicle_charging_stations_in_Stuttgart_1X7A6287.jpg/960px-Electric_vehicle_charging_stations_in_Stuttgart_1X7A6287.jpg"
           ],
           baiViet: [
-            "## Nineteen plants, two continents, one inventory problem",
-            "Stellantis will idle production at 19 of its 45 assembly plants in the first quarter of 2027 — more than 40% of its factory network — as weak demand and unsold inventory force stoppages across Europe and North America, Le Monde tallied on Friday, December 18. The affected sites sit in France, Italy, Spain, the United States, Canada and Mexico. A Stellantis spokesperson described the European moves as proactive measures to adapt production to market demand and reduce stocks, and the group also cited difficulties obtaining parts.",
-            "## France and Italy show how deep the cuts run",
-            "In France, Sochaux — which builds the Peugeot 3008 and 5008 including their electric versions — stops from December 19 to January 10, Mulhouse from December 19 to January 11, the Citroën plant at Rennes has been idle since December 16 until January 18, and Poissy closes for ten days from Christmas Eve; Le Monde puts the four French plants, employing about 8,000 people, at 105 lost production days over three months. In Italy, the Melfi plant assembling the new Jeep Compass and DS N°7 stops from December 21 to February 10, 2027, with about 4,400 employees facing nearly two months of shutdown, while Fiat 500 output at Mirafiori in Turin ran for only one week from the start of October, unions and Bloomberg reporting indicate.",
-            "## North America was already on this path",
-            "Stellantis announced on December 14 that all nine of its North American assembly plants would take downtime in the first quarter, with Windsor in Canada — home of the Chrysler Pacifica and Dodge Charger — idle for eight of the quarter’s thirteen weeks and Toluca in Mexico for six; AutoForecast Solutions estimates the pauses remove about 80,000 vehicles from the schedule, Reuters reported. US dealer inventory reached a 168-day supply, nearly double the industry average of about 90 days, according to Cox Automotive, after US sales fell 9% in October and 19% in November. The financial backdrop is stark: third-quarter 2026 revenue of 37.6 billion euros, up only 1%, with a net loss of 453 million euros and negative industrial free cash flow of about 4 billion euros in the quarter alone."
+            "## 363 votes to 189, and the 100% target is no longer Parliament’s position",
+            "The European Parliament voted on December 15, by 363 votes to 189 with 102 abstentions, to replace the 100% cut in new-car CO2 emissions required from 2035 with an 87.5% cut against 2021 levels, topped up by credits for low-carbon steel made in the EU worth up to 7.5 percentage points for a combined 95% objective, EV Powered, EV.com and Radio Europe reported. For vans, MEPs proposed cuts of 35% by 2030 and 80% by 2035, with steel credits capped at 3% before the end of 2034 and 7.5% from 2035. Crucially, this is a negotiating mandate, not law: the regulation in force still requires a 100% cut from 2035, which in practice would end sales of new petrol and diesel cars and vans in the EU from that date.",
+            "## Super-credits, renewable fuels and three different numbers",
+            "The flexibility goes beyond the headline figure. The definition of a zero-emission vehicle would widen to include vehicles running exclusively on eligible renewable and low-carbon fuels, and some EVs would count for more than one car in fleet-average calculations: small EU-built electric cars up to 4.2 metres long — the Renault 5 is the example most often cited — would count as 1.4 vehicles, particularly efficient EVs as 1.2, and EU-built electric vans as 1.2 until the end of 2034 and 1.4 from 2035. The numbers on the table still differ by institution: the European Commission proposed a flat 90% cut for cars and vans in December 2025 with fuel and steel credits covering the rest, Parliament has now landed at 87.5% plus steel for cars, and member governments had yet to settle their own mandate, with ambassadors taking the file up on December 17–18 and then pausing for more time, EV.com reported.",
+            "## What it means for buyers and carmakers",
+            "European carmakers, which lobbied intensely that a 100% target was unattainable, get a path that keeps some petrol, diesel and hybrid models on sale after 2035 and rewards EU-made small EVs and EU low-carbon steel in the arithmetic; climate critics get a target that is weaker on tailpipe emissions and partly met through credits rather than cleaner cars. Nothing changes in showrooms yet — Parliament and the Council must agree identical wording before any rule changes, and the file passes to the Lithuanian Council presidency on January 1. The practical signal for product planners is already clear, though: Europe’s post-2035 market is being redesigned around a mostly-electric fleet with a regulated combustion remainder, not a hard zero, and the final percentage will decide how large that remainder can be."
           ],
           nguon: [
-            {
-              ten: "Le Monde tally via The Vitória Post",
-              link: "https://www.thevitoriapost.com/2026/12/more-than-40-of-stellantis-plants-will.html"
-            },
-            {
-              ten: "Reuters (Dec 14–15)",
-              link: "https://krro.com/2026/12/15/stellantis-factory-cuts-put-us-turnaround-efforts-in-focus/"
-            },
-            {
-              ten: "Reuters via MWC Radio",
-              link: "https://cpanel.mwcradio.com/news/articles/2026/dec/14/stellantis-to-cut-production-at-nine-north-american-plants-in-early-2027/1562593/?refer-section=business"
-            }
+            { ten: "EV Powered", link: "https://evpowered.co.uk/news/european-parliament-votes-to-cut-2035-ev-targets/" },
+            { ten: "EV.com", link: "https://ev.com/news/european-parliament-to-vote-december-15-on-2035-car-co2-target-87-5-percent-cut" },
+            { ten: "Radio Europe", link: "https://radioeurope.net/news/eu-parliament-2035-car-co2-target-vote/" }
           ],
-          gio: "Evening, Dec 19"
+          gio: "Morning, Dec 21"
         }
       ]
     },
@@ -129,70 +102,52 @@ window.TIN_TUC = {
       ten: "🔋 Technology & New Models",
       tin: [
         {
-          tieuDe: "Rimac Ends Nevera Production at 71 Cars With No Successor: The $2.4 Million Electric Hypercar That Built an Empire Bows Out at Barely a Third of Its Planned Run",
+          tieuDe: "Nissan Kills the $29,990 LEAF in the US: The Cheapest 2027 LEAF Is Now $35,190 for 288 Miles, $5,200 More for 15 Fewer Miles Than the Trim It Replaces",
           anh: [
-            "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/22/Rimac_Nevera.jpg/960px-Rimac_Nevera.jpg",
-            "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0d/Rimac_Nevera_R_Auto_Zuerich_2024_DSC_6340.jpg/960px-Rimac_Nevera_R_Auto_Zuerich_2024_DSC_6340.jpg",
-            "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0b/Rimac_-_Nevera_01.jpg/960px-Rimac_-_Nevera_01.jpg",
-            "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/dc/Rimac_-_Nevera_06.jpg/960px-Rimac_-_Nevera_06.jpg",
-            "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b9/Rimac_-_Nevera_10.jpg/960px-Rimac_-_Nevera_10.jpg"
+            "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b7/Nissan_Leaf_%28ZE2%29_Auto_Zuerich_2025_DSC_3282.jpg/960px-Nissan_Leaf_%28ZE2%29_Auto_Zuerich_2025_DSC_3282.jpg",
+            "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/57/Nissan_Leaf_%28ZE2%29_autoMOBIL_T%C3%BCbingen_2025_DSC_2751.jpg/960px-Nissan_Leaf_%28ZE2%29_autoMOBIL_T%C3%BCbingen_2025_DSC_2751.jpg",
+            "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/73/Nissan_Leaf_%28ZE2%29_autoMOBIL_T%C3%BCbingen_2025_DSC_2752.jpg/960px-Nissan_Leaf_%28ZE2%29_autoMOBIL_T%C3%BCbingen_2025_DSC_2752.jpg",
+            "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b3/Nissan_Leaf_%28ZE2%29_autoMOBIL_T%C3%BCbingen_2025_DSC_2766.jpg/960px-Nissan_Leaf_%28ZE2%29_autoMOBIL_T%C3%BCbingen_2025_DSC_2766.jpg",
+            "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2f/Nissan_Leaf_%28ZE2%29_IMG_8770.jpg/960px-Nissan_Leaf_%28ZE2%29_IMG_8770.jpg"
           ],
           baiViet: [
-            "## 71 cars against a plan of 190",
-            "Rimac has finished building the Nevera, its $2.4 million electric hypercar, and says it is not developing a successor, Electrek, Autocar and Design News reported on December 18. Founder Mate Rimac put the final tally at 71 cars — 51 standard Neveras and 20 of the more powerful Nevera R — against original plans for 150 of the first and 40 of the second, a combined 190. Production wrapped up after a run of more than four years at the Rimac Campus near Zagreb, Croatia, with every car delivered to owners across Europe, North America, the Middle East and Asia.",
-            "## The brand stays, the car making stops",
-            "The end of the Nevera is also the end of Rimac as a carmaker in its own right: Rimac Automobili will be preserved inside the wider Rimac Group to look after existing cars and owners, including through its Trailblazers owners club of drives, rallies and gatherings, but no follow-up hypercar is in development. The group’s centre of gravity has already moved elsewhere — to Rimac Technology, which supplies battery and drive systems to other automakers, to the Verne robotaxi division, and to Bugatti Rimac, which will build the hybrid Tourbillon in the same factory outside Zagreb where Nevera production concluded.",
-            "## A small number with an outsized legacy",
-            "Judged purely on volume, 71 cars is barely more than a third of the plan; judged on influence, the Nevera did the job it was built for. The Croatian program turned a small engineering firm into one of the defining names in high-performance electrification, set production-EV performance benchmarks that rivals spent years chasing, and bankrolled the technology business that now sells its hardware to the industry’s biggest brands. Rimac’s own framing is that it set out to show what a car could do with the full potential of electric power, and did it before anyone else. With the line now quiet, the Nevera joins the short list of electric flagships that end with 2026 — rarer, by accident of arithmetic, than its maker ever intended."
+            "## The $30,000 trim is deleted, not repriced",
+            "Nissan has discontinued the entry-level LEAF S+ in the United States, lifting the cheapest 2027 LEAF to $35,190 before a $1,575 destination charge — $36,765 before tax — a $5,200 jump from the $29,990 starting price of the 2026 car, Electrek, Digital Trends and MotorBiscuit reported from Nissan’s December 17 pricing announcement. Most of that jump is mix rather than inflation: the two surviving trims each rose by roughly $1,000, with the SV+ moving from $34,230 to $35,190 and the Platinum+ from $38,990 to $39,990, while the trim underneath them was removed. Nissan describes the two-trim lineup as streamlined and has announced no plan to bring the cheaper version back; remaining 2026 S+ stock is the only route under $30,000.",
+            "## More money, less range, faster home charging",
+            "The trade is awkward on paper. The deleted S+ was also the longest-range LEAF, rated at 303 EPA miles from the same 75 kWh battery all trims share; the new entry SV+ offers 288 miles and the Platinum+ 259 miles, so the cheapest LEAF now costs $5,200 more and travels 15 fewer miles per charge than the car it replaces at the bottom of the range. The one clear hardware gain is home charging: the onboard AC charger rises from 7 kW to 11 kW, cutting a 10–100% Level 2 charge from about 11.5 hours to 7.5 hours. An even cheaper small-battery LEAF S, once planned for the US, was cancelled for 2026 back in February and is absent from the 2027 lineup too.",
+            "## America’s affordable-EV shelf keeps thinning",
+            "The LEAF was one of the last new EVs in America starting near $30,000 with 300 miles of range, and its retreat lands in a market where the federal EV tax credit has already ended and average new-car prices sit far higher. For Nissan, the arithmetic of selling a Japan-built car with a 75 kWh pack at $29,990 evidently no longer worked at the volumes the LEAF now achieves in the US. For shoppers, the comparison set shifts upward: the cheapest LEAF now sits in the mid-$30,000s before tax alongside entry versions of rival compact EVs, and the sub-$30,000, 300-mile new EV effectively disappears from the American market for 2027 unless another maker chooses to fill the gap."
           ],
           nguon: [
-            {
-              ten: "Electrek",
-              link: "https://electrek.co/2026/12/18/rimac-nevera-production-ends-71-electric-hypercars-no-successor/"
-            },
-            {
-              ten: "Autocar",
-              link: "https://www.autocar.co.uk/car-news/new-cars/rimac-ends-car-making-nevera-retires-%E2%80%93-just-71-built"
-            },
-            {
-              ten: "Design News",
-              link: "http://www.designnews.com/automotive-engineering/rimac-ends-nevera-production-shifts-focus-to-bugatti-verne-and-tech-division"
-            }
+            { ten: "Electrek", link: "https://electrek.co/2026/12/17/nissan-leaf-2027-us-price-30000-model-killed/" },
+            { ten: "Digital Trends", link: "https://www.digitaltrends.com/cars/nissan-just-killed-its-base-30000-leaf-now-making-its-cheapest-electric-car-5200-more-expensive/" },
+            { ten: "MotorBiscuit", link: "https://www.motorbiscuit.com/nissan-dropped-the-cheapest-leaf-for-2027-and-the-new-entry-price-is-a-big-jump/" }
           ],
-          gio: "Afternoon, Dec 20"
+          gio: "Evening, Dec 20"
         },
         {
-          tieuDe: "Hyundai Drivers in Europe Can Now Start 20,000+ Tesla Superchargers From Their Own App: No Tesla Account Needed in 26 Countries",
+          tieuDe: "Rivian Opens Orders for a $51,990 R2 Premium With 345 Miles: $6,000 Cheaper Than the Performance and the Longest-Range R2 Yet, While the AWD Slips to 2027 at $54,990",
           anh: [
-            "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ae/Hyundai_IONIQ_5_NE_PE_Heartsping_%282%29.jpg/960px-Hyundai_IONIQ_5_NE_PE_Heartsping_%282%29.jpg",
-            "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ef/Tesla_Supercharger_in_Norway_%282023%29.jpg/960px-Tesla_Supercharger_in_Norway_%282023%29.jpg",
-            "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8b/Tesla-type-2-supercharger-overview-1002.jpg/960px-Tesla-type-2-supercharger-overview-1002.jpg",
-            "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c2/2019_Hyundai_Kona_Electric_front_charging_4.2.18.jpg/960px-2019_Hyundai_Kona_Electric_front_charging_4.2.18.jpg",
-            "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/ca/Tesla_Supercharger_Lyngdal.jpg/960px-Tesla_Supercharger_Lyngdal.jpg"
+            "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/89/2023_Rivian_R1S_Adventure%2C_front_1.29.23.jpg/960px-2023_Rivian_R1S_Adventure%2C_front_1.29.23.jpg",
+            "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d3/2025_Rivian_R1S_Ascend_Tri_Max%2C_front_right%2C_11-21-2025.jpg/960px-2025_Rivian_R1S_Ascend_Tri_Max%2C_front_right%2C_11-21-2025.jpg",
+            "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6a/Rivian_R1S%2C_Howard_Ave%2C_Burlingame.jpg/960px-Rivian_R1S%2C_Howard_Ave%2C_Burlingame.jpg",
+            "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e1/2022_Rivian_R1T_%28in_Glacier_White%29%2C_front_6.21.22.jpg/960px-2022_Rivian_R1T_%28in_Glacier_White%29%2C_front_6.21.22.jpg",
+            "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/67/2022_Rivian_R1T_Adventure_in_Forest_Green%2C_front_left.jpg/960px-2022_Rivian_R1T_Adventure_in_Forest_Green%2C_front_left.jpg"
           ],
           baiViet: [
-            "## The tap changed, not the concrete",
-            "Hyundai has integrated more than 20,000 Tesla Superchargers in Europe into its Charge myHyundai service, so Hyundai EV drivers in 26 countries can find, authorise and start those chargers inside Hyundai’s own app and card instead of registering in Tesla’s app, InsideEVs, electrive and Hyundai Motor Europe’s December 16 announcement reported. The stalls themselves are not new — they are Superchargers Tesla had already opened to all makes — but the separate Tesla account is no longer needed. Registered Charge myHyundai users get the sites automatically with no opt-in, and the addition lifts the service’s DC fast-charging reach in those markets above 287,000 points, within a wider network of more than 1.2 million charge points across 28 European countries under one contract.",
-            "## Norway gains 25%, Tesla becomes the biggest name on the card",
-            "The Nordic markets gain most: available DC points in the service rise 25% in Norway, 16% in Finland, 14% in Sweden and 11% in Denmark, while France, Germany and Norway add the most stalls in raw numbers. In Norway and Sweden, Tesla is now the largest DC fast-charging operator inside Charge myHyundai; in Finland, France, Germany and the Netherlands it ranks in the top three. Two limits matter: Supercharger sites reserved for Tesla drivers stay excluded from both the offer and the count, and connector compatibility still depends on the vehicle model — availability and timing also vary by market, Hyundai warns.",
-            "## Roaming is becoming the charging product",
-            "Charge myHyundai is operated by Berlin-based Digital Charging Solutions, the BMW–Mercedes-Benz–BP joint venture, and Hyundai is the first DCS customer to announce Tesla Supercharger integration — though electrive notes DCS’s Charge Now FAQ now lists Tesla stations as part of that network too, except in Liechtenstein, Latvia and Bulgaria. The move mirrors the US, where Hyundai drivers gained access to more than 20,000 Superchargers in March 2025 via NACS adapters. For drivers of the Inster, Kona Electric, Ioniq 5, Ioniq 6, Ioniq 9 and the new Ioniq 3, the practical change is one app, one card and one bill across networks that used to demand separate accounts — roaming, rather than new hardware, is where charging convenience is now being won."
+            "## One motor less, $6,000 less, 15 miles more",
+            "Rivian began inviting reservation holders on December 15 to order a rear-wheel-drive R2 Premium starting at $51,990 before a $1,495 destination fee — $53,485 all-in before tax — undercutting the R2 Performance Launch Package that had been the only orderable R2 by $6,000, InsideEVs, Notebookcheck and MotorQuant reported. Dropping the front motor leaves a single rear unit with 365 horsepower and 344 lb-ft, a 5.6-second 0–60 mph time, and up to 345 miles of Rivian-estimated range on 20-inch wheels, 15 miles more than the 330-mile EPA estimate of the dual-motor versions and the longest range in the R2 lineup. Invitations are rolling out in waves, with early cars in Esker Silver over black interiors.",
+            "## The AWD Premium got later and $1,000 dearer",
+            "The cheaper car comes with a reshuffle behind it. The dual-motor R2 Premium AWD, previously listed for late 2026 at $53,990, now arrives in 2027 at $54,990, offering 450 horsepower, 330 miles and a 4.6-second sprint; the Performance stays at $57,990 with 656 horsepower, 3.6 seconds, the tow package and lifetime Autonomy+ access that Premium buyers do not get. Towing capacity on the Premium is 3,500 lb against the Performance’s 4,400 lb. Below them, the ladder still promises a Standard R2 at $44,990 in 2027, with a longer-range Standard at $48,490 also listed — but neither can be ordered yet, so $51,990 is the real entry price today.",
+            "## Why the order of trims matters",
+            "Launching an expensive Performance first and walking the price down is standard EV practice, but Rivian’s sequence is now doing real work: each step down widens the buyer pool for the model the company needs to sell in volume, and making the cheapest version also the longest-range one gives efficiency-minded shoppers a reason to choose it rather than merely settle for it. The caveats are timing and technology — early R2s will not get an upgrade path to the RAP1 autonomy computer and lidar Rivian plans for customer cars in the first half of 2027, InsideEVs noted, so buyers ordering the $51,990 car now are trading future driver-assistance hardware for price and range. Whether the $44,990 Standard lands on schedule in 2027 will decide if the R2 truly reaches the mass-market bracket its launch pricing promised."
           ],
           nguon: [
-            {
-              ten: "InsideEVs",
-              link: "https://insideevs.com/news/819330/tesla-supercharger-europe-charge-myhyundai"
-            },
-            {
-              ten: "electrive",
-              link: "https://www.electrive.com/2026/12/17/hyundai-adds-tesla-superchargers-to-european-charging-service/"
-            },
-            {
-              ten: "The EV Report (Hyundai announcement)",
-              link: "https://theevreport.com/hyundai-tesla-supercharger-europe-charge-myhyundai"
-            }
+            { ten: "InsideEVs", link: "https://insideevs.com/news/818952/rivian-r2-premium-trim-avaialble" },
+            { ten: "Notebookcheck", link: "https://www.notebookcheck.net/Rivian-launches-cheapest-R2-SUV-with-longer-range.1480643.0.html" },
+            { ten: "MotorQuant", link: "https://www.motorquant.com/news/rivian-r2-premium-rwd-opens-at-51990-with-345-mile-range/" }
           ],
-          gio: "Morning, Dec 20"
+          gio: "Morning, Dec 21"
         }
       ]
     }
