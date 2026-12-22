@@ -17,12 +17,82 @@
 // turns those lines into H2 subheadings. Articles missing anh still
 // render (placeholder cover), but new articles must not omit it.
 window.TIN_TUC = {
-  "capNhat": "Tuesday, December 22, 2026 — afternoon edition",
+  "capNhat": "Wednesday, December 23, 2026 — morning edition",
   "nhom": [
     {
       "id": "thi-truong-chinh-sach",
       "ten": "📊 Vehicle Market & Policy",
       "tin": [
+        {
+          "anh": [
+            "https://www.electrive.com/media/2024/03/northvolt-drei-heide-2024-01-min-1400x933.jpg",
+            "https://www.electrive.com/media/2025/07/lyten-headquarters-2025-cropped-1400x933.jpeg",
+            "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/99/Northvolt_Ett_juni_2021.jpg/960px-Northvolt_Ett_juni_2021.jpg",
+            "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/12/Wind_turbines_Fehmarn.jpg/960px-Wind_turbines_Fehmarn.jpg",
+            "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/66/2024-10-16_Buesum_Supermond-01.jpg/960px-2024-10-16_Buesum_Supermond-01.jpg"
+          ],
+          "baiViet": [
+            "The unfinished Northvolt Drei site near Heide in northern Germany has a new owner in waiting. Lyten said on 21 December 2026 that it had signed a definitive purchase agreement on 18 December to acquire the Northvolt Drei assets, covering the 110-hectare site, adjoining land and associated assets. The agreement was signed by Lyten and its newly formed German company Lyten GmbH together with Northvolt Drei Project GmbH and LG Batterie GmbH as trustee shareholder, following an exclusive memorandum of understanding reached in July 2026.",
+            "## A gigafactory plan becomes a broader industrial hub",
+            "Lyten is not simply reviving Northvolt's original single-purpose plan for a large electric-vehicle battery cell plant. Instead, the US company says it wants to create a Lyten Industrial Hub powered by renewable energy available in the region, combining battery-system manufacturing for autonomous systems, energy storage and mobility with other industrial production and AI data-centre infrastructure. Its current roadmap foresees more than 1,000 jobs, and Lyten says it has already invested in the first phase of power-infrastructure expansion and secured additional grid-connection capacity.",
+            "That broader concept is also where local scrutiny has concentrated. Electrive reported that the data centre is expected to come first, with battery production later, and that critics in the Schleswig-Holstein state parliament have questioned whether the purchase contract legally obliges Lyten to build a battery factory at all. The job target is also well below the roughly 3,000 positions Northvolt once envisaged for Heide, a reminder that the rescue preserves the site's industrial future without restoring the original scale of the project.",
+            "## Price, public money and the conditions still ahead",
+            "Lyten did not disclose the purchase price. German reporting cited by electrive put the figure at around 60 million euros, after negotiations involving Northvolt, Lyten and Germany's state-owned KfW bank, alongside the Schleswig-Holstein and federal governments. German foreign-direct-investment clearance has already been obtained, but completion remains subject to remaining regulatory and customary closing conditions, and Lyten expects to close the transaction in the first half of 2027 rather than immediately.",
+            "Employees of Northvolt Drei Project GmbH are expected to transfer to Lyten GmbH when the deal closes, and Lyten says it has funded the cost of preserving the assets, including salaries, since July. For Europe's battery industry, the significance is less that one site has changed hands than that a failed flagship project is being repackaged around several revenue streams at once: batteries, third-party manufacturing and AI computing. Whether that diversification makes Heide more resilient than the original gigafactory bet will depend on permits, power upgrades and how much battery production ultimately follows the data-centre phase.",
+            "## Why the Heide reset matters for EV supply chains",
+            "Northvolt Drei was meant to show that Europe could build homegrown battery capacity at scale for electric cars. Its collapse left prepared land, grid work and political exposure in a region rich in wind power but short of completed cell production. Lyten's plan keeps mobility batteries inside the mix while no longer depending on them alone, reflecting a harsher market in which European cell projects must compete for capital with energy storage and AI infrastructure as well as with established Asian battery makers."
+          ],
+          "nguon": [
+            {
+              "link": "https://lyten.com/2026/12/21/lyten-signs-definitive-agreement-to-acquire-northvolt-drei-assets-in-germany/",
+              "ten": "Lyten"
+            },
+            {
+              "link": "https://www.electrive.com/2026/12/18/lyten-to-build-data-centre-on-northvolt-site/",
+              "ten": "electrive"
+            },
+            {
+              "link": "https://renewablesnow.com/news/lyten-finalises-agreement-for-northvolt-site-in-germany-1307235/",
+              "ten": "Renewables Now"
+            }
+          ],
+          "tieuDe": "Lyten Signs Deal for Northvolt's 110-Hectare Heide Site in Germany, Targeting More Than 1,000 Jobs and a Battery-Plus-AI Hub by 2027"
+        },
+        {
+          "anh": [
+            "https://autoscoop.in/wp-content/uploads/2026/12/maruti-fire-representative-1600x900-1024x576.jpg",
+            "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8e/Suzuki_Swift_%282024%29_hybrid_DSC_7921.jpg/960px-Suzuki_Swift_%282024%29_hybrid_DSC_7921.jpg",
+            "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/85/Suzuki_Swift_%282024%29_hybrid_DSC_7924.jpg/960px-Suzuki_Swift_%282024%29_hybrid_DSC_7924.jpg",
+            "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6a/Suzuki_Baleno_GLX_UAE_02_%28cropped%29.jpg/960px-Suzuki_Baleno_GLX_UAE_02_%28cropped%29.jpg",
+            "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a6/Suzuki_Swift_%28A2L%29_Pre-Facelift.jpg/960px-Suzuki_Swift_%28A2L%29_Pre-Facelift.jpg"
+          ],
+          "baiViet": [
+            "India's largest carmaker has put a number on the disruption caused by a fire at one of its component suppliers. Maruti Suzuki said on 22 December 2026 that production in the 2026-27 fiscal year could be affected by a maximum of approximately 35,000 vehicles, ten days after the 12 December fire disrupted component supplies to its factories in Haryana. Reuters reported the estimate from the company's regulatory filing, while Indian business outlets identified the supplier as Krishna Maruti, a plastic-parts maker at Bhangrola near IMT Manesar in Gurugram.",
+            "## A 35,000-unit hit against a much larger production base",
+            "The shortfall is material for customers waiting for cars, but it is a small share of Maruti Suzuki's total capacity. Moneycontrol calculated the estimate at about 1.2 percent of annual installed capacity of 2.9 million vehicles, and the company said it would work to minimise the impact while organising component supplies with the supplier. No loss of life or human injury was reported, according to the filing summarised by Moneycontrol.",
+            "The timing nevertheless adds pressure to an already stretched order book. The Hindu BusinessLine reported that Maruti Suzuki had 225,000 pending bookings at the end of November, after building 1.766 million vehicles between April and November and 2.307 million in the previous fiscal year. Monthly production had recently run between about 206,000 and 260,000 units, so a 35,000-vehicle loss equates to only a fraction of one month's output, but it lands while the company is trying to clear demand rather than chase it.",
+            "## Haryana plants exposed, Gujarat unaffected",
+            "The geography of Maruti Suzuki's factory network explains both the risk and the limit of the disruption. Its three Haryana plants at Gurugram, Manesar and Kharkhoda sit close to the affected supplier cluster, with Manesar rated at about 900,000 units a year and Gurugram and Kharkhoda at roughly 500,000 each. Production at the Hansalpur plant in Gujarat, by contrast, was reported to be unaffected, giving the company a large southern base that can keep building while Haryana supply is restored.",
+            "Business Today placed the incident inside a wider expansion story: Maruti Suzuki has lifted annual capacity to 2.9 million units, aims for 4 million by FY2031, and sources around 91 percent of component value from Indian suppliers. That deep local supplier base supports cost control and exports, but the Krishna Maruti fire shows how a single plastics-parts facility can still ripple into national output when several high-volume plants depend on the same industrial belt.",
+            "## What buyers and investors should watch next",
+            "Maruti Suzuki has not presented 35,000 units as a fixed loss; it is a maximum estimate based on the current assessment, and the final figure will depend on how quickly alternative component supplies are organised and normal production resumes. For buyers, the practical question is whether waiting periods lengthen on Haryana-built models. For investors, the test is whether the company can recover the lost volume later in the fiscal year without overtime costs or model-mix disruption erasing the benefit of its capacity expansion."
+          ],
+          "nguon": [
+            {
+              "link": "https://www.reuters.com/world/india/indias-maruti-suzuki-flags-35000-units-production-hit-after-fire-supplier-2026-12-22/",
+              "ten": "Reuters"
+            },
+            {
+              "link": "https://www.thehindubusinessline.com/companies/maruti-suzukis-fy27-production-at-risk-supplier-fire-may-impact-up-to-35000-vehicles/article71845240.ece",
+              "ten": "The Hindu BusinessLine"
+            },
+            {
+              "link": "https://www.businesstoday.in/amp/auto/story/maruti-suzuki-expects-35000-unit-production-loss-in-fy27-due-to-supplier-fire-575156-2026-12-22",
+              "ten": "Business Today"
+            }
+          ],
+          "tieuDe": "Maruti Suzuki Warns Supplier Fire Could Cut Up to 35,000 Vehicles From FY2026-27 Output as 225,000 Orders Wait"
+        },
         {
           "tieuDe": "Fully Electric Cars Pass 25% of Global New Car Sales for the First Time: 25.6% in November as China Tops 50% Pure-EV Share and the US Ranks 51st at 6.18%, Ember Data Shows",
           "anh": [
@@ -50,66 +120,6 @@ window.TIN_TUC = {
               "link": "https://motorquant.com/news/pure-evs-pass-25-percent-of-global-car-sales-for-first-time-in-november/"
             }
           ]
-        },
-        {
-          "tieuDe": "US New EV Sales to Fall 24% to 971,000 in 2026, Below One Million After the Tax Credit Ended: Q4 Rebounds 4.7% and Used EV Sales Climb 26% to 473,000, Cox Automotive Forecasts",
-          "anh": [
-            "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d4/Tesla_Model_3_at_BP_Pulse_charging_station_at_night%2C_Moonah%2C_Tasmania.jpg/960px-Tesla_Model_3_at_BP_Pulse_charging_station_at_night%2C_Moonah%2C_Tasmania.jpg",
-            "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/86/Hyundai_Ioniq_5_charging_at_Davis_Square_November_2025_1.jpg/960px-Hyundai_Ioniq_5_charging_at_Davis_Square_November_2025_1.jpg",
-            "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9d/Blink_charging_station_at_night_at_library_-_Hillsboro%2C_Oregon.JPG/960px-Blink_charging_station_at_night_at_library_-_Hillsboro%2C_Oregon.JPG",
-            "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/57/Tesla_auto_bots.jpg/960px-Tesla_auto_bots.jpg",
-            "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/57/E-Car_Plug_GB20234.2-2015.jpg/960px-E-Car_Plug_GB20234.2-2015.jpg"
-          ],
-          "baiViet": [
-            "## Below one million in the first full post-credit year",
-            "US new electric vehicle sales are on track to fall 24% in 2026 to roughly 971,000 units, slipping below the one-million mark in the first full year after the $7,500 federal EV tax credit expired in September 2025, InsideEVs and MotorQuant reported on 22 December from a Cox Automotive forecast. Across all powertrains, Cox projects total US new vehicle sales of 16.1 million in 2026, down about 1.6% from 2025 — a year swollen by buyers rushing to use the expiring incentive. “The takeaway is that consumers are looking for ways to lower their fuel costs, but that doesn’t necessarily mean moving to a fully electric vehicle,” said Stephanie Valdez Streaty, Cox Automotive’s director of industry insights.",
-            "## A fourth-quarter stabilisation",
-            "The full-year retreat masks a steadier finish: Cox expects fourth-quarter new EV sales to rise 4.7% year over year to approximately 245,000 units, lifting EV share to 6.2% of total US vehicle sales from 5.8% in the fourth quarter of 2025. Tesla remains the dominant US EV seller even as its January-through-November volume fell about 11% — its share of the shrinking market grew from roughly 45% to more than 54%, with Cox forecasting about 529,077 Tesla sales for the year, down 10.2%. The market is thus becoming more concentrated at the same time as it contracts.",
-            "## Used EVs carry the growth",
-            "The clearest growth is second-hand: Cox forecasts nearly 129,000 used EV sales in the fourth quarter alone, up 2.2% from the third quarter and nearly 62% from a year earlier, taking full-year used EV sales to approximately 473,000, up 26% on 2025. Analysts frame 2026 as a reset to a post-incentive baseline rather than a permanent stall, with budget-conscious shoppers entering through the used market while new-EV demand stabilises — a pattern that matters for fuel demand, since every used EV sold still displaces a petrol car’s running costs."
-          ],
-          "nguon": [
-            {
-              "ten": "InsideEVs",
-              "link": "https://insideevs.com/news/819674/us-ev-sales-forecast-down-2026/"
-            },
-            {
-              "ten": "MotorQuant",
-              "link": "https://www.motorquant.com/news/cox-automotive-sees-us-new-ev-sales-falling-24-percent-to-971000-in-2026/"
-            }
-          ]
-        },
-        {
-          "tieuDe": "EU “Made in Europe” and Car CO2 Talks Collapse, Pushed Into 2027: Ireland Concedes Defeat After Six Months, Lithuania Inherits the 2035 Ban Fight",
-          "anh": [
-            "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9d/Volkswagen_ID.3_%282023%29_Automesse_Ludwigsburg_2023_1X7A0002.jpg/960px-Volkswagen_ID.3_%282023%29_Automesse_Ludwigsburg_2023_1X7A0002.jpg",
-            "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4e/Volkswagen_ID.3_%282023%29_IMG_7973.jpg/960px-Volkswagen_ID.3_%282023%29_IMG_7973.jpg",
-            "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/57/Tesla_auto_bots.jpg/960px-Tesla_auto_bots.jpg",
-            "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/57/E-Car_Plug_GB20234.2-2015.jpg/960px-E-Car_Plug_GB20234.2-2015.jpg",
-            "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9b/VW_ID.3%2C_Almaty_%28P1180213%29.jpg/960px-VW_ID.3%2C_Almaty_%28P1180213%29.jpg"
-          ],
-          "baiViet": [
-            "## Six months of talks, no compromise",
-            "Negotiations among EU member states on “Made in Europe” local-content rules and car CO2 emissions targets collapsed on Monday 21 December after months of debate, Reuters reported, holding back legislation meant to preserve EU manufacturing and drive its green agenda. Ireland, which holds the EU’s rotating six-month presidency, conceded defeat after seeking a breakthrough on how quickly the auto industry must cut new-car emissions and whether public funds should support foreign-made EVs. “After six months of detailed, consultative work with member states, we came very close to agreement. However, compromise could not be found,” the Irish presidency said; Lithuania, taking over for the first half of 2027, inherits both files.",
-            "## Trusted partners and biofuel cars split the bloc",
-            "One fault line is which countries count as trusted partners under the Industrial Accelerator Act, which sets “Made in Europe” and low-carbon requirements for products eligible for public purchases and subsidy schemes across steel, clean tech and EVs. There is general consensus to include European countries such as Britain, but divisions remain over whether Japanese and South Korean components should qualify. The second fault line is whether automakers may count VEEFs — vehicles running exclusively on eligible fuels — as zero-emission cars toward CO2 targets such as a 90% cut by 2035; Ireland had proposed capping them at 4% of a fleet, while a France–Germany–Italy text pushed the share far higher.",
-            "## What stays in force meanwhile",
-            "Without a Council position, final talks with the European Parliament cannot start, so current EU law — a 100% CO2 reduction for new cars by 2035, effectively ending new petrol and diesel sales — remains the default. One EU diplomat told Reuters it was hard to see the legislation moving anytime soon. For carmakers planning model line-ups and battery investments, the collapse extends regulatory uncertainty into 2027, with the next ambassadors’ meeting expected in mid-January under Lithuania’s presidency."
-          ],
-          "nguon": [
-            {
-              "ten": "Reuters",
-              "link": "https://www.reuters.com/world/china/eu-talks-made-europe-rules-car-co2-targets-collapse-2026-12-21/"
-            },
-            {
-              "ten": "Euronext (Reuters)",
-              "link": "https://live.euronext.com/en/financial-news/eu-talks-made-europe-rules-and-car-co2-targets-collapse"
-            },
-            {
-              "ten": "MotorQuant",
-              "link": "https://motorquant.com/news/eu-governments-stall-2035-car-co2-revision-and-ev-subsidy-rules-into-2027/"
-            }
-          ]
         }
       ]
     },
@@ -117,6 +127,41 @@ window.TIN_TUC = {
       "id": "cong-nghe-mau-moi",
       "ten": "🔋 Technology & New Models",
       "tin": [
+        {
+          "anh": [
+            "https://media.whichcar.com.au/uploads/2026/12/GWM-V8X-1.jpeg",
+            "https://carnewschina.com/wp-content/uploads/2026/12/wey_v8x-1-800x450.jpg",
+            "https://carnewschina.com/wp-content/uploads/2026/12/wey_v9x-6-800x450.jpg",
+            "https://carnewschina.com/wp-content/uploads/2026/12/wey_v9x-800x450.jpg",
+            "https://carnewschina.com/wp-content/uploads/2026/12/wey_v8x-3-800x450.jpg"
+          ],
+          "baiViet": [
+            "Semi-solid-state batteries have moved from laboratory promise to a showroom price list in China. Great Wall Motor launched all-electric versions of its premium Wey V8X and V9X SUVs on 18 December 2026, both using a 100 kWh hybrid solid-liquid battery supplied by Svolt Energy. WhichCar reported the launch on 21 December as another step toward mass-produced solid-state technology, while CarNewsChina and EV-Route detailed prices starting at 279,800 yuan for the five-seat V8X and 359,800 yuan for the larger six-seat V9X, before limited-time discounts.",
+            "## 100 kWh, 900 volts and a 10.6-minute charge claim",
+            "The technical headline is the combination of battery chemistry and charging speed. Both SUVs use a 900-volt electrical architecture, and GWM claims a 10-to-80-percent charge in 10.6 minutes, with up to 260 km of range added in five minutes in suitable conditions. The V8X is rated at 665 km on China's CLTC cycle and the heavier V9X at 650 km, figures that should be read as lenient-cycle manufacturer claims rather than independently verified real-world range.",
+            "Performance is firmly in flagship territory. Dual motors give both models 540 kW, or about 724 hp, and 667 Nm of torque, enough for claimed 0-100 km/h times of 4.0 seconds in the V8X and 4.5 seconds in the V9X. The V8X measures 5,125 mm long with a 3,050 mm wheelbase, while the V9X stretches to 5,299 mm with a 3,150 mm wheelbase and a 2+2+2 six-seat layout, positioning the pair against large premium electric SUVs rather than mainstream family crossovers.",
+            "## What semi-solid means, and what it does not",
+            "The pack, marketed as Dragon Armor or Dragon Scale Armour depending on translation, is not an all-solid-state battery. Reports describe a ternary lithium unit using a transfer-printed solid-electrolyte separator alongside liquid electrolyte, a hybrid approach intended to improve safety while remaining manufacturable at scale. GWM claims cells can withstand temperatures up to 155 degrees Celsius and that underbody impact protection is six times China's national-standard requirement, with Svolt having begun mass production in Changzhou in late October.",
+            "Those safety and charging numbers come from the manufacturer and have not yet been independently tested, a caveat that matters because semi-solid designs vary widely in how much solid material they actually contain. Even so, putting the technology into two production SUVs at roughly 41,700 to 53,700 US dollars before discounts is a meaningful industrial signal: the contest is shifting from who can announce solid-state research to who can ship a safer, faster-charging pack in a car customers can order.",
+            "## Premium equipment, uncertain export path",
+            "Inside, the Wey pair lean into China's software-heavy premium formula, with large touchscreens, head-up displays, LiDAR-based driver assistance and, in the V9X, rear-wheel steering, captain's chairs and a 31-speaker audio system. Neither model has been confirmed for Australia, Europe or the United States in the reports, so the immediate impact is domestic. The wider lesson for global rivals is that Chinese brands are now using battery architecture itself, not just screen size or price, as the differentiator in large electric SUVs."
+          ],
+          "nguon": [
+            {
+              "link": "https://www.whichcar.com.au/news/gwm-semi-solid-state-battery-breakthrough-two-models-sale-v8x-v9x",
+              "ten": "WhichCar"
+            },
+            {
+              "link": "https://carnewschina.com/2026/12/18/gwm-launched-bev-variants-of-the-wey-v9x-and-v8x-with-semi-solid-state-batteries/",
+              "ten": "CarNewsChina"
+            },
+            {
+              "link": "https://www.ev-route.com/en/articles/wey-v8x-es-v9x-fel-szilardtest-akkumulatorral-es-kiterjesztett-garanciaval-erkeznek-kinaba",
+              "ten": "EV-Route"
+            }
+          ],
+          "tieuDe": "GWM Wey V8X and V9X Put 100 kWh Semi-Solid Batteries on Sale in China With 665 km Range and 10.6-Minute Fast Charging"
+        },
         {
           "tieuDe": "Slate Starts Building Its $24,950 Analog Electric Pickup in Indiana: No Touchscreen, Crank Windows, 205 Miles of Range, First Deliveries Promised by the End of 2026",
           "anh": [
@@ -142,33 +187,6 @@ window.TIN_TUC = {
             {
               "ten": "Notebookcheck",
               "link": "https://www.notebookcheck.net/Affordable-electric-pickup-truck-with-no-touchscreen-enters-production-in-the-US.1485903.0.html"
-            }
-          ]
-        },
-        {
-          "tieuDe": "Kia EV4 Black Edition and Black-Line Go on Sale in Germany From €40,580: Blacked-Out Badges, 19-Inch Wheels, Same 58.3 and 81.4 kWh Batteries With Up to 625 km WLTP",
-          "anh": [
-            "https://electrek.co/wp-content/uploads/sites/3/2026/12/Kia-EV4-Black-Edition.jpeg?quality=82&strip=all",
-            "https://electrek.co/wp-content/uploads/sites/3/2026/12/kia-ev4-gt-line-side.jpeg?quality=82&strip=all&w=1400",
-            "https://electrek.co/wp-content/uploads/sites/3/2026/12/Kia-EV4-Black-Edition-interior.jpeg?quality=82&strip=all",
-            "https://electrek.co/wp-content/uploads/sites/3/2025/09/Kia-EV4-hatch-GT-Line.jpeg?quality=82&strip=all"
-          ],
-          "baiViet": [
-            "## Two blacked-out variants, no extra power",
-            "Kia has added two blacked-out versions of its EV4 electric hatchback, Electrek reported on 21 December, with EV-focused outlets carrying the same launch details. The Black Edition builds on the Earth Launch Edition and adds black Kia and EV4 badges, black exterior mirrors, 19-inch wheels and a black headliner, plus an optional contrasting black roof previously reserved for the range-topping EV4 GT. The sportier Black-Line builds on the GT-Line trim with the same darkened badges and optional two-tone exterior, while its biggest upgrade is inside: semi-bucket seats inspired by the EV4 GT, trimmed in black and off-white with GT-Line branding.",
-            "## Familiar batteries, long range",
-            "Neither variant brings additional performance. The EV4 keeps its single-motor setup with two battery options, 58.3 kWh and 81.4 kWh; the larger pack delivers up to 388 miles (625 km) of WLTP range depending on configuration, and DC fast charging from 10% to 80% takes about 31 minutes. Inside, a nearly 30-inch panoramic display stretches across the dash, combining a 12.3-inch instrument cluster, a 12.3-inch infotainment screen and a 5.3-inch climate touchscreen.",
-            "## German pricing and where the EV4 sells",
-            "In Germany the standard EV4 Air with the 58.3 kWh battery starts at €37,590, the new Black Edition with the same battery from €40,580, and the GT-Line with the 81.4 kWh battery from €49,440 — positioning the Black Edition in the gap between entry and sporty trims. Kia sells the EV4 in Europe, the UK, Canada, South Korea and other global markets but not the US, where its electric line-up instead runs from the smaller EV3 through the Niro EV and EV6 to the three-row EV9."
-          ],
-          "nguon": [
-            {
-              "ten": "Electrek",
-              "link": "https://electrek.co/2026/12/21/kia-takes-electric-hatch-dark-side-new-black-edition/"
-            },
-            {
-              "ten": "EVBytes",
-              "link": "https://evbytes.net/news/2026-12-21-kia-takes-its-electric-hatch-to-the-dark-side-with-the-new-b/"
             }
           ]
         }
