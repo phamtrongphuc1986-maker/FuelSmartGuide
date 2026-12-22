@@ -17,12 +17,68 @@
 // turns those lines into H2 subheadings. Articles missing anh still
 // render (placeholder cover), but new articles must not omit it.
 window.TIN_TUC = {
-  "capNhat": "Tuesday, December 22, 2026 — morning edition",
+  "capNhat": "Tuesday, December 22, 2026 — afternoon edition",
   "nhom": [
     {
       "id": "thi-truong-chinh-sach",
       "ten": "📊 Vehicle Market & Policy",
       "tin": [
+        {
+          "tieuDe": "Fully Electric Cars Pass 25% of Global New Car Sales for the First Time: 25.6% in November as China Tops 50% Pure-EV Share and the US Ranks 51st at 6.18%, Ember Data Shows",
+          "anh": [
+            "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/60/2022_BYD_Seal.jpg/960px-2022_BYD_Seal.jpg",
+            "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/ff/BYD_Seal_IAA_2023_1X7A0371.jpg/960px-BYD_Seal_IAA_2023_1X7A0371.jpg",
+            "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/22/2020_Volkswagen_ID.3_1st_Front.jpg/960px-2020_Volkswagen_ID.3_1st_Front.jpg",
+            "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/41/Cupra_Born_IAA_2021_1X7A0254.jpg/960px-Cupra_Born_IAA_2021_1X7A0254.jpg",
+            "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7e/2019_BMW_i3_%28Giga_Turbine_style_429_wheel%29.jpg/960px-2019_BMW_i3_%28Giga_Turbine_style_429_wheel%29.jpg"
+          ],
+          "baiViet": [
+            "## A quarter of the world’s new cars, with a plug on a third",
+            "Battery-electric vehicles accounted for 25.6% of all new passenger cars sold worldwide in November 2026, passing a quarter of the global market for the first time and beating the previous record of 23% set in September, InsideEVs and MotorQuant reported from data released on 21 December by energy think tank Ember. Plug-in hybrids added another 8.56%, so roughly 34% of new cars sold globally had a plug. About 1.6 million battery-electric cars were registered in the month, alongside 558,741 plug-in hybrids and 4.3 million combustion and conventional-hybrid vehicles; Ember’s tally covers 59 countries that made up more than 80% of global car sales in 2025.",
+            "## China crosses half, combustion halves",
+            "China drove the milestone: fully electric cars took more than half of its new car sales in a single month for the first time, with a record 899,000 sold in November against roughly 471,000 combustion cars. That happened even as China’s overall new car sales fell 23.1% year over year, according to China Passenger Car Association data cited by Reuters — the decline concentrated in petrol models while EVs kept gaining. Over the twelve months to November, China bought about 7.6 million battery-electric cars, a 40.5% share ranking only 12th worldwide by share but towering over every market by volume; Ember analyst Euan Graham said the momentum confirms China’s EV market is now truly driven by consumers.",
+            "## Leaders, laggards and the fuel implication",
+            "By twelve-month share, Norway led the world at 97.9%, followed by Hong Kong at 88.8%, Denmark at 82.8%, Nepal at 76.7% and Singapore at 61.3%, while the United States ranked 51st at just 6.18% despite being the second-largest EV market by volume with 987,480 sold. Europe also accelerated, with EV sales up 34% year on year in November on sharp gains in France and Germany. Ember argues promoting EVs is the single most effective measure to cut fossil-fuel dependence — and with one in four new cars now fully electric, each month at this share permanently removes a slice of future petrol and diesel demand."
+          ],
+          "nguon": [
+            {
+              "ten": "InsideEVs",
+              "link": "https://insideevs.com/news/819654/ev-sales-record-global-november/"
+            },
+            {
+              "ten": "MotorQuant",
+              "link": "https://motorquant.com/news/pure-evs-pass-25-percent-of-global-car-sales-for-first-time-in-november/"
+            }
+          ]
+        },
+        {
+          "tieuDe": "US New EV Sales to Fall 24% to 971,000 in 2026, Below One Million After the Tax Credit Ended: Q4 Rebounds 4.7% and Used EV Sales Climb 26% to 473,000, Cox Automotive Forecasts",
+          "anh": [
+            "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d4/Tesla_Model_3_at_BP_Pulse_charging_station_at_night%2C_Moonah%2C_Tasmania.jpg/960px-Tesla_Model_3_at_BP_Pulse_charging_station_at_night%2C_Moonah%2C_Tasmania.jpg",
+            "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/86/Hyundai_Ioniq_5_charging_at_Davis_Square_November_2025_1.jpg/960px-Hyundai_Ioniq_5_charging_at_Davis_Square_November_2025_1.jpg",
+            "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9d/Blink_charging_station_at_night_at_library_-_Hillsboro%2C_Oregon.JPG/960px-Blink_charging_station_at_night_at_library_-_Hillsboro%2C_Oregon.JPG",
+            "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/57/Tesla_auto_bots.jpg/960px-Tesla_auto_bots.jpg",
+            "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/57/E-Car_Plug_GB20234.2-2015.jpg/960px-E-Car_Plug_GB20234.2-2015.jpg"
+          ],
+          "baiViet": [
+            "## Below one million in the first full post-credit year",
+            "US new electric vehicle sales are on track to fall 24% in 2026 to roughly 971,000 units, slipping below the one-million mark in the first full year after the $7,500 federal EV tax credit expired in September 2025, InsideEVs and MotorQuant reported on 22 December from a Cox Automotive forecast. Across all powertrains, Cox projects total US new vehicle sales of 16.1 million in 2026, down about 1.6% from 2025 — a year swollen by buyers rushing to use the expiring incentive. “The takeaway is that consumers are looking for ways to lower their fuel costs, but that doesn’t necessarily mean moving to a fully electric vehicle,” said Stephanie Valdez Streaty, Cox Automotive’s director of industry insights.",
+            "## A fourth-quarter stabilisation",
+            "The full-year retreat masks a steadier finish: Cox expects fourth-quarter new EV sales to rise 4.7% year over year to approximately 245,000 units, lifting EV share to 6.2% of total US vehicle sales from 5.8% in the fourth quarter of 2025. Tesla remains the dominant US EV seller even as its January-through-November volume fell about 11% — its share of the shrinking market grew from roughly 45% to more than 54%, with Cox forecasting about 529,077 Tesla sales for the year, down 10.2%. The market is thus becoming more concentrated at the same time as it contracts.",
+            "## Used EVs carry the growth",
+            "The clearest growth is second-hand: Cox forecasts nearly 129,000 used EV sales in the fourth quarter alone, up 2.2% from the third quarter and nearly 62% from a year earlier, taking full-year used EV sales to approximately 473,000, up 26% on 2025. Analysts frame 2026 as a reset to a post-incentive baseline rather than a permanent stall, with budget-conscious shoppers entering through the used market while new-EV demand stabilises — a pattern that matters for fuel demand, since every used EV sold still displaces a petrol car’s running costs."
+          ],
+          "nguon": [
+            {
+              "ten": "InsideEVs",
+              "link": "https://insideevs.com/news/819674/us-ev-sales-forecast-down-2026/"
+            },
+            {
+              "ten": "MotorQuant",
+              "link": "https://www.motorquant.com/news/cox-automotive-sees-us-new-ev-sales-falling-24-percent-to-971000-in-2026/"
+            }
+          ]
+        },
         {
           "tieuDe": "EU “Made in Europe” and Car CO2 Talks Collapse, Pushed Into 2027: Ireland Concedes Defeat After Six Months, Lithuania Inherits the 2035 Ban Fight",
           "anh": [
@@ -54,71 +110,6 @@ window.TIN_TUC = {
               "link": "https://motorquant.com/news/eu-governments-stall-2035-car-co2-revision-and-ev-subsidy-rules-into-2027/"
             }
           ]
-        },
-        {
-          "tieuDe": "EU and Britain Delay EV Trade Rules Two Years to Dodge 10% Tariffs: 2026 Supplier Declarations Stay Valid Through 2028, ACEA Puts the Avoided Bill at €3 Billion",
-          "anh": [
-            "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/22/2020_Volkswagen_ID.3_1st_Front.jpg/960px-2020_Volkswagen_ID.3_1st_Front.jpg",
-            "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/41/Cupra_Born_IAA_2021_1X7A0254.jpg/960px-Cupra_Born_IAA_2021_1X7A0254.jpg",
-            "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2d/Paris%2C_Ladestation_--_2014_--_1663.jpg/960px-Paris%2C_Ladestation_--_2014_--_1663.jpg",
-            "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f2/Paris%2C_Ladestation_--_2014_--_1664.jpg/960px-Paris%2C_Ladestation_--_2014_--_1664.jpg",
-            "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7e/2019_BMW_i3_%28Giga_Turbine_style_429_wheel%29.jpg/960px-2019_BMW_i3_%28Giga_Turbine_style_429_wheel%29.jpg"
-          ],
-          "baiViet": [
-            "## A two-year reprieve, agreed days before the cliff",
-            "The European Union and Britain agreed on Monday 21 December to delay by two years the post-Brexit trade arrangement for electric vehicles and batteries, avoiding 10% tariffs that would have applied from 1 January 2027, Reuters reported, with EV Fleet World and Euronext carrying the same account. Under the deal, automakers may keep trading EVs and batteries between Britain and the EU through the end of 2028 using supplier declarations made in 2026, and for one additional year exporters also escape tariffs if they produce as many qualifying batteries or cathode active materials as they export, even if some of that output is shipped to other markets.",
-            "## Why the origin rules kept slipping",
-            "The original trade pact required EVs to draw 45% of their content from the EU or Britain from 2024, with battery cells and packs at 50% to 60%, or face 10% import tariffs. Carmakers on neither side built enough of their own battery supply chains to comply, so the rules were already postponed once, in late December 2023, until 2027 — and the new agreement is the second postponement, not a scrapping of the thresholds. The European Automobile Manufacturers Association, ACEA, called the flexible arrangement a welcome relief arriving just in time to avoid a tariff cliff-edge on 1 January, estimating the tariffs would have cost EU industry exporting to Britain around €3 billion by the end of 2028.",
-            "## Breathing space, with a 2029 cliff still ahead",
-            "Britain’s SMMT put the combined tariff bill avoided at €1.8 billion across electric vehicles and plug-in hybrids, while warning that firms have only seven working days over Christmas to get the paperwork in place before the 31 December deadline. Industry groups on both sides stress the deal buys time rather than certainty: unless local battery production scales up, some manufacturers will face the same 10% tariffs from 2029, turning the next two years into a race to localise cell and pack supply."
-          ],
-          "nguon": [
-            {
-              "ten": "Reuters",
-              "link": "https://www.reuters.com/business/retail-consumer/eu-britain-delay-ev-trade-rules-avoid-10-tariffs-2026-12-21/"
-            },
-            {
-              "ten": "Euronext (Reuters)",
-              "link": "https://live.euronext.com/en/financial-news/eu-britain-pause-ev-trade-rules-two-years-avoid-10-tariffs"
-            },
-            {
-              "ten": "EV Fleet World",
-              "link": "https://evfleetworld.co.uk/uk-and-eu-strike-last-minute-ev-rules-of-origin-deal/"
-            }
-          ]
-        },
-        {
-          "tieuDe": "Canada’s Battery-Electric Registrations Jump 91.3% in Q3 2026 as Zero-Emission Cars Reach 13.7% of All New Vehicles: 69,164 ZEVs, Ontario Up 76.9%, Plug-In Hybrids Down 22.7%",
-          "anh": [
-            "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/86/Hyundai_Ioniq_5_charging_at_Davis_Square_November_2025_1.jpg/960px-Hyundai_Ioniq_5_charging_at_Davis_Square_November_2025_1.jpg",
-            "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/18/Hyundai_IONIQ_5_N_Line_NE_PE_Ecotronic_Gray_Pearl_%2844%29.jpg/960px-Hyundai_IONIQ_5_N_Line_NE_PE_Ecotronic_Gray_Pearl_%2844%29.jpg",
-            "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/22/Hyundai_Ioniq_5_charging_at_Davis_Square_November_2025_3.jpg/960px-Hyundai_Ioniq_5_charging_at_Davis_Square_November_2025_3.jpg",
-            "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/73/Hyundai_IONIQ_5_N_Line_NE_PE_Ecotronic_Gray_Pearl_%2846%29.jpg/960px-Hyundai_IONIQ_5_N_Line_NE_PE_Ecotronic_Gray_Pearl_%2846%29.jpg",
-            "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b6/Hyundai_Ioniq_5_charging_at_Davis_Square_November_2025_2.jpg/960px-Hyundai_Ioniq_5_charging_at_Davis_Square_November_2025_2.jpg"
-          ],
-          "baiViet": [
-            "## Nearly one in seven new vehicles",
-            "Canadians registered 69,164 new zero-emission vehicles between July and September 2026, up 46.5% from a year earlier and accounting for 13.7% of all 505,453 new motor vehicle registrations in the quarter, Statistics Canada reported on December 17, with Electrek and Collision Repair Magazine carrying the same figures. Total registrations rose 3.9% year over year but fell 7.7% from the second quarter, so the electric share gain — from 10.7% in Q2 to 13.7% in Q3, a three-point jump in one quarter — came against a shrinking overall market.",
-            "## Pure electrics nearly double, plug-in hybrids slide",
-            "The growth was almost entirely battery-electric: BEV registrations jumped 91.3% year over year to about 54,807 units, while plug-in hybrids fell 22.7% to 14,357, the steepest decline of any fuel type, and conventional hybrids rose 39.5%. Inside the zero-emission category, passenger cars surged 125.1% while ZEV pickup trucks collapsed 79.6%. By place of assembly, 53.7% of new ZEVs were built in Asia, 27.5% in North America and 18.8% in Europe. Ontario led the provinces with a 76.9% rise to 21,035 ZEV registrations, ahead of British Columbia and Manitoba, both up 65.8%.",
-            "## Rebates and cheaper models behind the rebound",
-            "Clean Energy Canada credited a reintroduced federal rebate and more affordable models: since February 16, 2026, eligible battery-electric cars priced at or under CAD 50,000 qualify for a CAD 5,000 federal incentive, against CAD 2,500 for plug-in hybrids, and Ottawa has said the rebates will remain available through 2027. The split between soaring BEVs and falling PHEVs suggests Canadian buyers are skipping the halfway technology when a full electric car fits the incentive cap — a pattern other markets will watch as cheaper models reach showrooms in 2027."
-          ],
-          "nguon": [
-            {
-              "ten": "Statistics Canada",
-              "link": "https://www150.statcan.gc.ca/n1/daily-quotidien/261217/dq261217e-eng.htm"
-            },
-            {
-              "ten": "Electrek",
-              "link": "https://electrek.co/2026/12/20/ev-sales-are-surging-in-canada-up-nearly-50-through-q3/"
-            },
-            {
-              "ten": "Collision Repair Magazine",
-              "link": "https://www.collisionrepairmag.com/news/collision-repair/market-trends/article/16582298/canadian-ev-registrations-surge-91-yearoveryear"
-            }
-          ],
-          "gio": "Afternoon, Dec 21"
         }
       ]
     },
@@ -126,6 +117,34 @@ window.TIN_TUC = {
       "id": "cong-nghe-mau-moi",
       "ten": "🔋 Technology & New Models",
       "tin": [
+        {
+          "tieuDe": "Slate Starts Building Its $24,950 Analog Electric Pickup in Indiana: No Touchscreen, Crank Windows, 205 Miles of Range, First Deliveries Promised by the End of 2026",
+          "anh": [
+            "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fe/Slate_truck_at_demo_event_in_Chestnut_Hill%2C_MA_October_2026_1.jpg/960px-Slate_truck_at_demo_event_in_Chestnut_Hill%2C_MA_October_2026_1.jpg",
+            "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d3/Slate_truck_at_demo_event_in_Chestnut_Hill%2C_MA_October_2026_2.jpg/960px-Slate_truck_at_demo_event_in_Chestnut_Hill%2C_MA_October_2026_2.jpg",
+            "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0f/Slate_truck_at_demo_event_in_Chestnut_Hill%2C_MA_October_2026_3.jpg/960px-Slate_truck_at_demo_event_in_Chestnut_Hill%2C_MA_October_2026_3.jpg",
+            "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fe/Slate_truck_at_demo_event_in_Chestnut_Hill%2C_MA_October_2026_4.jpg/960px-Slate_truck_at_demo_event_in_Chestnut_Hill%2C_MA_October_2026_4.jpg",
+            "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9d/Slate_truck_at_demo_event_in_Chestnut_Hill%2C_MA_October_2026_6.jpg/960px-Slate_truck_at_demo_event_in_Chestnut_Hill%2C_MA_October_2026_6.jpg"
+          ],
+          "baiViet": [
+            "## Production rolling, orders next",
+            "Slate Auto has started production of its stripped-down, low-cost electric pickup less than two years after emerging from stealth, TechCrunch and Notebookcheck reported after the Jeff Bezos-backed startup posted a factory video on Monday 21 December with the message “Production is rolling. Next up: your turn to order.” Assembly happens at a 1.4-million-square-foot former printing plant in Warsaw, Indiana, renovated since 2025 and filled with hundreds of workers and 374 robots for spot-welding and material handling. The plant is designed for annual capacity of 150,000 vehicles, a run rate Slate expects to reach by the end of 2027.",
+            "## Deliberately analog, priced to undercut everything",
+            "The two-seat truck starts at $24,950 before a $1,450 destination charge — $26,400 all-in, which would make it the cheapest new EV and the cheapest new pickup in the United States when sales begin. It is finished in unpainted grey, skips power windows and a central infotainment screen, and is built in one configuration from roughly 800 parts against some 4,000 in conventional vehicles. Power comes from a 65 kWh lithium-iron-phosphate battery (63 kWh usable) and a single 181 hp rear motor, for an estimated 205 miles (330 km) of range; a conversion kit turns it into a five-seat SUV starting at $29,950.",
+            "## The delivery deadline is the real test",
+            "Slate’s website still promises first customer deliveries by the end of 2026, leaving under two weeks from the production announcement, and the company did not respond to requests for an update on deliveries or its current build rate. That gap — between robots welding frames and trucks reaching buyers — is what will decide whether the analog bet is real. If Slate holds its price, it attacks the exact gap Cox Automotive identified this week: American buyers who want lower fuel costs without paying average new-vehicle prices above $51,000."
+          ],
+          "nguon": [
+            {
+              "ten": "TechCrunch",
+              "link": "https://techcrunch.com/2026/12/21/slate-auto-starts-production-of-its-low-cost-analog-ev-pickup-truck/"
+            },
+            {
+              "ten": "Notebookcheck",
+              "link": "https://www.notebookcheck.net/Affordable-electric-pickup-truck-with-no-touchscreen-enters-production-in-the-US.1485903.0.html"
+            }
+          ]
+        },
         {
           "tieuDe": "Kia EV4 Black Edition and Black-Line Go on Sale in Germany From €40,580: Blacked-Out Badges, 19-Inch Wheels, Same 58.3 and 81.4 kWh Batteries With Up to 625 km WLTP",
           "anh": [
@@ -152,39 +171,6 @@ window.TIN_TUC = {
               "link": "https://evbytes.net/news/2026-12-21-kia-takes-its-electric-hatch-to-the-dark-side-with-the-new-b/"
             }
           ]
-        },
-        {
-          "tieuDe": "Ionna Energizes Its 2,000th US Fast-Charging Port Across 240 Sites, Doubling in Nine Months: 400 kW Stalls, No App Required, and a 30,000-Port Target for 2030",
-          "anh": [
-            "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d4/Tesla_Model_3_at_BP_Pulse_charging_station_at_night%2C_Moonah%2C_Tasmania.jpg/960px-Tesla_Model_3_at_BP_Pulse_charging_station_at_night%2C_Moonah%2C_Tasmania.jpg",
-            "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/75/LEVA_charging_station_at_night_in_Tuntorp_2.jpg/960px-LEVA_charging_station_at_night_in_Tuntorp_2.jpg",
-            "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9d/Blink_charging_station_at_night_at_library_-_Hillsboro%2C_Oregon.JPG/960px-Blink_charging_station_at_night_at_library_-_Hillsboro%2C_Oregon.JPG",
-            "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/da/LEVA_charging_station_at_night_in_Tuntorp_1.jpg/960px-LEVA_charging_station_at_night_in_Tuntorp_1.jpg",
-            "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/09/LEVA_charging_station_at_night_in_Tuntorp_3.jpg/960px-LEVA_charging_station_at_night_in_Tuntorp_3.jpg"
-          ],
-          "baiViet": [
-            "## 2,000 ports, 240 sites, nine months to double",
-            "Ionna, the charging network backed by eight major automakers, energized its 2,000th DC fast-charging port in the United States last week, InsideEVs reported on December 21 citing Department of Energy Alternative Fuels Data Center figures, with evchargingstations.com putting the count at more than 2,000 stalls across over 240 locations as of December 17. The network doubled its footprint in nine months, up from 200 sites in October and 100 sites on its second anniversary earlier in 2026 after installing its first stalls in 2024, making it roughly the seventh-largest DC fast-charging network in the country by port count.",
-            "## 400 kW hardware and both plug types",
-            "Every Ionna station runs Alpitronic HYC400 dispensers capable of delivering up to 400 kilowatts to each connected EV, with plans to raise peak power to 500 kW. Most stalls offer both CCS1 and NACS connectors — about 36% of ports, some 725 stalls, carry NACS — and the first NACS-only pilot sites went live in September at Circle K stores in California. There is no Ionna smartphone app: stalls have built-in card readers, automaker apps have integrated the stations, several brands support Plug & Charge, and Tesla owners can use Autocharge through a third-party app. The approach helped Ionna top J.D. Power’s latest public charging satisfaction study in the DC fast-charging category.",
-            "## Backed by eight carmakers, aiming at 30,000 by 2030",
-            "Ionna is a joint venture of BMW, General Motors, Honda, Hyundai, Kia, Mercedes-Benz, Stellantis and Toyota, founded with a plan to install 30,000 DC fast-charging stalls by the end of 2030, with new stations going live every week. Chief executive Seth Cutler told InsideEVs earlier this year that the company is building scale faster than most have ever built a network in the US, with the possible exception of Tesla. For drivers, the milestone matters less as a round number than as proof that the automaker-backed model can add reliable, high-power charging at a pace the market has rarely seen outside Tesla’s Supercharger network."
-          ],
-          "nguon": [
-            {
-              "ten": "InsideEVs",
-              "link": "https://insideevs.com/news/819508/ionna-2000-ports-live-us/"
-            },
-            {
-              "ten": "evchargingstations.com",
-              "link": "https://evchargingstations.com/chargingnews/ionna-2000-dc-fast-charging/"
-            },
-            {
-              "ten": "MotorQuant",
-              "link": "https://www.motorquant.com/news/ionna-passes-2000-us-ev-fast-charging-ports-doubling-in-9-months/"
-            }
-          ],
-          "gio": "Afternoon, Dec 21"
         }
       ]
     }
