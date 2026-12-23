@@ -17,12 +17,45 @@
 // turns those lines into H2 subheadings. Articles missing anh still
 // render (placeholder cover), but new articles must not omit it.
 window.TIN_TUC = {
-  "capNhat": "Wednesday, December 23, 2026 — afternoon edition",
+  "capNhat": "Thursday, December 24, 2026 — morning edition",
   "nhom": [
     {
       "id": "thi-truong-chinh-sach",
       "ten": "📊 Vehicle Market & Policy",
       "tin": [
+        {
+          "anh": [
+            "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1c/Unleaded_gasoline_pump.jpg/1280px-Unleaded_gasoline_pump.jpg",
+            "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cc/Gasoline_pump%2C_Orlen_%E2%80%93_Polish_national_petrol_station._Tomasz%C3%B3w_Mazowiecki%2C_Saint_Anthony_Street.jpg/1280px-Gasoline_pump%2C_Orlen_%E2%80%93_Polish_national_petrol_station._Tomasz%C3%B3w_Mazowiecki%2C_Saint_Anthony_Street.jpg",
+            "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/75/Bharat_Petroleum_fuel_price_in_April_2024.jpg/1280px-Bharat_Petroleum_fuel_price_in_April_2024.jpg",
+            "https://upload.wikimedia.org/wikipedia/commons/1/16/Fuel_prices_sign%2C_Belfast_%281_September_2019%29_-_geograph.org.uk_-_6253376.jpg",
+            "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/33/Gasoline_purchase_in_a_PDVSA_station_pump_%28Venezuela%29.jpg/1280px-Gasoline_purchase_in_a_PDVSA_station_pump_%28Venezuela%29.jpg"
+          ],
+          "baiViet": [
+            "American motorists are heading into Christmas with the highest December fuel prices in more than 25 years, even though pump prices have started to slip. Regular unleaded gasoline averaged $3.43 a gallon between December 1 and December 21, while diesel averaged $5.33, according to AAA data analysed by Reuters — the most expensive December in records going back to 2000, without adjusting for inflation.",
+            "## A small dip from a very high level",
+            "By December 23 the national average for regular gasoline had eased to about $3.36 a gallon and diesel to about $5.00, AAA figures reported by Fox Business show. Diesel was down from $5.19 a week earlier and $5.82 a month earlier, but still far above the roughly $3.59 average of a year ago; gasoline, too, remained about 50 cents above last December. Only Hawaii ($5.49 for regular, $7.13 for diesel) and California ($5.14 and $6.80) still averaged above $5 for regular gasoline.",
+            "## War, refineries and a record diesel spike",
+            "Reuters links the elevated level to the US-Israeli war against Iran, which began on February 28 and disrupted global oil shipments, together with attacks on Russian refineries. Diesel — the fuel of trucking, farming and manufacturing — was pushed above $6 a gallon for the first time and set a record of about $6.53 in September, according to AAA. GasBuddy analyst Patrick De Haan told Reuters diesel has more room to fall, although a prolonged cold spell could reverse the trend by lifting demand for heating oil, which competes with diesel for supply.",
+            "## What it means for drivers and fleets",
+            "For households, the December average matters more than the latest daily dip: holiday road trips are being fuelled at prices no December driver has faced since 2000. For freight and delivery operators, diesel near $5 a gallon keeps pressure on shipping and grocery costs even after the retreat from September's record. De Haan still expects Americans to keep their holiday itineraries, arguing that deep travel traditions will sustain heavy Christmas traffic despite the cost — a reminder that demand, not just crude, will decide whether January brings real relief."
+          ],
+          "nguon": [
+            {
+              "link": "https://www.reuters.com/business/energy/us-drivers-face-highest-pre-christmas-fuel-prices-since-y2k-data-shows-2026-12-23/",
+              "ten": "Reuters"
+            },
+            {
+              "link": "https://foxbusiness.com/lifestyle/gas-prices-dip-ahead-christmas-but-two-states-remain-stubbornly-above-5",
+              "ten": "Fox Business"
+            },
+            {
+              "link": "https://gasprices.aaa.com/",
+              "ten": "AAA Fuel Prices"
+            }
+          ],
+          "tieuDe": "US Drivers Face the Most Expensive December at the Pump Since 2000, Even as Prices Ease Before Christmas"
+        },
         {
           "tieuDe": "Toyota Targets 10 Million Vehicles in 2027 as Hybrid Output Heads for a Record 5.3 Million and Motomachi Pauses for a Four-Year Rebuild",
           "anh": [
@@ -88,41 +121,6 @@ window.TIN_TUC = {
               "link": "https://theautowire.com/2026/12/21/toyotas-filings-left-hybrid-tundras-and-sequoias-out-of-the-v6-debris-recalls-for-2%c2%bd-years-now-122000-are-in-with-no-fix-yet/"
             }
           ]
-        },
-        {
-          "anh": [
-            "https://www.electrive.com/media/2024/03/northvolt-drei-heide-2024-01-min-1400x933.jpg",
-            "https://www.electrive.com/media/2025/07/lyten-headquarters-2025-cropped-1400x933.jpeg",
-            "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/99/Northvolt_Ett_juni_2021.jpg/960px-Northvolt_Ett_juni_2021.jpg",
-            "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/12/Wind_turbines_Fehmarn.jpg/960px-Wind_turbines_Fehmarn.jpg",
-            "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/66/2024-10-16_Buesum_Supermond-01.jpg/960px-2024-10-16_Buesum_Supermond-01.jpg"
-          ],
-          "baiViet": [
-            "The unfinished Northvolt Drei site near Heide in northern Germany has a new owner in waiting. Lyten said on 21 December 2026 that it had signed a definitive purchase agreement on 18 December to acquire the Northvolt Drei assets, covering the 110-hectare site, adjoining land and associated assets. The agreement was signed by Lyten and its newly formed German company Lyten GmbH together with Northvolt Drei Project GmbH and LG Batterie GmbH as trustee shareholder, following an exclusive memorandum of understanding reached in July 2026.",
-            "## A gigafactory plan becomes a broader industrial hub",
-            "Lyten is not simply reviving Northvolt's original single-purpose plan for a large electric-vehicle battery cell plant. Instead, the US company says it wants to create a Lyten Industrial Hub powered by renewable energy available in the region, combining battery-system manufacturing for autonomous systems, energy storage and mobility with other industrial production and AI data-centre infrastructure. Its current roadmap foresees more than 1,000 jobs, and Lyten says it has already invested in the first phase of power-infrastructure expansion and secured additional grid-connection capacity.",
-            "That broader concept is also where local scrutiny has concentrated. Electrive reported that the data centre is expected to come first, with battery production later, and that critics in the Schleswig-Holstein state parliament have questioned whether the purchase contract legally obliges Lyten to build a battery factory at all. The job target is also well below the roughly 3,000 positions Northvolt once envisaged for Heide, a reminder that the rescue preserves the site's industrial future without restoring the original scale of the project.",
-            "## Price, public money and the conditions still ahead",
-            "Lyten did not disclose the purchase price. German reporting cited by electrive put the figure at around 60 million euros, after negotiations involving Northvolt, Lyten and Germany's state-owned KfW bank, alongside the Schleswig-Holstein and federal governments. German foreign-direct-investment clearance has already been obtained, but completion remains subject to remaining regulatory and customary closing conditions, and Lyten expects to close the transaction in the first half of 2027 rather than immediately.",
-            "Employees of Northvolt Drei Project GmbH are expected to transfer to Lyten GmbH when the deal closes, and Lyten says it has funded the cost of preserving the assets, including salaries, since July. For Europe's battery industry, the significance is less that one site has changed hands than that a failed flagship project is being repackaged around several revenue streams at once: batteries, third-party manufacturing and AI computing. Whether that diversification makes Heide more resilient than the original gigafactory bet will depend on permits, power upgrades and how much battery production ultimately follows the data-centre phase.",
-            "## Why the Heide reset matters for EV supply chains",
-            "Northvolt Drei was meant to show that Europe could build homegrown battery capacity at scale for electric cars. Its collapse left prepared land, grid work and political exposure in a region rich in wind power but short of completed cell production. Lyten's plan keeps mobility batteries inside the mix while no longer depending on them alone, reflecting a harsher market in which European cell projects must compete for capital with energy storage and AI infrastructure as well as with established Asian battery makers."
-          ],
-          "nguon": [
-            {
-              "link": "https://lyten.com/2026/12/21/lyten-signs-definitive-agreement-to-acquire-northvolt-drei-assets-in-germany/",
-              "ten": "Lyten"
-            },
-            {
-              "link": "https://www.electrive.com/2026/12/18/lyten-to-build-data-centre-on-northvolt-site/",
-              "ten": "electrive"
-            },
-            {
-              "link": "https://renewablesnow.com/news/lyten-finalises-agreement-for-northvolt-site-in-germany-1307235/",
-              "ten": "Renewables Now"
-            }
-          ],
-          "tieuDe": "Lyten Signs Deal for Northvolt's 110-Hectare Heide Site in Germany, Targeting More Than 1,000 Jobs and a Battery-Plus-AI Hub by 2027"
         }
       ]
     },
@@ -131,72 +129,70 @@ window.TIN_TUC = {
       "ten": "🔋 Technology & New Models",
       "tin": [
         {
-          "tieuDe": "Tesla Sued Over Fatal 2025 Model 3 Crash as Lawsuit Alleges Autopilot Saw the Truck 11.2 Seconds Before Impact and Never Braked",
           "anh": [
-            "https://www.autoblog.com/.image/MjA5MDg4ODMyMTc1NjEzNTUy/close-up-of-a-tesla-model-3-driving-down-a-highway-on-autopilot.jpg?profile=share16-9",
-            "https://javipas.com/wp-content/uploads/2026/05/tesla-autogiro.jpg",
-            "https://ev-soudan.jp/wp-content/uploads/2026/11/15-autopilot-computer-1024x576.webp",
-            "https://www.slashgear.com/img/gallery/the-biggest-myths-about-tesla-self-driving-you-should-know-about/its-synonymous-with-autopilot-1677600278.jpg",
-            "https://www.iasottilenoleggi.it/wp-content/uploads/2026/11/tesla_page-0001.jpg"
+            "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0e/Tesla_Cybercab_at_Santana_Row_side_view_dllu.jpg/1280px-Tesla_Cybercab_at_Santana_Row_side_view_dllu.jpg",
+            "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c7/Tesla_Cybercab_Auto_Zuerich_2026_IMG_9169.jpg/1280px-Tesla_Cybercab_Auto_Zuerich_2026_IMG_9169.jpg",
+            "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a7/Tesla_Cybercab_on_Interstate_280_near_Palo_Alto_dllu.jpg/1280px-Tesla_Cybercab_on_Interstate_280_near_Palo_Alto_dllu.jpg",
+            "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/62/Tesla_Cybercab_at_Santana_Row_oblique_view_dllu.jpg/1280px-Tesla_Cybercab_at_Santana_Row_oblique_view_dllu.jpg",
+            "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/dc/Tesla_Cybercab_at_Santana_Row_interior_dllu.jpg/1280px-Tesla_Cybercab_at_Santana_Row_interior_dllu.jpg"
           ],
           "baiViet": [
-            "The family of Illinois doctor Syed Imam has added Tesla to a wrongful-death lawsuit over a May 15, 2025 crash, alleging the Model 3's driver-assistance software detected a crossing semi-truck well before impact but neither warned the driver nor braked.",
-            "## What the complaint says the car saw",
-            "Imam, a 44-year-old nephrologist from Peoria, was driving north on US Route 67 near Monmouth, Illinois, with Autopilot engaged when a tractor-trailer pulled into his path, according to the amended complaint filed December 21 in Will County Circuit Court. Vehicle data cited in the lawsuit says the camera system identified the truck 11.2 seconds before impact and predicted for the final 6.5 seconds that it would cross the car's path, yet the car allegedly did not brake, steer or warn before driving under the trailer at highway speed.",
-            "## Fraud claims join the wrongful-death case",
-            "The suit, first brought against the truck driver and two trucking companies, now also accuses Tesla of defective design and misleading consumers about Autopilot's capabilities, pointing to Tesla's 2016 claim that its cars had the hardware needed to drive themselves more safely than a human. The car ran Tesla's latest Hardware 4 platform, which also underpins Full Self-Driving and the planned Cybercab robotaxis, making the case relevant beyond one crash.",
-            "## The supervision question at the centre",
-            "Tesla's owner's manual states Autopilot helps maintain speed, distance and lane position but is not a self-driving feature, and drivers must keep hands on the wheel and eyes on the road; the company also notes the features cannot prevent all crashes. The legal fight will therefore turn on a familiar split: what the system detected and failed to act on, versus what the driver was told to expect. The case arrives amid multiple federal investigations into Tesla's self-driving technology."
+            "Tesla has delivered its first Cybercab to an external, private customer, chief executive Elon Musk announced on December 23, extending the purpose-built robotaxi beyond the company's own ride-hailing fleet. The gold two-seater — which has no steering wheel or pedals — was handed over in Austin, Texas, to Matt Holm, president of the Tesla Owners Club of Austin, who posted video of the car arriving on his street; Musk said it had delivered itself, although neither he nor Tesla's AI chief said whether a chase car or remote operator was involved.",
+            "## Cheapest Tesla, but the subscription is the product",
+            "The Cybercab is priced at $29,990 for select, invite-only buyers, making it the cheapest Tesla to date, but it requires a $299 monthly subscription for its autonomous-driving capability and will not drive without it. Electrek reports Holm's total came to $32,299.88 with tax and fees, with the first subscription month free. InsideEVs notes owners also cannot use the cars commercially, according to the ownership contract, and operation is restricted to geofenced areas approved for Tesla's robotaxi service — reported to include Austin, Dallas and Miami.",
+            "## A joystick instead of a steering wheel",
+            "For the final metres, Holm moved the car from the street into his driveway using an on-screen joystick, a manual mode limited to about 2 mph that Tesla warns is not intended for public roads. The Cybercab was unveiled in 2024 and began commercial operations in Austin in September 2026; orders to hand-picked customers opened in November, two months after Tesla told investors on an earnings call that customer sales would start by year-end. InsideEVs calls it the first time a vehicle designed to operate autonomously, without conventional controls, has been put in an individual's hands rather than a robotaxi operator's.",
+            "## Federal scrutiny is still open",
+            "The handover comes while the US National Highway Traffic Safety Administration investigates how Tesla certified the Cybercab as compliant with federal motor vehicle safety standards despite lacking a steering wheel, brake pedal and mirrors. Reuters reports the probe covers an estimated 1,000 vehicles and examines whether certain standards apply to vehicles designed to operate without human drivers; it is not a finding that Tesla broke the rules. Musk has indicated the rollout will be slow — so the first private Cybercab is best read as a regulatory and business-model test: whether buyers will pay a monthly fee for a car they cannot drive themselves, and whether regulators accept it."
           ],
           "nguon": [
             {
-              "ten": "Reuters",
-              "link": "https://www.reuters.com/legal/litigation/tesla-sued-over-fatal-2025-crash-tied-driver-assistance-technology-2026-12-23/"
+              "link": "https://www.reuters.com/business/autos-transportation/tesla-delivers-first-cybercab-private-customer-amid-us-scrutiny-2026-12-23/",
+              "ten": "Reuters"
             },
             {
-              "ten": "Fox Business",
-              "link": "https://foxbusiness.com/technology/tesla-facing-wrongful-death-lawsuit-after-illinois-doctor-decapitated-autopilot-crash"
+              "link": "https://electrek.co/2026/12/23/tesla-first-cybercab-delivery-mkbhd-bet-stunt/",
+              "ten": "Electrek"
             },
             {
-              "ten": "The Times of India",
-              "link": "https://timesofindia.indiatimes.com/world/us/illinois-doctor-was-killed-in-tesla-autopilot-crash-in-2025-his-widow-now-sues-elon-musks-company-alleges-safety-system-failed-to-stop-car/articleshow/136976640.cms"
+              "link": "https://insideevs.com/news/819963/tesla-delivers-its-first-cybercab/",
+              "ten": "InsideEVs"
             }
-          ]
+          ],
+          "tieuDe": "Tesla Hands Its First Cybercab to a Private Buyer in Austin: $29,990, No Steering Wheel, and a $299 Monthly Subscription to Move"
         },
         {
           "anh": [
-            "https://media.whichcar.com.au/uploads/2026/12/GWM-V8X-1.jpeg",
-            "https://carnewschina.com/wp-content/uploads/2026/12/wey_v8x-1-800x450.jpg",
-            "https://carnewschina.com/wp-content/uploads/2026/12/wey_v9x-6-800x450.jpg",
-            "https://carnewschina.com/wp-content/uploads/2026/12/wey_v9x-800x450.jpg",
-            "https://carnewschina.com/wp-content/uploads/2026/12/wey_v8x-3-800x450.jpg"
+            "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c5/Kengkou_Station%2C_Guangzhou_Police_%22capturing%22_Electric_bicycles.jpg/1280px-Kengkou_Station%2C_Guangzhou_Police_%22capturing%22_Electric_bicycles.jpg",
+            "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/63/Electric_assisted_bicycle_in_Japan_5358337867_4aa32aa34e_z.jpg/1280px-Electric_assisted_bicycle_in_Japan_5358337867_4aa32aa34e_z.jpg",
+            "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/15/PSP_Electric_Bike.jpg/1280px-PSP_Electric_Bike.jpg",
+            "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/15/Fat_Tire_Bike_by_Ensey_Motorized_Bikes.jpg/1280px-Fat_Tire_Bike_by_Ensey_Motorized_Bikes.jpg",
+            "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d3/Hunting_ebike_with_battery.png/1280px-Hunting_ebike_with_battery.png"
           ],
           "baiViet": [
-            "Semi-solid-state batteries have moved from laboratory promise to a showroom price list in China. Great Wall Motor launched all-electric versions of its premium Wey V8X and V9X SUVs on 18 December 2026, both using a 100 kWh hybrid solid-liquid battery supplied by Svolt Energy. WhichCar reported the launch on 21 December as another step toward mass-produced solid-state technology, while CarNewsChina and EV-Route detailed prices starting at 279,800 yuan for the five-seat V8X and 359,800 yuan for the larger six-seat V9X, before limited-time discounts.",
-            "## 100 kWh, 900 volts and a 10.6-minute charge claim",
-            "The technical headline is the combination of battery chemistry and charging speed. Both SUVs use a 900-volt electrical architecture, and GWM claims a 10-to-80-percent charge in 10.6 minutes, with up to 260 km of range added in five minutes in suitable conditions. The V8X is rated at 665 km on China's CLTC cycle and the heavier V9X at 650 km, figures that should be read as lenient-cycle manufacturer claims rather than independently verified real-world range.",
-            "Performance is firmly in flagship territory. Dual motors give both models 540 kW, or about 724 hp, and 667 Nm of torque, enough for claimed 0-100 km/h times of 4.0 seconds in the V8X and 4.5 seconds in the V9X. The V8X measures 5,125 mm long with a 3,050 mm wheelbase, while the V9X stretches to 5,299 mm with a 3,150 mm wheelbase and a 2+2+2 six-seat layout, positioning the pair against large premium electric SUVs rather than mainstream family crossovers.",
-            "## What semi-solid means, and what it does not",
-            "The pack, marketed as Dragon Armor or Dragon Scale Armour depending on translation, is not an all-solid-state battery. Reports describe a ternary lithium unit using a transfer-printed solid-electrolyte separator alongside liquid electrolyte, a hybrid approach intended to improve safety while remaining manufacturable at scale. GWM claims cells can withstand temperatures up to 155 degrees Celsius and that underbody impact protection is six times China's national-standard requirement, with Svolt having begun mass production in Changzhou in late October.",
-            "Those safety and charging numbers come from the manufacturer and have not yet been independently tested, a caveat that matters because semi-solid designs vary widely in how much solid material they actually contain. Even so, putting the technology into two production SUVs at roughly 41,700 to 53,700 US dollars before discounts is a meaningful industrial signal: the contest is shifting from who can announce solid-state research to who can ship a safer, faster-charging pack in a car customers can order.",
-            "## Premium equipment, uncertain export path",
-            "Inside, the Wey pair lean into China's software-heavy premium formula, with large touchscreens, head-up displays, LiDAR-based driver assistance and, in the V9X, rear-wheel steering, captain's chairs and a 31-speaker audio system. Neither model has been confirmed for Australia, Europe or the United States in the reports, so the immediate impact is domestic. The wider lesson for global rivals is that Chinese brands are now using battery architecture itself, not just screen size or price, as the differentiator in large electric SUVs."
+            "Police in the Australian state of New South Wales seized 18 non-compliant e-bikes and two e-scooters during an eight-hour joint operation across Newcastle and the Hunter region on December 22, days before Christmas. NSW Police said one seized bike had been modified to travel at about 120 km/h, while the other 17 had been altered so motor assistance continued above the 25 km/h legal cut-off for pedal-assisted e-bikes. Officers also laid seven charges, issued 23 penalty notices and gave 38 cautions.",
+            "## A 13-year-old on a 123 km/h mountain bike",
+            "The most striking stop, at Caves Beach, involved a 13-year-old riding a mountain bike fitted with an electric motor kit whose speedometer indicated it could reach 123 km/h — almost five times the assisted-speed limit. Local reporting says the boy was among the riders stopped during the noon-to-8pm operation, which brought together Traffic and Highway Patrol Command, Newcastle City and Lake Macquarie police, Youth Command, Northern Region Operations and Transport for NSW under Operation E-Voltage, set up in 2025 to target illegal and dangerous e-bike use.",
+            "## Seize-and-crush powers behind the warning",
+            "The blitz is part of a wider New South Wales crackdown on high-powered, throttle-only machines that perform more like motorbikes than bicycles. Recent legislation lets police and Transport for NSW confiscate and destroy illegal e-bikes — 23 were crushed in October — and the state government has been sourcing portable dynamometers to measure e-bike power at the roadside. Police Minister Yasmin Catley framed the operation as a warning to riders and parents over the holiday season, when e-bikes are popular Christmas gifts, while Traffic and Highway Patrol Commander Assistant Commissioner David Driver urged parents to verify that bikes comply with NSW standards before children ride them.",
+            "## The line between e-bike and motorbike",
+            "For buyers, the case underlines a distinction many gift purchases blur: a legal pedal-assisted e-bike stops helping at 25 km/h, whereas a derestricted or throttle-only machine can be treated as an unregistered motor vehicle, seized and potentially destroyed. With patrols continuing through the holidays, Australian authorities are signalling that the cheapest way to add speed — a motor kit or a software unlock — can cost the whole bike. Other markets wrestling with fat-tyre 'e-bikes' ridden by teenagers will be watching whether seizure and crushing changes behaviour more than fines alone."
           ],
           "nguon": [
             {
-              "link": "https://www.whichcar.com.au/news/gwm-semi-solid-state-battery-breakthrough-two-models-sale-v8x-v9x",
-              "ten": "WhichCar"
+              "link": "https://www.police.nsw.gov.au/news/news_article?sq_content_src=+dXJsPWh0dHBzOi8vZWJpenByZC5wb2xpY2UubnN3Lmdvdi5hdS9tZWRpYS8xMzA0MDAuaHRtbCZhbGw9MQ%3D%3D",
+              "ten": "NSW Police"
             },
             {
-              "link": "https://carnewschina.com/2026/12/18/gwm-launched-bev-variants-of-the-wey-v9x-and-v8x-with-semi-solid-state-batteries/",
-              "ten": "CarNewsChina"
+              "link": "https://newy.com.au/2026/12/23/police-seize-18-e-bikes-across-newcastle-and-the-hunter-as-parents-warned-ahead-of-christmas/",
+              "ten": "Newy.com.au"
             },
             {
-              "link": "https://www.ev-route.com/en/articles/wey-v8x-es-v9x-fel-szilardtest-akkumulatorral-es-kiterjesztett-garanciaval-erkeznek-kinaba",
-              "ten": "EV-Route"
+              "link": "https://cctimes.au/article/police-seize-18-illegal-e-bikes-in-newcastle-blitz-warn-parents",
+              "ten": "The Central Coast Times"
             }
           ],
-          "tieuDe": "GWM Wey V8X and V9X Put 100 kWh Semi-Solid Batteries on Sale in China With 665 km Range and 10.6-Minute Fast Charging"
+          "tieuDe": "Australia Seizes 18 Illegal E-Bikes in a Pre-Christmas Blitz, Including One a 13-Year-Old Rode That Could Reach About 120 km/h"
         }
       ]
     }
