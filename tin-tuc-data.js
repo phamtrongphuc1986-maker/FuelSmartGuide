@@ -17,12 +17,78 @@
 // turns those lines into H2 subheadings. Articles missing anh still
 // render (placeholder cover), but new articles must not omit it.
 window.TIN_TUC = {
-  "capNhat": "Wednesday, December 23, 2026 — morning edition",
+  "capNhat": "Wednesday, December 23, 2026 — afternoon edition",
   "nhom": [
     {
       "id": "thi-truong-chinh-sach",
       "ten": "📊 Vehicle Market & Policy",
       "tin": [
+        {
+          "tieuDe": "Toyota Targets 10 Million Vehicles in 2027 as Hybrid Output Heads for a Record 5.3 Million and Motomachi Pauses for a Four-Year Rebuild",
+          "anh": [
+            "https://assets.bobitstudios.com/image/upload/f_auto,q_auto,dpr_auto,c_limit,w_920/2020rav4_1775997648954_tjloac.jpg",
+            "https://media.automotiveworld.com/app/uploads/2026/06/22181449/tmmk-rav4-2026-1024x683.jpg",
+            "https://thenewswheel.com/wp-content/uploads/2021/03/Toyota-RAV4-Hybrid-13th-Milllion-Vehicle-at-TMMK.jpg",
+            "https://rpmweb.ca/imager/medias/9903323/TMMC_Woodstock_11_Millionth_RAV4-83_ad02c10575d688bd3d9347fa060773a3.webp",
+            "https://autoproyecto.com/wp-content/uploads/2020/01/20200106TMMKRav4050-scaled-1.jpg"
+          ],
+          "baiViet": [
+            "Toyota plans to build 10 million vehicles worldwide in 2027, about 3% more than the roughly 9.7 million projected for 2026, betting that hybrid demand in North America and new-energy vehicles in China will outweigh cooling appetite for conventional petrol cars.",
+            "## Hybrids carry the growth plan",
+            "Global hybrid production is expected to reach a record 5.3 million units in 2027, up from about 5.05 million this year. Toyota will raise RAV4 hybrid output in North America, increase production in China in the second half of 2027 with locally developed new-energy models, and add capacity in Brazil and India for emerging markets. About 70% of output will be outside Japan, while domestic production is held near 3.4 million vehicles, above the three-million level Toyota aims to preserve for jobs and skills.",
+            "## Motomachi stops in 2029, restarts in 2033",
+            "In a separate announcement, Toyota said mass-production lines at the Motomachi plant in Toyota City will be suspended in 2029 and resume in 2033 for a full renovation with artificial intelligence and robotics. The plant began operating in 1959, has annual capacity of about 60,000 vehicles and had produced 37 models and 12.49 million vehicles by December 18. Other domestic plants will cover the gap during the rebuild.",
+            "## What the target says about the transition",
+            "The plan is not a pure-electric pivot: hybrids alone would account for more than half of Toyota's 2027 output. That gives the world's largest automaker volume and emissions progress without depending entirely on battery-electric demand, but it also means engine, battery and power-electronics supply must scale together. The Motomachi pause shows the other side of the strategy — even record production targets require retiring and rebuilding the oldest lines rather than simply adding new ones."
+          ],
+          "nguon": [
+            {
+              "ten": "Reuters",
+              "link": "https://www.reuters.com/business/autos-transportation/toyota-produce-10-million-vehicles-2027-plans-japan-plant-overhaul-2026-12-23/"
+            },
+            {
+              "ten": "The Japan Times",
+              "link": "https://www.japantimes.co.jp/business/2026/12/23/companies/toyota-global-production-target/"
+            },
+            {
+              "ten": "Kyodo News",
+              "link": "https://english.kyodonews.net/articles/-/95392"
+            }
+          ]
+        },
+        {
+          "tieuDe": "Toyota Recalls 146,819 Tundra and Sequoia Hybrids in the US Over Two Engine-Stall Defects, With No Remedy Yet for the Larger Group",
+          "anh": [
+            "https://thepeoplesnews.org/api/public/article-image/1797366616678-story-223-toyota-tundra-hybrid-sequoia-recall-no-fix-yet.jpg",
+            "https://www.confidentsapporo.com/img/m/own_news-2026-12-16-toyota-tundra-sequoia-hybrid-engine-recall-1-480.webp",
+            "https://cdn.caradvisers.com/blogs/2026/12/17/upload-1797501863539-01.webp",
+            "https://axleaddict.com/.image/MzE6MDAwMDAwMDAwMDA0Nzk3/toyota-sequoia-4797.png?io=1&profile=w2560&x=0&y=0",
+            "https://autonewstalk.com/wp-content/uploads/2026/12/Toyota-Hybrid-Issue-2026-12-16T190113.000Z.webp"
+          ],
+          "baiViet": [
+            "Toyota is recalling 146,819 Tundra and Sequoia hybrid vehicles in the United States for two separate defects that can stall the engine, the National Highway Traffic Safety Administration said on December 23.",
+            "## Debris in the V35A engine: 122,407 vehicles",
+            "The larger recall covers 122,407 vehicles with V35A engines — certain 2022 to 2025 Tundra Hybrids and 2023 to 2025 Sequoia Hybrids. Manufacturing debris left inside the engine can contaminate it and cause a main bearing to fail. A remedy is still under development, so owners in this group do not yet have a repair to book; reporting on Toyota's filing says owner letters are expected in mid-February 2027.",
+            "## Camshaft cracks: 24,412 newer vehicles",
+            "The second recall covers 24,412 model-year 2025 to 2026 Tundra Hybrid and Sequoia Hybrid vehicles whose camshafts may have been manufactured incorrectly. Cracks can develop and the camshaft can break, potentially stalling the engine. For this group, dealers will inspect and replace the camshaft as necessary free of charge.",
+            "## Why two recalls matter for hybrid buyers",
+            "Both defects end in the same safety outcome — loss of engine power, with the hybrid system able to provide only limited motive power for a short distance. The split remedy is the practical point for owners: camshaft vehicles have an inspection path now, while the much larger debris group must wait for Toyota to define the fix. Owners can check coverage by VIN through Toyota or NHTSA recall lookups rather than relying on model year alone."
+          ],
+          "nguon": [
+            {
+              "ten": "Reuters",
+              "link": "https://www.reuters.com/legal/litigation/toyota-recalls-over-146000-hybrid-vehicles-us-over-possible-engine-stall-nhtsa-2026-12-23/"
+            },
+            {
+              "ten": "The Straits Times",
+              "link": "https://www.straitstimes.com/life/motoring/toyota-recalls-over-146000-hybrid-vehicles-in-us-over-engine-stalling-risk?ref=latest"
+            },
+            {
+              "ten": "The Autowire",
+              "link": "https://theautowire.com/2026/12/21/toyotas-filings-left-hybrid-tundras-and-sequoias-out-of-the-v6-debris-recalls-for-2%c2%bd-years-now-122000-are-in-with-no-fix-yet/"
+            }
+          ]
+        },
         {
           "anh": [
             "https://www.electrive.com/media/2024/03/northvolt-drei-heide-2024-01-min-1400x933.jpg",
@@ -57,69 +123,6 @@ window.TIN_TUC = {
             }
           ],
           "tieuDe": "Lyten Signs Deal for Northvolt's 110-Hectare Heide Site in Germany, Targeting More Than 1,000 Jobs and a Battery-Plus-AI Hub by 2027"
-        },
-        {
-          "anh": [
-            "https://autoscoop.in/wp-content/uploads/2026/12/maruti-fire-representative-1600x900-1024x576.jpg",
-            "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8e/Suzuki_Swift_%282024%29_hybrid_DSC_7921.jpg/960px-Suzuki_Swift_%282024%29_hybrid_DSC_7921.jpg",
-            "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/85/Suzuki_Swift_%282024%29_hybrid_DSC_7924.jpg/960px-Suzuki_Swift_%282024%29_hybrid_DSC_7924.jpg",
-            "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6a/Suzuki_Baleno_GLX_UAE_02_%28cropped%29.jpg/960px-Suzuki_Baleno_GLX_UAE_02_%28cropped%29.jpg",
-            "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a6/Suzuki_Swift_%28A2L%29_Pre-Facelift.jpg/960px-Suzuki_Swift_%28A2L%29_Pre-Facelift.jpg"
-          ],
-          "baiViet": [
-            "India's largest carmaker has put a number on the disruption caused by a fire at one of its component suppliers. Maruti Suzuki said on 22 December 2026 that production in the 2026-27 fiscal year could be affected by a maximum of approximately 35,000 vehicles, ten days after the 12 December fire disrupted component supplies to its factories in Haryana. Reuters reported the estimate from the company's regulatory filing, while Indian business outlets identified the supplier as Krishna Maruti, a plastic-parts maker at Bhangrola near IMT Manesar in Gurugram.",
-            "## A 35,000-unit hit against a much larger production base",
-            "The shortfall is material for customers waiting for cars, but it is a small share of Maruti Suzuki's total capacity. Moneycontrol calculated the estimate at about 1.2 percent of annual installed capacity of 2.9 million vehicles, and the company said it would work to minimise the impact while organising component supplies with the supplier. No loss of life or human injury was reported, according to the filing summarised by Moneycontrol.",
-            "The timing nevertheless adds pressure to an already stretched order book. The Hindu BusinessLine reported that Maruti Suzuki had 225,000 pending bookings at the end of November, after building 1.766 million vehicles between April and November and 2.307 million in the previous fiscal year. Monthly production had recently run between about 206,000 and 260,000 units, so a 35,000-vehicle loss equates to only a fraction of one month's output, but it lands while the company is trying to clear demand rather than chase it.",
-            "## Haryana plants exposed, Gujarat unaffected",
-            "The geography of Maruti Suzuki's factory network explains both the risk and the limit of the disruption. Its three Haryana plants at Gurugram, Manesar and Kharkhoda sit close to the affected supplier cluster, with Manesar rated at about 900,000 units a year and Gurugram and Kharkhoda at roughly 500,000 each. Production at the Hansalpur plant in Gujarat, by contrast, was reported to be unaffected, giving the company a large southern base that can keep building while Haryana supply is restored.",
-            "Business Today placed the incident inside a wider expansion story: Maruti Suzuki has lifted annual capacity to 2.9 million units, aims for 4 million by FY2031, and sources around 91 percent of component value from Indian suppliers. That deep local supplier base supports cost control and exports, but the Krishna Maruti fire shows how a single plastics-parts facility can still ripple into national output when several high-volume plants depend on the same industrial belt.",
-            "## What buyers and investors should watch next",
-            "Maruti Suzuki has not presented 35,000 units as a fixed loss; it is a maximum estimate based on the current assessment, and the final figure will depend on how quickly alternative component supplies are organised and normal production resumes. For buyers, the practical question is whether waiting periods lengthen on Haryana-built models. For investors, the test is whether the company can recover the lost volume later in the fiscal year without overtime costs or model-mix disruption erasing the benefit of its capacity expansion."
-          ],
-          "nguon": [
-            {
-              "link": "https://www.reuters.com/world/india/indias-maruti-suzuki-flags-35000-units-production-hit-after-fire-supplier-2026-12-22/",
-              "ten": "Reuters"
-            },
-            {
-              "link": "https://www.thehindubusinessline.com/companies/maruti-suzukis-fy27-production-at-risk-supplier-fire-may-impact-up-to-35000-vehicles/article71845240.ece",
-              "ten": "The Hindu BusinessLine"
-            },
-            {
-              "link": "https://www.businesstoday.in/amp/auto/story/maruti-suzuki-expects-35000-unit-production-loss-in-fy27-due-to-supplier-fire-575156-2026-12-22",
-              "ten": "Business Today"
-            }
-          ],
-          "tieuDe": "Maruti Suzuki Warns Supplier Fire Could Cut Up to 35,000 Vehicles From FY2026-27 Output as 225,000 Orders Wait"
-        },
-        {
-          "tieuDe": "Fully Electric Cars Pass 25% of Global New Car Sales for the First Time: 25.6% in November as China Tops 50% Pure-EV Share and the US Ranks 51st at 6.18%, Ember Data Shows",
-          "anh": [
-            "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/60/2022_BYD_Seal.jpg/960px-2022_BYD_Seal.jpg",
-            "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/ff/BYD_Seal_IAA_2023_1X7A0371.jpg/960px-BYD_Seal_IAA_2023_1X7A0371.jpg",
-            "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/22/2020_Volkswagen_ID.3_1st_Front.jpg/960px-2020_Volkswagen_ID.3_1st_Front.jpg",
-            "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/41/Cupra_Born_IAA_2021_1X7A0254.jpg/960px-Cupra_Born_IAA_2021_1X7A0254.jpg",
-            "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7e/2019_BMW_i3_%28Giga_Turbine_style_429_wheel%29.jpg/960px-2019_BMW_i3_%28Giga_Turbine_style_429_wheel%29.jpg"
-          ],
-          "baiViet": [
-            "## A quarter of the world’s new cars, with a plug on a third",
-            "Battery-electric vehicles accounted for 25.6% of all new passenger cars sold worldwide in November 2026, passing a quarter of the global market for the first time and beating the previous record of 23% set in September, InsideEVs and MotorQuant reported from data released on 21 December by energy think tank Ember. Plug-in hybrids added another 8.56%, so roughly 34% of new cars sold globally had a plug. About 1.6 million battery-electric cars were registered in the month, alongside 558,741 plug-in hybrids and 4.3 million combustion and conventional-hybrid vehicles; Ember’s tally covers 59 countries that made up more than 80% of global car sales in 2025.",
-            "## China crosses half, combustion halves",
-            "China drove the milestone: fully electric cars took more than half of its new car sales in a single month for the first time, with a record 899,000 sold in November against roughly 471,000 combustion cars. That happened even as China’s overall new car sales fell 23.1% year over year, according to China Passenger Car Association data cited by Reuters — the decline concentrated in petrol models while EVs kept gaining. Over the twelve months to November, China bought about 7.6 million battery-electric cars, a 40.5% share ranking only 12th worldwide by share but towering over every market by volume; Ember analyst Euan Graham said the momentum confirms China’s EV market is now truly driven by consumers.",
-            "## Leaders, laggards and the fuel implication",
-            "By twelve-month share, Norway led the world at 97.9%, followed by Hong Kong at 88.8%, Denmark at 82.8%, Nepal at 76.7% and Singapore at 61.3%, while the United States ranked 51st at just 6.18% despite being the second-largest EV market by volume with 987,480 sold. Europe also accelerated, with EV sales up 34% year on year in November on sharp gains in France and Germany. Ember argues promoting EVs is the single most effective measure to cut fossil-fuel dependence — and with one in four new cars now fully electric, each month at this share permanently removes a slice of future petrol and diesel demand."
-          ],
-          "nguon": [
-            {
-              "ten": "InsideEVs",
-              "link": "https://insideevs.com/news/819654/ev-sales-record-global-november/"
-            },
-            {
-              "ten": "MotorQuant",
-              "link": "https://motorquant.com/news/pure-evs-pass-25-percent-of-global-car-sales-for-first-time-in-november/"
-            }
-          ]
         }
       ]
     },
@@ -127,6 +130,39 @@ window.TIN_TUC = {
       "id": "cong-nghe-mau-moi",
       "ten": "🔋 Technology & New Models",
       "tin": [
+        {
+          "tieuDe": "Tesla Sued Over Fatal 2025 Model 3 Crash as Lawsuit Alleges Autopilot Saw the Truck 11.2 Seconds Before Impact and Never Braked",
+          "anh": [
+            "https://www.autoblog.com/.image/MjA5MDg4ODMyMTc1NjEzNTUy/close-up-of-a-tesla-model-3-driving-down-a-highway-on-autopilot.jpg?profile=share16-9",
+            "https://javipas.com/wp-content/uploads/2026/05/tesla-autogiro.jpg",
+            "https://ev-soudan.jp/wp-content/uploads/2026/11/15-autopilot-computer-1024x576.webp",
+            "https://www.slashgear.com/img/gallery/the-biggest-myths-about-tesla-self-driving-you-should-know-about/its-synonymous-with-autopilot-1677600278.jpg",
+            "https://www.iasottilenoleggi.it/wp-content/uploads/2026/11/tesla_page-0001.jpg"
+          ],
+          "baiViet": [
+            "The family of Illinois doctor Syed Imam has added Tesla to a wrongful-death lawsuit over a May 15, 2025 crash, alleging the Model 3's driver-assistance software detected a crossing semi-truck well before impact but neither warned the driver nor braked.",
+            "## What the complaint says the car saw",
+            "Imam, a 44-year-old nephrologist from Peoria, was driving north on US Route 67 near Monmouth, Illinois, with Autopilot engaged when a tractor-trailer pulled into his path, according to the amended complaint filed December 21 in Will County Circuit Court. Vehicle data cited in the lawsuit says the camera system identified the truck 11.2 seconds before impact and predicted for the final 6.5 seconds that it would cross the car's path, yet the car allegedly did not brake, steer or warn before driving under the trailer at highway speed.",
+            "## Fraud claims join the wrongful-death case",
+            "The suit, first brought against the truck driver and two trucking companies, now also accuses Tesla of defective design and misleading consumers about Autopilot's capabilities, pointing to Tesla's 2016 claim that its cars had the hardware needed to drive themselves more safely than a human. The car ran Tesla's latest Hardware 4 platform, which also underpins Full Self-Driving and the planned Cybercab robotaxis, making the case relevant beyond one crash.",
+            "## The supervision question at the centre",
+            "Tesla's owner's manual states Autopilot helps maintain speed, distance and lane position but is not a self-driving feature, and drivers must keep hands on the wheel and eyes on the road; the company also notes the features cannot prevent all crashes. The legal fight will therefore turn on a familiar split: what the system detected and failed to act on, versus what the driver was told to expect. The case arrives amid multiple federal investigations into Tesla's self-driving technology."
+          ],
+          "nguon": [
+            {
+              "ten": "Reuters",
+              "link": "https://www.reuters.com/legal/litigation/tesla-sued-over-fatal-2025-crash-tied-driver-assistance-technology-2026-12-23/"
+            },
+            {
+              "ten": "Fox Business",
+              "link": "https://foxbusiness.com/technology/tesla-facing-wrongful-death-lawsuit-after-illinois-doctor-decapitated-autopilot-crash"
+            },
+            {
+              "ten": "The Times of India",
+              "link": "https://timesofindia.indiatimes.com/world/us/illinois-doctor-was-killed-in-tesla-autopilot-crash-in-2025-his-widow-now-sues-elon-musks-company-alleges-safety-system-failed-to-stop-car/articleshow/136976640.cms"
+            }
+          ]
+        },
         {
           "anh": [
             "https://media.whichcar.com.au/uploads/2026/12/GWM-V8X-1.jpeg",
@@ -161,34 +197,6 @@ window.TIN_TUC = {
             }
           ],
           "tieuDe": "GWM Wey V8X and V9X Put 100 kWh Semi-Solid Batteries on Sale in China With 665 km Range and 10.6-Minute Fast Charging"
-        },
-        {
-          "tieuDe": "Slate Starts Building Its $24,950 Analog Electric Pickup in Indiana: No Touchscreen, Crank Windows, 205 Miles of Range, First Deliveries Promised by the End of 2026",
-          "anh": [
-            "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fe/Slate_truck_at_demo_event_in_Chestnut_Hill%2C_MA_October_2026_1.jpg/960px-Slate_truck_at_demo_event_in_Chestnut_Hill%2C_MA_October_2026_1.jpg",
-            "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d3/Slate_truck_at_demo_event_in_Chestnut_Hill%2C_MA_October_2026_2.jpg/960px-Slate_truck_at_demo_event_in_Chestnut_Hill%2C_MA_October_2026_2.jpg",
-            "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0f/Slate_truck_at_demo_event_in_Chestnut_Hill%2C_MA_October_2026_3.jpg/960px-Slate_truck_at_demo_event_in_Chestnut_Hill%2C_MA_October_2026_3.jpg",
-            "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fe/Slate_truck_at_demo_event_in_Chestnut_Hill%2C_MA_October_2026_4.jpg/960px-Slate_truck_at_demo_event_in_Chestnut_Hill%2C_MA_October_2026_4.jpg",
-            "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9d/Slate_truck_at_demo_event_in_Chestnut_Hill%2C_MA_October_2026_6.jpg/960px-Slate_truck_at_demo_event_in_Chestnut_Hill%2C_MA_October_2026_6.jpg"
-          ],
-          "baiViet": [
-            "## Production rolling, orders next",
-            "Slate Auto has started production of its stripped-down, low-cost electric pickup less than two years after emerging from stealth, TechCrunch and Notebookcheck reported after the Jeff Bezos-backed startup posted a factory video on Monday 21 December with the message “Production is rolling. Next up: your turn to order.” Assembly happens at a 1.4-million-square-foot former printing plant in Warsaw, Indiana, renovated since 2025 and filled with hundreds of workers and 374 robots for spot-welding and material handling. The plant is designed for annual capacity of 150,000 vehicles, a run rate Slate expects to reach by the end of 2027.",
-            "## Deliberately analog, priced to undercut everything",
-            "The two-seat truck starts at $24,950 before a $1,450 destination charge — $26,400 all-in, which would make it the cheapest new EV and the cheapest new pickup in the United States when sales begin. It is finished in unpainted grey, skips power windows and a central infotainment screen, and is built in one configuration from roughly 800 parts against some 4,000 in conventional vehicles. Power comes from a 65 kWh lithium-iron-phosphate battery (63 kWh usable) and a single 181 hp rear motor, for an estimated 205 miles (330 km) of range; a conversion kit turns it into a five-seat SUV starting at $29,950.",
-            "## The delivery deadline is the real test",
-            "Slate’s website still promises first customer deliveries by the end of 2026, leaving under two weeks from the production announcement, and the company did not respond to requests for an update on deliveries or its current build rate. That gap — between robots welding frames and trucks reaching buyers — is what will decide whether the analog bet is real. If Slate holds its price, it attacks the exact gap Cox Automotive identified this week: American buyers who want lower fuel costs without paying average new-vehicle prices above $51,000."
-          ],
-          "nguon": [
-            {
-              "ten": "TechCrunch",
-              "link": "https://techcrunch.com/2026/12/21/slate-auto-starts-production-of-its-low-cost-analog-ev-pickup-truck/"
-            },
-            {
-              "ten": "Notebookcheck",
-              "link": "https://www.notebookcheck.net/Affordable-electric-pickup-truck-with-no-touchscreen-enters-production-in-the-US.1485903.0.html"
-            }
-          ]
         }
       ]
     }
