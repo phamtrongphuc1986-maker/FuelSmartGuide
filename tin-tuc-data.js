@@ -17,7 +17,7 @@
 // turns those lines into H2 subheadings. Articles missing anh still
 // render (placeholder cover), but new articles must not omit it.
 window.TIN_TUC = {
-  "capNhat": "Thursday, December 24, 2026 — morning edition",
+  "capNhat": "Friday, December 25, 2026 — morning edition",
   "nhom": [
     {
       "id": "thi-truong-chinh-sach",
@@ -25,102 +25,98 @@ window.TIN_TUC = {
       "tin": [
         {
           "anh": [
-            "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1c/Unleaded_gasoline_pump.jpg/1280px-Unleaded_gasoline_pump.jpg",
-            "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cc/Gasoline_pump%2C_Orlen_%E2%80%93_Polish_national_petrol_station._Tomasz%C3%B3w_Mazowiecki%2C_Saint_Anthony_Street.jpg/1280px-Gasoline_pump%2C_Orlen_%E2%80%93_Polish_national_petrol_station._Tomasz%C3%B3w_Mazowiecki%2C_Saint_Anthony_Street.jpg",
-            "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/75/Bharat_Petroleum_fuel_price_in_April_2024.jpg/1280px-Bharat_Petroleum_fuel_price_in_April_2024.jpg",
-            "https://upload.wikimedia.org/wikipedia/commons/1/16/Fuel_prices_sign%2C_Belfast_%281_September_2019%29_-_geograph.org.uk_-_6253376.jpg",
-            "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/33/Gasoline_purchase_in_a_PDVSA_station_pump_%28Venezuela%29.jpg/1280px-Gasoline_purchase_in_a_PDVSA_station_pump_%28Venezuela%29.jpg"
+            "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a0/CATL%2C_IAA_2024%2C_Hanover_%28P1190827%29.jpg/1280px-CATL%2C_IAA_2024%2C_Hanover_%28P1190827%29.jpg",
+            "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7c/CATL%2C_IAA_2024%2C_Hanover_%28P1190829%29.jpg/1280px-CATL%2C_IAA_2024%2C_Hanover_%28P1190829%29.jpg",
+            "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/92/CATL_Lifepo4_302Ah.jpg/1280px-CATL_Lifepo4_302Ah.jpg",
+            "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c6/CATL_in_Arnstadt_2.jpg/1280px-CATL_in_Arnstadt_2.jpg",
+            "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4e/Ford_Mustang_Mach-E_GT_IAA_2021_1X7A0176.jpg/1280px-Ford_Mustang_Mach-E_GT_IAA_2021_1X7A0176.jpg"
           ],
           "baiViet": [
-            "American motorists are heading into Christmas with the highest December fuel prices in more than 25 years, even though pump prices have started to slip. Regular unleaded gasoline averaged $3.43 a gallon between December 1 and December 21, while diesel averaged $5.33, according to AAA data analysed by Reuters — the most expensive December in records going back to 2000, without adjusting for inflation.",
-            "## A small dip from a very high level",
-            "By December 23 the national average for regular gasoline had eased to about $3.36 a gallon and diesel to about $5.00, AAA figures reported by Fox Business show. Diesel was down from $5.19 a week earlier and $5.82 a month earlier, but still far above the roughly $3.59 average of a year ago; gasoline, too, remained about 50 cents above last December. Only Hawaii ($5.49 for regular, $7.13 for diesel) and California ($5.14 and $6.80) still averaged above $5 for regular gasoline.",
-            "## War, refineries and a record diesel spike",
-            "Reuters links the elevated level to the US-Israeli war against Iran, which began on February 28 and disrupted global oil shipments, together with attacks on Russian refineries. Diesel — the fuel of trucking, farming and manufacturing — was pushed above $6 a gallon for the first time and set a record of about $6.53 in September, according to AAA. GasBuddy analyst Patrick De Haan told Reuters diesel has more room to fall, although a prolonged cold spell could reverse the trend by lifting demand for heating oil, which competes with diesel for supply.",
-            "## What it means for drivers and fleets",
-            "For households, the December average matters more than the latest daily dip: holiday road trips are being fuelled at prices no December driver has faced since 2000. For freight and delivery operators, diesel near $5 a gallon keeps pressure on shipping and grocery costs even after the retreat from September's record. De Haan still expects Americans to keep their holiday itineraries, arguing that deep travel traditions will sustain heavy Christmas traffic despite the cost — a reminder that demand, not just crude, will decide whether January brings real relief."
+            "Contemporary Amperex Technology Co. Ltd. (CATL), the world's largest maker of electric-vehicle batteries, has taken the US Department of Defense to federal court in Washington to challenge its place on the Pentagon's list of 'Chinese military companies'. The complaint, filed late on December 17 and reported by Reuters the following day, argues that the designation — first applied to CATL in January 2025 under Section 1260H of the National Defense Authorization Act — was arbitrary and unlawful, and that the Pentagon lacked sufficient evidence for it. CATL says it develops batteries for civilian use and is not owned or controlled, directly or indirectly, by the Chinese government or military.",
+            "## A label with commercial teeth",
+            "The listing is not a formal sanction and does not generally bar CATL from doing business in the United States, but it already prohibits the Defense Department from contracting directly with listed firms, and from 2027 it will restrict the Pentagon from buying listed companies' products or services through third parties as well. CATL told the court the label has caused serious reputational harm: several major American automotive and energy companies have terminated arrangements or declined new partnerships because of it, even though the company employs about 300 people in the US and counts Ford, BMW, Mercedes-Benz, Hyundai and Volvo among its partners. In a statement to Reuters, CATL said its US and global operations remain unaffected by the legal proceedings; the Pentagon did not immediately comment.",
+            "## Why Ford's Michigan plant sits in the middle",
+            "The most visible American connection is Ford, which licenses CATL lithium-iron-phosphate cell technology for its BlueOval Battery Park in Marshall, Michigan — a Ford-owned and Ford-operated plant where the first LFP cells rolled off the line in November, bound for prototypes of Ford's coming low-cost electric pickup. That licensing model is exactly the kind of arrangement the designation makes politically and commercially harder, even where no Pentagon contract is involved. CATL is the latest Chinese company to challenge the list through litigation, after two BYD subsidiaries sued in October over a related federal restriction.",
+            "## What it means for EV buyers",
+            "CATL's scale makes the case more than a legal footnote: SNE Research put its global battery installations at 438.7 GWh from January to October 2026, a 38.4% market share — roughly one in three EVs on the road worldwide carries its cells. If the label survives, American carmakers licensing Chinese battery technology face continued political headwinds and some partners may keep walking away; if CATL wins, a key channel for cheaper LFP batteries in US-built EVs gets legal breathing room. No hearing date or ruling timetable has been reported."
           ],
           "nguon": [
             {
-              "link": "https://www.reuters.com/business/energy/us-drivers-face-highest-pre-christmas-fuel-prices-since-y2k-data-shows-2026-12-23/",
+              "link": "https://insideevs.com/news/819380/catl-sues-the-pentagon",
+              "ten": "InsideEVs"
+            },
+            {
+              "link": "https://cnevpost.com/2026/12/18/catl-sues-pentagon-military-designation/",
+              "ten": "CnEVPost"
+            }
+          ],
+          "tieuDe": "CATL Sues the Pentagon Over Its 'Chinese Military Company' Label, Saying the Designation Has Cost It US Auto and Energy Deals"
+        },
+        {
+          "anh": [
+            "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/44/BYD_Dolphin_IAA_2023_1X7A0634.jpg/1280px-BYD_Dolphin_IAA_2023_1X7A0634.jpg",
+            "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9f/BYD_Dolphin_%28Global_version%29_IMG_9507.jpg/1280px-BYD_Dolphin_%28Global_version%29_IMG_9507.jpg",
+            "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2f/2025_BYD_Dolphin_Surf.jpg/1280px-2025_BYD_Dolphin_Surf.jpg",
+            "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b5/Electric_vehicle_charging_stations_in_Stuttgart_1X7A6287.jpg/1280px-Electric_vehicle_charging_stations_in_Stuttgart_1X7A6287.jpg",
+            "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/10/PisaEnelXChargingStation.jpg/1280px-PisaEnelXChargingStation.jpg"
+          ],
+          "baiViet": [
+            "Battery-electric cars came within a whisker of becoming the European Union's best-selling powertrain in November. Provisional figures published by the European Automobile Manufacturers' Association (ACEA) on December 22 show 305,625 new battery-electric cars registered in the EU during the month, up 61.9% from a year earlier and equal to about 31.9% of all new registrations. Total EU registrations rose 7.8% to 956,606 vehicles, while petrol and diesel sales each fell by roughly a quarter.",
+            "## A quarter of the market over eleven months",
+            "From January through November, the EU registered 2,516,499 battery-electric cars, up 51.4% year on year, lifting their market share from 16.9% to 24.2%. Hybrids still lead the year-to-date table at 35.7%, and in November alone hybrids, at 311,647 registrations, stayed just 6,022 units ahead of pure electrics. ACEA attributes the electrified surge to purchase incentives, a wider choice of models and tougher competition, and stresses that the 2026 figures remain provisional.",
+            "## BYD ahead of Tesla, both doubling",
+            "China's BYD registered 34,318 cars in the EU in November, up 111%, while Tesla registered 29,183, up 140.7%; both totals cover all powertrains, including BYD's plug-in hybrids. Over the first eleven months BYD reached 271,471 EU registrations, up 145%, overtaking Tesla's 227,525, up 76.4%, and also passing Ford. Volkswagen Group remains the clear market leader at about 2.71 million registrations, slightly down on the year.",
+            "## What it means for buyers",
+            "With battery-electrics at 24.2% of the market after eleven months, a strong December could take them close to one in four of all new cars sold in the EU in 2026. For shoppers, the combination of incentives, more models and Chinese brands scaling up quickly means keener pricing and choice; ACEA's full-year figures are due in late January."
+          ],
+          "nguon": [
+            {
+              "link": "https://www.bluewin.ch/en/news/electric-cars-in-high-demand-in-the-eu-byd-and-tesla-see-strong-growth-li.3724941",
+              "ten": "Bluewin (ACEA data)"
+            },
+            {
+              "link": "https://theevreport.com/eu-car-registrations-november-2026-battery-electric",
+              "ten": "The EV Report"
+            },
+            {
+              "link": "https://www.bevdriver.com/eu-electric-car-sales-november-2026",
+              "ten": "BevDriver"
+            }
+          ],
+          "tieuDe": "EU Battery-Electric Registrations Jump 61.9% in November to 305,625 Cars, Taking Nearly a Third of the Market as BYD Stays Ahead of Tesla"
+        },
+        {
+          "anh": [
+            "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c0/Nissan_Leaf%2C_GIMS_2019%2C_Le_Grand-Saconnex_%28GIMS0734%29.jpg/1280px-Nissan_Leaf%2C_GIMS_2019%2C_Le_Grand-Saconnex_%28GIMS0734%29.jpg",
+            "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/62/2017_Nissan_LEAF_%28ZE0_MY17%29_hatchback_%282018-11-02%29_01.jpg/1280px-2017_Nissan_LEAF_%28ZE0_MY17%29_hatchback_%282018-11-02%29_01.jpg",
+            "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/57/Nissan_Leaf_%28ZE2%29_autoMOBIL_T%C3%BCbingen_2025_DSC_2751.jpg/1280px-Nissan_Leaf_%28ZE2%29_autoMOBIL_T%C3%BCbingen_2025_DSC_2751.jpg",
+            "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5b/2018_Nissan_Leaf_Tekna_Front.jpg/1280px-2018_Nissan_Leaf_Tekna_Front.jpg",
+            "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/55/2021_Nissan_Leaf_Tekna_%2B.jpg/1280px-2021_Nissan_Leaf_Tekna_%2B.jpg"
+          ],
+          "baiViet": [
+            "Japan's auto industry is reshaping itself around its weakest giant. Public broadcaster NHK reported on December 24 that Honda Motor has approached Nissan Motor about strengthening their partnership, including a possible capital alliance, a day after Reuters reported that Toyota Motor, the world's largest automaker, had proposed cooperating with Nissan on engines and supplying it with hybrid technology. Nissan shares jumped 12.8% in afternoon trade in Tokyo, on track for their biggest one-day gain in two years. Nissan declined to comment on speculation, and Honda said the information had not been released by the company.",
+            "## Two different offers on the table",
+            "The two approaches differ in kind. Toyota is said to want to supply Nissan with hybrid power systems, including engines and motors — as it already does for Mazda and Suzuki — and has explicitly denied considering a capital alliance, saying only that it continues discussions with various companies about potential cooperation. Honda's reported approach goes further: NHK says the questions for negotiation include how large an equity stake Honda would hold in Nissan and whether Nissan would hold Honda shares in return.",
+            "## A merger revived after last year's collapse",
+            "Honda and Nissan announced in December 2024 that they would pursue business integration through a joint holding company, but talks collapsed in February 2025 after Honda proposed making Nissan a wholly owned subsidiary and Nissan objected. Technical cooperation continued regardless: the two are jointly developing electronic control units and the operating system for next-generation software-defined vehicles, and are discussing cooperation on battery procurement for electric vehicles. A capital tie-up would rebuild that relationship on new terms.",
+            "## Why now: Chinese competition and Nissan's cash burn",
+            "The flurry reflects pressure from Chinese electric-vehicle makers such as BYD making aggressive inroads in Southeast Asia, Europe and beyond, and Nissan's own finances: its automotive business burned through about 493 billion yen in cash in the six months through September, and its market value stood near 949 billion yen on Wednesday, far below Toyota's and Honda's, even though it still held about 2.35 trillion yen in cash. Whether a Toyota-led supply web, a Honda capital link, or both can stabilise Nissan is now the central question for Japan's car industry."
+          ],
+          "nguon": [
+            {
+              "link": "https://www.reuters.com/world/asia-pacific/honda-has-approached-nissan-ties-including-capital-tie-up-nhk-reports-2026-12-24/",
               "ten": "Reuters"
             },
             {
-              "link": "https://foxbusiness.com/lifestyle/gas-prices-dip-ahead-christmas-but-two-states-remain-stubbornly-above-5",
-              "ten": "Fox Business"
+              "link": "https://www3.nhk.or.jp/nhkworld/news/20261224de96988/",
+              "ten": "NHK World-Japan"
             },
             {
-              "link": "https://gasprices.aaa.com/",
-              "ten": "AAA Fuel Prices"
+              "link": "https://economictimes.indiatimes.com/industry/auto/auto-news/nissan-revives-merger-talks-with-honda-seeks-toyota-engine-partnership-report/articleshow/137001441.cms",
+              "ten": "The Economic Times"
             }
           ],
-          "tieuDe": "US Drivers Face the Most Expensive December at the Pump Since 2000, Even as Prices Ease Before Christmas"
-        },
-        {
-          "tieuDe": "Toyota Targets 10 Million Vehicles in 2027 as Hybrid Output Heads for a Record 5.3 Million and Motomachi Pauses for a Four-Year Rebuild",
-          "anh": [
-            "https://assets.bobitstudios.com/image/upload/f_auto,q_auto,dpr_auto,c_limit,w_920/2020rav4_1775997648954_tjloac.jpg",
-            "https://media.automotiveworld.com/app/uploads/2026/06/22181449/tmmk-rav4-2026-1024x683.jpg",
-            "https://thenewswheel.com/wp-content/uploads/2021/03/Toyota-RAV4-Hybrid-13th-Milllion-Vehicle-at-TMMK.jpg",
-            "https://rpmweb.ca/imager/medias/9903323/TMMC_Woodstock_11_Millionth_RAV4-83_ad02c10575d688bd3d9347fa060773a3.webp",
-            "https://autoproyecto.com/wp-content/uploads/2020/01/20200106TMMKRav4050-scaled-1.jpg"
-          ],
-          "baiViet": [
-            "Toyota plans to build 10 million vehicles worldwide in 2027, about 3% more than the roughly 9.7 million projected for 2026, betting that hybrid demand in North America and new-energy vehicles in China will outweigh cooling appetite for conventional petrol cars.",
-            "## Hybrids carry the growth plan",
-            "Global hybrid production is expected to reach a record 5.3 million units in 2027, up from about 5.05 million this year. Toyota will raise RAV4 hybrid output in North America, increase production in China in the second half of 2027 with locally developed new-energy models, and add capacity in Brazil and India for emerging markets. About 70% of output will be outside Japan, while domestic production is held near 3.4 million vehicles, above the three-million level Toyota aims to preserve for jobs and skills.",
-            "## Motomachi stops in 2029, restarts in 2033",
-            "In a separate announcement, Toyota said mass-production lines at the Motomachi plant in Toyota City will be suspended in 2029 and resume in 2033 for a full renovation with artificial intelligence and robotics. The plant began operating in 1959, has annual capacity of about 60,000 vehicles and had produced 37 models and 12.49 million vehicles by December 18. Other domestic plants will cover the gap during the rebuild.",
-            "## What the target says about the transition",
-            "The plan is not a pure-electric pivot: hybrids alone would account for more than half of Toyota's 2027 output. That gives the world's largest automaker volume and emissions progress without depending entirely on battery-electric demand, but it also means engine, battery and power-electronics supply must scale together. The Motomachi pause shows the other side of the strategy — even record production targets require retiring and rebuilding the oldest lines rather than simply adding new ones."
-          ],
-          "nguon": [
-            {
-              "ten": "Reuters",
-              "link": "https://www.reuters.com/business/autos-transportation/toyota-produce-10-million-vehicles-2027-plans-japan-plant-overhaul-2026-12-23/"
-            },
-            {
-              "ten": "The Japan Times",
-              "link": "https://www.japantimes.co.jp/business/2026/12/23/companies/toyota-global-production-target/"
-            },
-            {
-              "ten": "Kyodo News",
-              "link": "https://english.kyodonews.net/articles/-/95392"
-            }
-          ]
-        },
-        {
-          "tieuDe": "Toyota Recalls 146,819 Tundra and Sequoia Hybrids in the US Over Two Engine-Stall Defects, With No Remedy Yet for the Larger Group",
-          "anh": [
-            "https://thepeoplesnews.org/api/public/article-image/1797366616678-story-223-toyota-tundra-hybrid-sequoia-recall-no-fix-yet.jpg",
-            "https://www.confidentsapporo.com/img/m/own_news-2026-12-16-toyota-tundra-sequoia-hybrid-engine-recall-1-480.webp",
-            "https://cdn.caradvisers.com/blogs/2026/12/17/upload-1797501863539-01.webp",
-            "https://axleaddict.com/.image/MzE6MDAwMDAwMDAwMDA0Nzk3/toyota-sequoia-4797.png?io=1&profile=w2560&x=0&y=0",
-            "https://autonewstalk.com/wp-content/uploads/2026/12/Toyota-Hybrid-Issue-2026-12-16T190113.000Z.webp"
-          ],
-          "baiViet": [
-            "Toyota is recalling 146,819 Tundra and Sequoia hybrid vehicles in the United States for two separate defects that can stall the engine, the National Highway Traffic Safety Administration said on December 23.",
-            "## Debris in the V35A engine: 122,407 vehicles",
-            "The larger recall covers 122,407 vehicles with V35A engines — certain 2022 to 2025 Tundra Hybrids and 2023 to 2025 Sequoia Hybrids. Manufacturing debris left inside the engine can contaminate it and cause a main bearing to fail. A remedy is still under development, so owners in this group do not yet have a repair to book; reporting on Toyota's filing says owner letters are expected in mid-February 2027.",
-            "## Camshaft cracks: 24,412 newer vehicles",
-            "The second recall covers 24,412 model-year 2025 to 2026 Tundra Hybrid and Sequoia Hybrid vehicles whose camshafts may have been manufactured incorrectly. Cracks can develop and the camshaft can break, potentially stalling the engine. For this group, dealers will inspect and replace the camshaft as necessary free of charge.",
-            "## Why two recalls matter for hybrid buyers",
-            "Both defects end in the same safety outcome — loss of engine power, with the hybrid system able to provide only limited motive power for a short distance. The split remedy is the practical point for owners: camshaft vehicles have an inspection path now, while the much larger debris group must wait for Toyota to define the fix. Owners can check coverage by VIN through Toyota or NHTSA recall lookups rather than relying on model year alone."
-          ],
-          "nguon": [
-            {
-              "ten": "Reuters",
-              "link": "https://www.reuters.com/legal/litigation/toyota-recalls-over-146000-hybrid-vehicles-us-over-possible-engine-stall-nhtsa-2026-12-23/"
-            },
-            {
-              "ten": "The Straits Times",
-              "link": "https://www.straitstimes.com/life/motoring/toyota-recalls-over-146000-hybrid-vehicles-in-us-over-engine-stalling-risk?ref=latest"
-            },
-            {
-              "ten": "The Autowire",
-              "link": "https://theautowire.com/2026/12/21/toyotas-filings-left-hybrid-tundras-and-sequoias-out-of-the-v6-debris-recalls-for-2%c2%bd-years-now-122000-are-in-with-no-fix-yet/"
-            }
-          ]
+          "tieuDe": "Honda Approaches Nissan on a Capital Tie-Up as Toyota Offers Hybrid Technology, Sending Nissan Shares Up 12.8% in Tokyo"
         }
       ]
     },
@@ -130,69 +126,69 @@ window.TIN_TUC = {
       "tin": [
         {
           "anh": [
-            "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0e/Tesla_Cybercab_at_Santana_Row_side_view_dllu.jpg/1280px-Tesla_Cybercab_at_Santana_Row_side_view_dllu.jpg",
-            "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c7/Tesla_Cybercab_Auto_Zuerich_2026_IMG_9169.jpg/1280px-Tesla_Cybercab_Auto_Zuerich_2026_IMG_9169.jpg",
-            "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a7/Tesla_Cybercab_on_Interstate_280_near_Palo_Alto_dllu.jpg/1280px-Tesla_Cybercab_on_Interstate_280_near_Palo_Alto_dllu.jpg",
-            "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/62/Tesla_Cybercab_at_Santana_Row_oblique_view_dllu.jpg/1280px-Tesla_Cybercab_at_Santana_Row_oblique_view_dllu.jpg",
-            "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/dc/Tesla_Cybercab_at_Santana_Row_interior_dllu.jpg/1280px-Tesla_Cybercab_at_Santana_Row_interior_dllu.jpg"
+            "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/37/2018_Jaguar_I-Pace_EV400_AWD_Front.jpg/1280px-2018_Jaguar_I-Pace_EV400_AWD_Front.jpg",
+            "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e3/Jaguar_I-Pace_%282019%29.jpg/1280px-Jaguar_I-Pace_%282019%29.jpg",
+            "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f7/Berlin%2C_Flughafen_Tempelhof%2C_Berlin_E-Prix_2019%2C_Greentech_Festival%2C_Jaguar_I-Pace_--_2019_--_4395.jpg/1280px-Berlin%2C_Flughafen_Tempelhof%2C_Berlin_E-Prix_2019%2C_Greentech_Festival%2C_Jaguar_I-Pace_--_2019_--_4395.jpg",
+            "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d3/Jaguar_I-Pace_COTY_Genf_2019_1Y7A4970.jpg/1280px-Jaguar_I-Pace_COTY_Genf_2019_1Y7A4970.jpg",
+            "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e5/Close-up_of_an_electric_car_charging._Traffic_lights_in_a_blurry_background.jpg/1280px-Close-up_of_an_electric_car_charging._Traffic_lights_in_a_blurry_background.jpg"
           ],
           "baiViet": [
-            "Tesla has delivered its first Cybercab to an external, private customer, chief executive Elon Musk announced on December 23, extending the purpose-built robotaxi beyond the company's own ride-hailing fleet. The gold two-seater — which has no steering wheel or pedals — was handed over in Austin, Texas, to Matt Holm, president of the Tesla Owners Club of Austin, who posted video of the car arriving on his street; Musk said it had delivered itself, although neither he nor Tesla's AI chief said whether a chase car or remote operator was involved.",
-            "## Cheapest Tesla, but the subscription is the product",
-            "The Cybercab is priced at $29,990 for select, invite-only buyers, making it the cheapest Tesla to date, but it requires a $299 monthly subscription for its autonomous-driving capability and will not drive without it. Electrek reports Holm's total came to $32,299.88 with tax and fees, with the first subscription month free. InsideEVs notes owners also cannot use the cars commercially, according to the ownership contract, and operation is restricted to geofenced areas approved for Tesla's robotaxi service — reported to include Austin, Dallas and Miami.",
-            "## A joystick instead of a steering wheel",
-            "For the final metres, Holm moved the car from the street into his driveway using an on-screen joystick, a manual mode limited to about 2 mph that Tesla warns is not intended for public roads. The Cybercab was unveiled in 2024 and began commercial operations in Austin in September 2026; orders to hand-picked customers opened in November, two months after Tesla told investors on an earnings call that customer sales would start by year-end. InsideEVs calls it the first time a vehicle designed to operate autonomously, without conventional controls, has been put in an individual's hands rather than a robotaxi operator's.",
-            "## Federal scrutiny is still open",
-            "The handover comes while the US National Highway Traffic Safety Administration investigates how Tesla certified the Cybercab as compliant with federal motor vehicle safety standards despite lacking a steering wheel, brake pedal and mirrors. Reuters reports the probe covers an estimated 1,000 vehicles and examines whether certain standards apply to vehicles designed to operate without human drivers; it is not a finding that Tesla broke the rules. Musk has indicated the rollout will be slow — so the first private Cybercab is best read as a regulatory and business-model test: whether buyers will pay a monthly fee for a car they cannot drive themselves, and whether regulators accept it."
+            "Jaguar Land Rover has told owners of about 17,700 I-Pace electric SUVs built between 2019 and 2021 in the United Kingdom that a charging restriction introduced as a temporary safety measure is now permanent. JLR warned customers in April 2026 about potential thermal overload in the high-voltage battery — the failure mode that can lead to smoke or fire — advising them not to charge beyond 90%, to avoid charging in enclosed spaces and not to park near buildings. A letter to owners, first reported by The Fast Charge newsletter and then by The Guardian, says that after further engineering investigation with battery supplier LG, the company has developed a permanent software remedy, recall H572, that limits maximum usable battery capacity for the rest of the car's life.",
+            "## What owners lose",
+            "The cap trims up to 25 miles (about 40 km) from a full charge: against the I-Pace's original WLTP range of 470 km, the theoretical figure falls to about 423 km. A small proportion of exceptionally high-mileage cars fare worse — beyond 150,000 miles the ceiling is reduced gradually, reaching as little as 80% of original capacity by 300,000 miles. Perhaps the most contentious detail is the dashboard: once updated, the car will display its revised maximum as '100% charged', which JLR says is intended to avoid customer confusion. Affected owners will be asked to visit an authorised repairer for an inspection and the free software update; the letter offers no compensation.",
+            "## Owners push back",
+            "Close to 3,000 UK owners have joined an advocacy group or signed a petition demanding a permanent engineered fix, a buyback or compensation at the car's pre-defect value, arguing that a software cap is not a repair and that resale values — already dented on a model discontinued in 2024 — will fall further now that the smaller battery is official. JLR says it is voluntarily recalling certain I-Pace vehicles manufactured up to the end of the 2021 model year and that only a small number have experienced thermal-overload events. Whether the same permanent cap will be applied in other markets, where earlier I-Pace fire recalls are also open, has not been confirmed.",
+            "## A warning for used-EV shoppers",
+            "For anyone shopping for a used early I-Pace, the practical lesson is to check whether recall H572 has been applied and to price the car as the shorter-range vehicle it now permanently is — the dashboard's '100%' no longer means the battery the first owner paid for. The case also sets an uncomfortable precedent for the wider industry: when a battery defect cannot be economically repaired, a manufacturer may choose to shrink the product by software, and owners' remedy may be limited to organising and petitioning."
           ],
           "nguon": [
             {
-              "link": "https://www.reuters.com/business/autos-transportation/tesla-delivers-first-cybercab-private-customer-amid-us-scrutiny-2026-12-23/",
-              "ten": "Reuters"
+              "link": "https://www.electrive.com/2026/12/22/jaguar-i-pace-receives-battery-lock-amid-fire-risk-concerns/",
+              "ten": "electrive"
             },
             {
-              "link": "https://electrek.co/2026/12/23/tesla-first-cybercab-delivery-mkbhd-bet-stunt/",
-              "ten": "Electrek"
+              "link": "https://evpowered.co.uk/news/jaguar-i-pace-recall-makes-90-percent-battery-limit-permanent-amid-fire-fears/",
+              "ten": "EV Powered"
             },
             {
-              "link": "https://insideevs.com/news/819963/tesla-delivers-its-first-cybercab/",
-              "ten": "InsideEVs"
+              "link": "https://www.whichcar.com.au/news/jaguar-i-pace-ev-battery-fault-fire-software-update-capacity",
+              "ten": "WhichCar"
             }
           ],
-          "tieuDe": "Tesla Hands Its First Cybercab to a Private Buyer in Austin: $29,990, No Steering Wheel, and a $299 Monthly Subscription to Move"
+          "tieuDe": "Jaguar Makes the I-Pace's 90% Charge Cap Permanent for About 17,700 UK Cars, Cutting Up to 25 Miles of Range"
         },
         {
           "anh": [
-            "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c5/Kengkou_Station%2C_Guangzhou_Police_%22capturing%22_Electric_bicycles.jpg/1280px-Kengkou_Station%2C_Guangzhou_Police_%22capturing%22_Electric_bicycles.jpg",
-            "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/63/Electric_assisted_bicycle_in_Japan_5358337867_4aa32aa34e_z.jpg/1280px-Electric_assisted_bicycle_in_Japan_5358337867_4aa32aa34e_z.jpg",
-            "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/15/PSP_Electric_Bike.jpg/1280px-PSP_Electric_Bike.jpg",
-            "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/15/Fat_Tire_Bike_by_Ensey_Motorized_Bikes.jpg/1280px-Fat_Tire_Bike_by_Ensey_Motorized_Bikes.jpg",
-            "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d3/Hunting_ebike_with_battery.png/1280px-Hunting_ebike_with_battery.png"
+            "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/79/Lucid_Gravity%2C_GIMS_2024%2C_Le_Grand-Saconnex_%28GIMS0032-4-RR%29.jpg/1280px-Lucid_Gravity%2C_GIMS_2024%2C_Le_Grand-Saconnex_%28GIMS0032-4-RR%29.jpg",
+            "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/31/Lucid_Gravity%2C_GIMS_2024%2C_Le_Grand-Saconnex_%28GIMS0047-3-RR%29.jpg/1280px-Lucid_Gravity%2C_GIMS_2024%2C_Le_Grand-Saconnex_%28GIMS0047-3-RR%29.jpg",
+            "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c0/Lucid_Gravity%2C_GIMS_2024%2C_Le_Grand-Saconnex_%28GIMS0054-3-RR%29.jpg/1280px-Lucid_Gravity%2C_GIMS_2024%2C_Le_Grand-Saconnex_%28GIMS0054-3-RR%29.jpg",
+            "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/07/Lucid_Gravity_European_Premiere%2C_Munich_%2820250909-P1050533%29.jpg/1280px-Lucid_Gravity_European_Premiere%2C_Munich_%2820250909-P1050533%29.jpg",
+            "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0f/Lucid_Gravity_Grand_Touring%2C_GIMS_2024%2C_Le_Grand-Saconnex_%28GIMS0090-3%29.jpg/1280px-Lucid_Gravity_Grand_Touring%2C_GIMS_2024%2C_Le_Grand-Saconnex_%28GIMS0090-3%29.jpg"
           ],
           "baiViet": [
-            "Police in the Australian state of New South Wales seized 18 non-compliant e-bikes and two e-scooters during an eight-hour joint operation across Newcastle and the Hunter region on December 22, days before Christmas. NSW Police said one seized bike had been modified to travel at about 120 km/h, while the other 17 had been altered so motor assistance continued above the 25 km/h legal cut-off for pedal-assisted e-bikes. Officers also laid seven charges, issued 23 penalty notices and gave 38 cautions.",
-            "## A 13-year-old on a 123 km/h mountain bike",
-            "The most striking stop, at Caves Beach, involved a 13-year-old riding a mountain bike fitted with an electric motor kit whose speedometer indicated it could reach 123 km/h — almost five times the assisted-speed limit. Local reporting says the boy was among the riders stopped during the noon-to-8pm operation, which brought together Traffic and Highway Patrol Command, Newcastle City and Lake Macquarie police, Youth Command, Northern Region Operations and Transport for NSW under Operation E-Voltage, set up in 2025 to target illegal and dangerous e-bike use.",
-            "## Seize-and-crush powers behind the warning",
-            "The blitz is part of a wider New South Wales crackdown on high-powered, throttle-only machines that perform more like motorbikes than bicycles. Recent legislation lets police and Transport for NSW confiscate and destroy illegal e-bikes — 23 were crushed in October — and the state government has been sourcing portable dynamometers to measure e-bike power at the roadside. Police Minister Yasmin Catley framed the operation as a warning to riders and parents over the holiday season, when e-bikes are popular Christmas gifts, while Traffic and Highway Patrol Commander Assistant Commissioner David Driver urged parents to verify that bikes comply with NSW standards before children ride them.",
-            "## The line between e-bike and motorbike",
-            "For buyers, the case underlines a distinction many gift purchases blur: a legal pedal-assisted e-bike stops helping at 25 km/h, whereas a derestricted or throttle-only machine can be treated as an unregistered motor vehicle, seized and potentially destroyed. With patrols continuing through the holidays, Australian authorities are signalling that the cheapest way to add speed — a motor kit or a software unlock — can cost the whole bike. Other markets wrestling with fat-tyre 'e-bikes' ridden by teenagers will be watching whether seizure and crushing changes behaviour more than fines alone."
+            "Lucid has shipped its first batch of commercial-ready Gravity robotaxis from Arizona to California, the company told TechCrunch on December 23 — less than 18 months after Uber announced plans to invest hundreds of millions of dollars in Lucid and autonomous-driving firm Nuro. Unlike the roughly 100 Gravity SUVs already running in Nuro's engineering fleet, these are production vehicles built to carry Uber's paying public. Uber plans to open the service in the San Francisco Bay Area in the first quarter of 2027, starting with free rides, with Houston confirmed as the second market later that year. Lucid announced the milestone on X as 'the completion of the first Lucid Gravity robotaxi fleet for public use', without saying how many vehicles the first batch contains.",
+            "## Built beside the consumer SUV",
+            "The robotaxi's advantage is how little it differs from the retail car: both versions travel the same line at Lucid's 3.9-million-square-foot AMP-1 plant in Casa Grande, Arizona, because the Gravity already has redundant steering, braking, powertrain and power systems. Finished vehicles are then trucked 15 miles to a 400-acre facility in Coolidge — acquired in 2025 from the defunct Nikola Corporation — where the remaining autonomy hardware is installed, integrated and validated; that process took about five days per vehicle in early December and has since been cut in half. Lucid hopes to mass-produce the robotaxi inside AMP-1 itself in 2028, and a next-generation version with self-closing doors is expected later in 2027.",
+            "## Permits are the remaining gate",
+            "Uber and Nuro began driverless testing of Gravity vehicles on Bay Area public roads in November, after Nuro received permission to remove safety drivers, starting in Palo Alto, Mountain View, Los Altos and Sunnyvale. But testing is not deployment: Nuro still needs a driverless deployment permit from the California Department of Motor Vehicles before members of the public can ride, and Uber cannot charge fares until the California Public Utilities Commission issues its own approval — which is why the first rides will be free. The public launch has already slipped once, from late 2026 into early 2027.",
+            "## Scale of the bet",
+            "Uber and its fleet partners have committed to at least 35,000 Lucid robotaxis — about 10,000 based on the Gravity and 25,000 on Lucid's upcoming midsize EV — owned and operated by Uber and available only through its app. For Lucid, whose consumer deliveries remain small, the robotaxi programme is a second volume leg alongside its Saudi factory and midsize model; for riders, it is another entrant in a market where Waymo and Tesla are already carrying passengers. The first production cars reaching California moves the programme from renderings and test fleets to a service that now mainly awaits regulators."
           ],
           "nguon": [
             {
-              "link": "https://www.police.nsw.gov.au/news/news_article?sq_content_src=+dXJsPWh0dHBzOi8vZWJpenByZC5wb2xpY2UubnN3Lmdvdi5hdS9tZWRpYS8xMzA0MDAuaHRtbCZhbGw9MQ%3D%3D",
-              "ten": "NSW Police"
+              "link": "https://techcrunch.com/2026/12/23/inside-lucids-race-to-mass-produce-robotaxis-for-uber/",
+              "ten": "TechCrunch"
             },
             {
-              "link": "https://newy.com.au/2026/12/23/police-seize-18-e-bikes-across-newcastle-and-the-hunter-as-parents-warned-ahead-of-christmas/",
-              "ten": "Newy.com.au"
+              "link": "https://electrek.co/2026/11/24/nuro-lucid-gravity-uber-robotaxi-driverless-testing-bay-area/",
+              "ten": "Electrek"
             },
             {
-              "link": "https://cctimes.au/article/police-seize-18-illegal-e-bikes-in-newcastle-blitz-warn-parents",
-              "ten": "The Central Coast Times"
+              "link": "https://evxl.co/2026/12/24/lucid-ships-first-production-gravity-robotaxis-california-uber/",
+              "ten": "EVXL"
             }
           ],
-          "tieuDe": "Australia Seizes 18 Illegal E-Bikes in a Pre-Christmas Blitz, Including One a 13-Year-Old Rode That Could Reach About 120 km/h"
+          "tieuDe": "Lucid Ships Its First Production Gravity Robotaxis to California for Uber, With Free Public Rides Targeted for Early 2027"
         }
       ]
     }
