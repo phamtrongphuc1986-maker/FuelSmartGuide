@@ -17,12 +17,47 @@
 // turns those lines into H2 subheadings. Articles missing anh still
 // render (placeholder cover), but new articles must not omit it.
 window.TIN_TUC = {
-  "capNhat": "Sunday, December 27, 2026 — evening edition",
+  "capNhat": "Monday, December 28, 2026 — morning edition",
   "nhom": [
     {
       "id": "thi-truong-chinh-sach",
       "ten": "📊 Vehicle Market & Policy",
       "tin": [
+        {
+          "tieuDe": "Philippines EV Factory Incentives Start in January, With Electric Motorcycles Still on the Table",
+          "baiViet": [
+            "## A January start for factory-scale support",
+            "The Philippines is about to switch on its Electric Vehicle Incentive Strategy, known as EVIS, after Trade Secretary Maria Cristina A. Roque signed the implementing rules. BusinessWorld reported on 27 December that the regime will be in force by January, while BusinessMirror said applications are expected to open that month once the guidelines are published. The programme operationalises Executive Order 121 and puts up to 60 billion pesos of performance-based fiscal support behind local electric and hybrid vehicle manufacturing.",
+            "This is industrial policy rather than a showroom discount. The Department of Trade and Industry frames EVIS as a way to attract investment, build domestic supply chains and create jobs, with the Board of Investments administering registration of manufacturers, enrolment of eligible models and monitoring of commitments. That distinction matters for buyers: no approved model, price cut or purchase subsidy has been announced, so any benefit at retail level would come indirectly if local production lowers costs over time.",
+            "## Two incentives, with demanding entry conditions",
+            "The rules contain two main tools. Fixed Investment Support covers the equivalent of 40% of eligible capital spending for battery-electric vehicle and related parts production, and 30% for other hybrid and electric technologies. A Production Volume Incentive then adds up to 12% of the ex-factory price of each eligible locally made vehicle, capped at 200,000 pesos per unit, with total support limited to 15 billion pesos for each enrolled model.",
+            "Qualifying will not be cheap. A vehicle manufacturer must commit at least 5 billion pesos and build annual capacity of at least 10,000 electric vehicles for enrolled models, while raising local sourcing from at least 15% at the start to 35% by the end of the programme. BusinessMirror noted that Mitsubishi Motors Philippines, Francisco Motors and VinFast have shown interest, and that interest so far has centred on four-wheel vehicles rather than smaller categories.",
+            "## Motorcycles and public transport are the open questions",
+            "The most consequential uncertainty is whether two-wheelers will be admitted. Roque told reporters on 27 December that more deliberation is needed before incentives apply to motorcycles, citing considerations for large investors, and said the government will also explore support for public utility vehicles. In a country where motorcycles, jeepneys and buses move huge numbers of people, excluding them would make EVIS mainly a car-factory bet; including them could turn it into mass-mobility policy.",
+            "VinFast illustrates both the promise and the timescale. It has an agreement for a 500-hectare plant site in New Clark City, starting with 200 hectares, and Roque said construction could finish in 2027 with operations possible late that year or in early 2028. EVIS therefore starts in January, but locally built cars, any motorcycle extension and any effect on prices will be decided by who actually applies, invests and reaches production."
+          ],
+          "nguon": [
+            {
+              "ten": "BusinessWorld",
+              "link": "https://bworldonline.com/economy/2026/12/27/803355/evis-perks-to-kick-in-by-january-two-wheelers-could-be-admitted/"
+            },
+            {
+              "ten": "BusinessMirror",
+              "link": "https://businessmirror.com.ph/2026/12/22/dti-wraps-up-ev-incentive-rules-mos-behind-sept-goal/"
+            },
+            {
+              "ten": "Department of Trade and Industry Philippines",
+              "link": "https://www.dti.gov.ph/dti-latest-news/dti-secretary-roque-signs-evis-incentive-guidelines-accelerate-philippine-electric-vehicle-manufacturing"
+            }
+          ],
+          "anh": [
+            "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a9/11_Traffic_congestion_in_Makati_city%2C_Manila%2C_Philippines.jpg/1280px-11_Traffic_congestion_in_Makati_city%2C_Manila%2C_Philippines.jpg",
+            "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/91/Mitsubishi_Plant_%28Ortigas_Ext.%2C_Cainta%2C_Rizal%29%282013-02-17%29.jpg/1280px-Mitsubishi_Plant_%28Ortigas_Ext.%2C_Cainta%2C_Rizal%29%282013-02-17%29.jpg",
+            "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/59/Roxas_Boulevard_traffic_%28Manila%29%282019-02-21%29.JPG/1280px-Roxas_Boulevard_traffic_%28Manila%29%282019-02-21%29.JPG",
+            "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/03/Moscow%2C_Soco_TC_1.9kW_electric_moped_June_2022.jpg/1280px-Moscow%2C_Soco_TC_1.9kW_electric_moped_June_2022.jpg",
+            "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ef/Manila%2C_Car_traffic_in_central_Makati%2C_Philippines.jpg/1280px-Manila%2C_Car_traffic_in_central_Makati%2C_Philippines.jpg"
+          ]
+        },
         {
           "tieuDe": "More Than 20 Electric Models Were Canceled or Paused in the US in 2026 as the Market Reset",
           "baiViet": [
@@ -92,41 +127,6 @@ window.TIN_TUC = {
             }
           ],
           "tieuDe": "India Moves to Let 16-Year-Olds Ride 1,500-Watt Electric Two-Wheelers"
-        },
-        {
-          "anh": [
-            "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/28/Ford_Ranger_%28T6%2C_P703%29_Wildtrak_IMG_7320.jpg/1280px-Ford_Ranger_%28T6%2C_P703%29_Wildtrak_IMG_7320.jpg",
-            "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/dd/Motorcycle_traffic_in_Bangkok_Thailand.jpg/1280px-Motorcycle_traffic_in_Bangkok_Thailand.jpg",
-            "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fd/Honda_electric_scooter_sold_in_China_2.jpg/1280px-Honda_electric_scooter_sold_in_China_2.jpg",
-            "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7c/Niu_Smart_Electric_Scooter_Showroom_Brickell%2C_Miami_FL_Oct_2022_-_02.jpg/1280px-Niu_Smart_Electric_Scooter_Showroom_Brickell%2C_Miami_FL_Oct_2022_-_02.jpg",
-            "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/af/Motorcyclists_lane_splitting_in_Bangkok%2C_Thailand.jpg/1280px-Motorcyclists_lane_splitting_in_Bangkok%2C_Thailand.jpg"
-          ],
-          "baiViet": [
-            "## Registration opens on 4 January 2027",
-            "Thailand's Help Thais Plus vehicle schemes moved from announcement to implementation in mid-December 2026. After Cabinet approval on 15 December, the Excise Department said registration would begin on 4 January 2027 at participating dealerships, with new vehicles required to be registered by 30 September 2027. By 18 December, six carmakers and nine electric motorcycle brands had expressed interest in taking part.",
-            "The combined government allocation is THB 12.8 billion. Officials frame the programme as a response to household transport costs, dependence on imported fuel and the need to move buyers toward more energy-efficient vehicles. Reuters had reported the outline at the start of December, when the finance minister described an 80,000-baht trade-in incentive and a separate 17,000-baht subsidy for locally made electric motorcycles; the later Cabinet-approved version gives those ideas fixed budgets, quotas and dates.",
-            "## Pickups: an 80,000-baht discount tied to scrapping",
-            "For four-wheel vehicles, the discount is at least THB 80,000, split between a THB 40,000 government subsidy and a matching contribution from the manufacturer. The state has allocated THB 6 billion for up to 150,000 participants. Applicants must be Thai nationals aged 20 or over, own an eligible four-wheel vehicle registered in 2012 or earlier with annual tax paid, and have the old vehicle permanently deregistered and scrapped.",
-            "The replacement must be a domestically manufactured pickup truck or pickup-based passenger vehicle meeting the scheme's electrification or alternative-fuel requirements, including battery-electric, hybrid and plug-in hybrid models as well as B20- and E20-compatible vehicles in the reported criteria. Ford, Toyota, Great Wall Motor, Nissan, Isuzu and Mitsubishi Motors were named as intending to participate. For cash buyers the discount comes off the selling price; for hire-purchase buyers it reduces the down payment, and owners may also receive separate scrap value for the old vehicle.",
-            "## Electric motorcycles: 400,000 subsidised bikes",
-            "The two-wheeler side is larger in unit terms. The government will provide THB 17,000 per qualifying electric motorcycle without requiring a trade-in, with THB 6.8 billion allocated for 400,000 machines in two phases of 200,000. Combined with the existing EV3.5 support reported by Thai media, total assistance can reach THB 27,000, potentially bringing starting prices toward THB 33,000 for models that typically sell for THB 50,000 to THB 70,000.",
-            "Eligible motorcycles must be new, previously unregistered, made or assembled in Thailand and meet safety, battery and range requirements. Honda, DECO, EM, AJ EV, V Motor, KYMCO, SAGASONIC, i-Motor and Yadea were listed among the interested brands. The test in 2027 will be practical rather than rhetorical: whether dealers can process registrations smoothly, whether the cheapest models stay in stock, and whether after-sales service keeps first-time electric riders confident after the subsidy is spent."
-          ],
-          "nguon": [
-            {
-              "link": "https://www.reuters.com/world/asia-pacific/thailand-plans-incentives-200000-vehicle-trade-ins-2026-12-01/",
-              "ten": "Reuters"
-            },
-            {
-              "link": "https://asianews.network/15-vehicle-brands-to-join-thailands-trade-in-and-electric-motorcycle-schemes/",
-              "ten": "Asia News Network"
-            },
-            {
-              "link": "https://stag.nationthailand.com/news/40074676",
-              "ten": "The Nation Thailand"
-            }
-          ],
-          "tieuDe": "Thailand Lines Up 15 Brands for Pickup Trade-Ins and Electric Motorcycle Subsidies"
         }
       ]
     },
@@ -135,73 +135,73 @@ window.TIN_TUC = {
       "ten": "🔋 Technology & New Models",
       "tin": [
         {
-          "tieuDe": "Slate Starts Building Its $24,950 Electric Pickup in Indiana, With First Deliveries Due Before Year-End",
+          "tieuDe": "2027 Zeekr 001 Opens Pre-Sales With 900-Volt Megawatt Charging and a 5.5-Minute Charge Claim",
           "baiViet": [
-            "## Production is rolling in Warsaw",
-            "Slate Auto has begun building its minimalist electric pickup at a former printing plant in Warsaw, Indiana, keeping — just — its promise to start production before the end of 2026. The startup announced the milestone on 21 December with a factory video and the message 'Production is rolling. Next up: your turn to order,' after missing an initial November target. Reports over the Christmas period describe trucks at several stages of assembly and a completed example leaving the line.",
-            "The plant itself is part of the experiment. The 1.4-million-square-foot facility houses 374 robots and is designed to reach 150,000 vehicles a year, a rate Slate expects to hit by the end of 2027. Getting any vehicle into production puts Slate ahead of many EV startups that ran out of money first; ramping that line while holding a very low price is the harder test now beginning.",
-            "## A deliberately bare-bones truck",
-            "The base two-door, two-seat pickup lists at $24,950, or $26,400 including the mandatory $1,450 destination charge — a figure that would make it both America's cheapest new EV and its cheapest truck. For that money buyers get grey plastic body panels, crank-up windows, a five-foot bed, a phone mount instead of a touchscreen and no internet connection. A small screen behind the steering wheel serves the legally required reversing camera and basic driving information.",
-            "Underneath, a 135 kW rear motor produces about 181 horsepower and 195 lb-ft of torque, fed by a lithium iron phosphate battery good for a projected 205 miles of range. Payload is rated at 1,550 pounds and towing at 2,000 pounds. The idea is not to sell a finished lifestyle vehicle but a blank canvas: a speaker costs extra, coloured wraps are an accessory, and conversion kits can turn the pickup into a five-seat SUV, with the Squareback version starting at $29,950 before destination.",
-            "## Deliveries, not announcements, will settle the argument",
-            "Slate says first customer deliveries will start by the end of 2026, leaving only days from the production announcement to put trucks in buyers' hands, and it has not disclosed its current build rate. That silence matters because the order book is built largely on refundable reservations: interest has been strong, but reservations are not sales, and the conversion rate into firm orders is still the number that decides whether Warsaw runs at volume or idles.",
-            "The concept also faces an obvious question: how many American buyers will accept two doors, modest range and almost no equipment in exchange for the price? Early drives reported a responsive, well-riding small truck, which helps. If Slate can deliver on schedule through 2027 without the price creeping up, it will have proved there is a market for an anti-feature EV; if deliveries slip, it becomes another cautionary tale about how hard cheap cars are to build."
+            "## Pre-sales first, deliveries on launch day",
+            "Zeekr opened pre-sales in China on 24 December for the refreshed 2027 Zeekr 001 shooting brake, with show cars reaching stores the same day and official launch plus immediate deliveries set for 8 January 2027. CnEVPost reported that timing gives Geely's premium electric brand roughly a three-month head start over Nio's new ET5 Touring, unveiled on 19 December but not due to reach customers until early April. Final prices have not been disclosed; a 2,000-yuan deposit earns a 7,000-yuan credit.",
+            "The speed of the refresh is itself the story. The outgoing 001 was launched in October 2025 from 269,800 yuan, yet deliveries fell to 1,369 units in November 2026, down more than 73% year on year according to data compiled by CnEVPost. Zeekr is therefore updating its flagship estate again, adding Max, Ultra and Ultra+ trims, limited-time wheel and Brembo brake packages, and even a black-and-yellow Batman edition developed with DC.",
+            "## Megawatt charging becomes the headline",
+            "Every 2027 version uses a 900-volt architecture and silicon-carbide electric drive. Reports of the pre-sale specification put a 95 kWh lithium iron phosphate Golden Battery in every trim as standard, rated for 12C peak charging and up to 1.32 megawatts, with a claimed 10% to 80% charge in as little as 5.5 minutes and up to 760 km of CLTC range. An optional 103 kWh CATL Qilin pack charges at 6C, needs about 10 minutes for the same window and stretches CLTC range to 810 km.",
+            "Those figures need their conditions attached. CLTC laboratory range is not directly comparable with European WLTP ratings, and a 1.32-megawatt peak requires a megawatt-class charger that most public stations cannot match. Earlier Geely Smart Charging demonstrations showed a 001 climbing from 10% to 70% in 4 minutes 30 seconds and to 97% in 8 minutes 40 seconds at room temperature, which supports the direction of the claim without proving every driver will repeat it.",
+            "## Performance stays extreme, value is unproven",
+            "Performance remains firmly in sports-car territory. The rear-drive Max is reported at 370 kW, while dual-motor Ultra versions reach 680 kW, with 0-100 km/h times around three seconds for the all-wheel-drive cars and a 280 km/h top speed in pre-sale reporting. China's regulatory filing had already shown the 370 kW rear-drive variant, LFP batteries from Geely's Energee unit and dimensions of roughly five metres long with a 3,005 mm wheelbase.",
+            "What Zeekr has not yet given buyers is the number that decides the contest: price. Without final pricing, European availability or WLTP figures, the 2027 001 is a China-market technology statement rather than a global launch. If January pricing holds close to the outgoing car while delivering the charging upgrade, Zeekr will have reset expectations for premium electric wagons; if it rises sharply, the megawatt headline may not reverse the model's sales slide."
           ],
           "nguon": [
             {
-              "ten": "InsideEVs",
-              "link": "https://insideevs.com/news/819649/slate-ev-production-starts-indiana/?ref=imeionline.com"
+              "ten": "CnEVPost",
+              "link": "https://cnevpost.com/2026/12/21/zeekr-sets-jan-8-launch-2027-001/"
             },
             {
-              "ten": "Autoblog",
-              "link": "https://www.autoblog.com/news/slates-25000-electric-truck-is-finally-rolling-off-the-line"
+              "ten": "CarNewsChina",
+              "link": "https://carnewschina.com/2026/12/23/updated-zeekr-001-will-get-the-batman-edition-in-collaboration-with-dc/"
             },
             {
-              "ten": "Engadget",
-              "link": "https://www.engadget.com/2353765/slate-no-frills-ev-pickup-in-production-us/"
+              "ten": "EV Magazine",
+              "link": "https://www.evmagazine.eu/zeekr-swiftly-refreshes-its-flagship-electric-estate-china-what-drove-fast-update"
             }
           ],
           "anh": [
-            "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fe/Slate_truck_at_demo_event_in_Chestnut_Hill%2C_MA_October_2026_1.jpg/1280px-Slate_truck_at_demo_event_in_Chestnut_Hill%2C_MA_October_2026_1.jpg",
-            "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ac/Slate_truck_at_demo_event_in_Chestnut_Hill%2C_MA_October_2026_2_%28cropped%29.jpg/1280px-Slate_truck_at_demo_event_in_Chestnut_Hill%2C_MA_October_2026_2_%28cropped%29.jpg",
-            "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e1/Slate_truck_at_demo_event_in_Chestnut_Hill%2C_MA_October_2026_3_%28cropped%29.jpg/1280px-Slate_truck_at_demo_event_in_Chestnut_Hill%2C_MA_October_2026_3_%28cropped%29.jpg",
-            "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fe/Slate_truck_at_demo_event_in_Chestnut_Hill%2C_MA_October_2026_4.jpg/1280px-Slate_truck_at_demo_event_in_Chestnut_Hill%2C_MA_October_2026_4.jpg",
-            "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9d/Slate_truck_at_demo_event_in_Chestnut_Hill%2C_MA_October_2026_6.jpg/1280px-Slate_truck_at_demo_event_in_Chestnut_Hill%2C_MA_October_2026_6.jpg"
+            "https://cnevpost.com/wp-content/uploads/2026/12/2026122102232822.jpg",
+            "https://carnewschina.com/wp-content/uploads/2026/12/zeekr_001_batman-2-800x450.jpg",
+            "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/38/Moscow%2C_Zeekr_001%2C_Aug_2025_32.jpg/1280px-Moscow%2C_Zeekr_001%2C_Aug_2025_32.jpg",
+            "https://carnewschina.com/wp-content/uploads/2026/12/zeekr_001_batman-5-800x450.jpg",
+            "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/47/Moscow%2C_Zeekr_001%2C_Aug_2025_30.jpg/1280px-Moscow%2C_Zeekr_001%2C_Aug_2025_30.jpg"
           ]
         },
         {
-          "tieuDe": "Renault Tells About 2,200 Alpine A390 Owners to Stop Driving Over a Rear-Motor Fire Risk",
+          "tieuDe": "Volkswagen ID. Tiguan to Add a 90 kWh Battery With a Provisional 713 km WLTP Range",
           "baiViet": [
-            "## A stop-drive order over Christmas",
-            "Renault has told owners of roughly 2,200 Alpine A390 electric crossovers worldwide to stop driving their cars immediately because of a fire risk in the rear motor. The company made initial contact with owners on 24 December and sent an alert to all affected customers on Christmas Day, a spokeswoman confirmed on Saturday 26 December. About half of the affected vehicles are in France, where French reporting puts the number of cars on the road whose owners were warned at 1,152 — a figure consistent with the global total rather than a contradiction of it.",
-            "No fires have been reported in any of the vehicles, and Renault describes the action as precautionary: the company says it cannot rule out a fire starting, so owners are being asked to immobilise the car rather than book a routine workshop visit. Renault says it is working on alternative transport for affected drivers while the fault is investigated.",
-            "## The suspect is the inverter, not the battery",
-            "The defect sits in a component of the rear-motor inverter, the power electronics that convert direct current from the battery into alternating current for the motor. A faulty part can overheat, and that overheating is what creates the fire risk. Notably, the reports do not implicate the high-voltage battery pack itself — the component buyers usually associate with EV fires — which makes this a power-electronics quality problem rather than a battery-chemistry one.",
-            "That distinction matters for the fix. An inverter fault could in principle be addressed by replacing hardware, recalibrating software limits, or both, but Renault has not yet said which, nor how long owners will be without their cars. Until the company publishes the remedy and a timetable, the stop-drive instruction remains the whole story for the roughly two thousand households affected.",
-            "## Another setback for Alpine's electric push",
-            "The recall lands at a difficult moment for Alpine, Renault's loss-making sports-car brand. Chief executive Philippe Krief stepped down earlier in December, and Renault plans to bring the division's engineering and purchasing under group management as part of a wider overhaul. The electric A110 successor is proving harder to develop than expected, and the A390 crossover itself has struggled to gain sales traction.",
-            "For Renault, the episode is a reminder that premium pricing brings premium expectations: a flagship electric model grounded over Christmas, with owners told not even to drive to a dealer, is the kind of headline that sticks. How quickly Alpine collects the cars, keeps owners mobile and returns a verified fix will decide whether this is remembered as cautious safety management or as another crack in its electric strategy."
+            "## A bigger battery before the first deliveries",
+            "Volkswagen is extending the electric ID. Tiguan line-up before European customers have even taken delivery. Electrek reported on 22 December, citing Volkswagen's UK website, that a larger 90 kWh battery will arrive in 2027 for the upcoming R-Line trim, with provisional WLTP range of up to 443 miles, about 713 km. Orders for the launch versions are already open in Germany and several other European markets from 42,695 euros, ahead of an early-2027 market launch.",
+            "The ID. Tiguan replaces both the ID.4 and the coupe-style ID.5 as Volkswagen returns to familiar model names for its electric cars. Launch versions offer Trend, Life and Style trims with 58 kWh or 77 kWh batteries; the 77 kWh car is quoted at up to 377 miles, or 607 km, WLTP. The 90 kWh R-Line would therefore add roughly 106 km of laboratory range over the best launch version, if the provisional figure survives homologation.",
+            "## Faster charging is promised, with caveats",
+            "Volkswagen also quotes a 10% to 80% DC charge in as little as 20 minutes for the 90 kWh version, compared with about 29 minutes and up to 165 kW for the current European car. That would be a meaningful improvement on long journeys, because it cuts the stop despite the larger battery. However, the company has not published the new pack's peak charging power, usable capacity, motor output, weight or price, and it stresses that range and charging figures remain provisional.",
+            "Buyers should also keep test cycles in perspective. WLTP numbers are generally more generous than US EPA estimates, so a 443-mile WLTP claim does not mean a 443-mile window-sticker rating in America. Volkswagen has confirmed the ID. Tiguan will replace the ID.4 in North America during 2027, but US pricing, specifications, timing and whether the 90 kWh battery will be offered there remain undecided in the reports available this week.",
+            "## Why the timing matters",
+            "Announcing a longer-range version so early cuts both ways. It answers the two objections electric SUV shoppers raise most, range and charging time, and it puts Volkswagen closer to the long-range end of the European market without waiting for a facelift. At the same time, it may persuade some early order holders to wait for a car whose price, equipment and delivery month are still unknown, especially if the R-Line bundles the big battery with a premium trim.",
+            "The deciding details will arrive with final homologation in 2027. If the production R-Line really delivers around 713 km WLTP and a 20-minute charge at a sensible premium over the 77 kWh model, the ID. Tiguan will be a substantially stronger ID.4 successor. If the certified figures slip or the price climbs too far, the announcement will look more like a headline held in reserve than a practical upgrade. For now, it is best read as a provisional European target, not a certified specification."
           ],
           "nguon": [
             {
-              "ten": "Business Standard (Bloomberg)",
-              "link": "https://www.business-standard.com/world-news/renault-issues-global-recall-of-2-200-alpine-evs-over-overheating-risk-126122600897_1.html"
+              "ten": "Electrek",
+              "link": "https://electrek.co/2026/12/22/vw-already-upgrading-id-4-replacement-with-more-range-and-faster-charging/"
             },
             {
-              "ten": "The Economic Times (Bloomberg)",
-              "link": "https://economictimes.indiatimes.com/news/international/business/renault-issues-emergency-recall-of-2200-alpine-cars-over-engine-fire-risk/articleshow/137074383.cms"
+              "ten": "Daily Volt",
+              "link": "https://dailyvolt.se/vw-90-kwh-battery-id-tiguan-713-km-wltp-range/"
             },
             {
-              "ten": "Le Temps (AFP)",
-              "link": "https://www.letemps.ch/en/economy/renault-grounds-more-than-1-100-alpine-a390-vehicles-over-fire-risk"
+              "ten": "Latest EV News",
+              "link": "https://www.latestevnews.com/articles/vw-id-tiguan-to-offer-around-713-km-with-90-kwh"
             }
           ],
           "anh": [
-            "https://bsmedia.business-standard.com/_media/bs/img/article/2026-12/26/full/1798308249-103.jpg?im=FitAndFill=(826,465)",
-            "https://letemps-17455.kxcdn.com/photos/97de2e49-51be-4602-93c0-f0256ebd5a29/small",
-            "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3c/Alpine_A290_-_12.jpg/1280px-Alpine_A290_-_12.jpg",
-            "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5d/Alpine_A290_GTS_DSC_9346.jpg/1280px-Alpine_A290_GTS_DSC_9346.jpg",
-            "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/68/Alpine_A290_GTS_DSC_9354.jpg/1280px-Alpine_A290_GTS_DSC_9354.jpg"
+            "https://electrek.co/wp-content/uploads/sites/3/2026/12/Volkswagen-ID-Tiguan-bigger-battery-range.jpeg?quality=82&strip=all&w=1400",
+            "https://electrek.co/wp-content/uploads/sites/3/2026/12/VW-ID-Tiguan-battery-range.jpeg?quality=82&strip=all",
+            "https://electrek.co/wp-content/uploads/sites/3/2026/12/VW-ID-Tiguan-interior.jpeg?quality=82&strip=all",
+            "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7b/Volkswagen_ID.4_GTX_1X7A0301.jpg/1280px-Volkswagen_ID.4_GTX_1X7A0301.jpg",
+            "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/33/Volkswagen_ID.4_1X7A0360.jpg/1280px-Volkswagen_ID.4_1X7A0360.jpg"
           ]
         }
       ]
