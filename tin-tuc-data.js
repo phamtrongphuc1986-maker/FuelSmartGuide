@@ -17,12 +17,82 @@
 // turns those lines into H2 subheadings. Articles missing anh still
 // render (placeholder cover), but new articles must not omit it.
 window.TIN_TUC = {
-  "capNhat": "Monday, December 28, 2026 — morning edition",
+  "capNhat": "Monday, December 28, 2026 — evening edition",
   "nhom": [
     {
       "id": "thi-truong-chinh-sach",
       "ten": "📊 Vehicle Market & Policy",
       "tin": [
+        {
+          "anh": [
+            "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/94/Leapmotor_C10_EREV_Classic-Gala_2025_DSC_0779.jpg/1280px-Leapmotor_C10_EREV_Classic-Gala_2025_DSC_0779.jpg",
+            "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/88/Leapmotor_B10_Design_Pro_Max_%E2%80%93_f_25012026.jpg/1280px-Leapmotor_B10_Design_Pro_Max_%E2%80%93_f_25012026.jpg",
+            "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f4/Leapmotor_C10_EREV_Classic-Gala_2025_DSC_0780.jpg/1280px-Leapmotor_C10_EREV_Classic-Gala_2025_DSC_0780.jpg",
+            "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2f/Leapmotor_B10_Design_Pro_Max_%E2%80%93_h_25012026.jpg/1280px-Leapmotor_B10_Design_Pro_Max_%E2%80%93_h_25012026.jpg",
+            "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/79/Leapmotor_C10_003.jpg/1280px-Leapmotor_C10_003.jpg"
+          ],
+          "baiViet": [
+            "## A million cars, reached before the year ended",
+            "Leapmotor said on 28 December that its 2026 sales had passed 1 million vehicles, meeting its annual target ahead of schedule. Reuters reported that the Stellantis-backed Chinese maker now aims to sell 1.4 million cars in 2027, while CnEVPost said founder, chairman and chief executive Zhu Jiangming announced the milestone in an internal letter to employees, the third consecutive year the company has exceeded its annual target. Leapmotor describes itself as the first Chinese electric-vehicle start-up, and the fastest Chinese brand, to reach 1 million sales in a single year.",
+            "The December arithmetic shows how strong the finish had to be. CnEVPost put cumulative deliveries at 884,489 vehicles in the first 11 months, so crossing 1 million by 28 December required at least 115,511 deliveries in the first 28 days of the month, a new monthly record. The longer arc is steep: annual sales rose from 1,139 vehicles in 2019 to 596,555 in 2025 and then beyond 1 million in 2026. CnEVPost also noted that models priced above 100,000 yuan accounted for more than 70% of sales, a sign the growth is no longer carried only by the cheapest cars.",
+            "## Overseas shipments are doing more of the work",
+            "Reuters reported that year-to-date domestic sales rose more than 46% from a year earlier, while overseas shipments jumped over 240%. That split matters because China's home market has become fiercely competitive, and export volume gives Leapmotor a second engine rather than leaving the 2027 target resting on domestic demand alone. The company warned, however, of uncertainty in both domestic and overseas auto markets next year and said it would rely on technological innovation to adapt.",
+            "Scale has not yet meant comfortable profits. CarNewsChina reported that third-quarter deliveries rose 78.3% to 310,052 and revenue climbed 63% to 31.7 billion yuan, yet net profit fell 73.3% to 40 million yuan. Read together, the figures describe a manufacturer winning volume in a price war while keeping only a thin margin, which is precisely why the next target is demanding: 1.4 million cars in 2027 means averaging roughly 116,667 a month, above the implied December 2026 pace.",
+            "## Intelligent driving and a rotating chief executive",
+            "Zhu used the letter to set the technology agenda as well as the sales goal. CnEVPost reported that 2027 will be Leapmotor's inaugural year of intelligent driving, with most models to be equipped with its in-house developed world-model assisted-driving system. That moves the contest from range and price toward software, where larger Chinese rivals are already pushing city navigation and end-to-end models down into affordable cars.",
+            "Management is being reshaped for the larger scale. Reuters and CnEVPost both reported the appointment of Xu Jun as Leapmotor's first rotating chief executive, responsible for strategy and overall operations, part of a wider reshuffle aimed at more refined management. The final 2026 delivery total is still to be published, and the 1.4 million figure is a target rather than confirmed orders, but the direction is clear: Leapmotor is no longer a promising start-up, it is a million-unit manufacturer that must now prove it can grow another 40% without giving the margin away."
+          ],
+          "nguon": [
+            {
+              "link": "https://www.reuters.com/world/asia-pacific/chinas-leapmotor-targets-sales-14-million-vehicles-2027-2026-12-28/",
+              "ten": "Reuters"
+            },
+            {
+              "link": "https://cnevpost.com/2026/12/28/leapmotor-hits-1-million-annual-sales-target-eyes-1-4-million-2027/",
+              "ten": "CnEVPost"
+            },
+            {
+              "link": "https://carnewschina.com/2026/12/28/leapmotor-hits-1-million-annual-sales-targets-1-4-million-in-2027/",
+              "ten": "CarNewsChina"
+            }
+          ],
+          "tieuDe": "Leapmotor Passes 1 Million Sales in 2026 and Targets 1.4 Million in 2027"
+        },
+        {
+          "anh": [
+            "https://commons.wikimedia.org/wiki/Special:FilePath/BYD_Seagull_EV_2025_(1).jpg?width=1280",
+            "https://commons.wikimedia.org/wiki/Special:FilePath/NIO_Battery_Swap_station_in_Oslo,_Norway.jpg?width=1280",
+            "https://commons.wikimedia.org/wiki/Special:FilePath/Close-up_of_an_electric_car_charging_station_with_a_car_plugged_in.jpg?width=1280",
+            "https://commons.wikimedia.org/wiki/Special:FilePath/Leapmotor_T03_Auto_Zuerich_2024_DSC_6327.jpg?width=1280",
+            "https://commons.wikimedia.org/wiki/Special:FilePath/2018_Nissan_Leaf_Tekna_(Chraging).jpg?width=1280"
+          ],
+          "baiViet": [
+            "## A record share, with plug-in hybrids on top",
+            "Battery-electric cars accounted for 25.6% of new-car sales worldwide in November 2026, passing one in four for the first time, according to preliminary estimates from the energy think tank Ember reported by InsideEVs. The share beat the previous record of about 23% set in September. In volume terms, roughly 1.67 million battery-electric cars were registered in the month, up about 23% from a year earlier, while plug-in hybrids added 558,741 registrations, or 8.56% of the market, taking all plug-in cars to roughly 34% of global sales.",
+            "The figures should be read as estimates rather than a complete world census. EV.com, reporting Ember's tracker updated on 20 December, noted that the dataset covers 59 countries and that published figures can be revised as more countries report. Even with that caution, the direction is hard to miss: battery-electric share rose from 18.68% in November 2025, and for January to November 2026 it stood at 19.51%, so November was an acceleration rather than a statistical blip.",
+            "## China passed half, helped by a shrinking market",
+            "China was central to the milestone. Ember's figures, based on China Passenger Car Association retail data, put battery-electric sales at about 900,936 cars in November, or 52.45% of new-car sales, the first month above half. Aju Press reported the same crossing, with sales up 8.2% year on year to 899,000 units. Battery-electric cars and plug-in hybrids together reached about 72.6% of the Chinese market.",
+            "Part of the jump, though, reflects a shrinking denominator. China's overall passenger-car market contracted about 22.9% year on year in November, so combustion sales fell far faster than electric sales grew. That distinction matters for manufacturers: the share record signals where Chinese demand is heading, but it arrived in a weak overall market, which helps explain why Chinese makers are pushing exports and why price competition at home remains so intense.",
+            "## Europe surged while the United States lagged",
+            "Europe supplied the other engine. Aju Press, citing the European Automobile Manufacturers' Association, reported battery-electric registrations up 52.9% year on year to 388,133 in November, with registrations across the European Union, Britain and EFTA countries up 44.5% to 3.29 million in the first 11 months. InsideEVs added that electric cars outsold purely petrol cars in Europe over a 12-month period for the first time this year, and that Norway remained the share leader, at 97.9% over the 12 months to November.",
+            "The United States is the outlier. InsideEVs put the US battery-electric share at just 6.18% over the 12 months from December 2025 to November 2026, ranking 51st, against China's 40.5% over the same period. November's record therefore does not describe a uniform global transition: it describes China and Europe pulling the world average past one in four while the largest Western market moves much more slowly, a split that will shape where carmakers invest, which models they prioritise and how hard they fight on price in 2027."
+          ],
+          "nguon": [
+            {
+              "link": "https://insideevs.com/news/819654/ev-sales-record-global-november",
+              "ten": "InsideEVs"
+            },
+            {
+              "link": "https://ev.com/news/battery-electric-cars-record-25-6-percent-global-registrations-november-ember",
+              "ten": "EV.com"
+            },
+            {
+              "link": "https://m.ajupress.com/view/20261226094058836",
+              "ten": "Aju Press"
+            }
+          ],
+          "tieuDe": "Fully Electric Cars Passed One in Four Global Sales in November for the First Time"
+        },
         {
           "tieuDe": "Philippines EV Factory Incentives Start in January, With Electric Motorcycles Still on the Table",
           "baiViet": [
@@ -57,76 +127,6 @@ window.TIN_TUC = {
             "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/03/Moscow%2C_Soco_TC_1.9kW_electric_moped_June_2022.jpg/1280px-Moscow%2C_Soco_TC_1.9kW_electric_moped_June_2022.jpg",
             "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ef/Manila%2C_Car_traffic_in_central_Makati%2C_Philippines.jpg/1280px-Manila%2C_Car_traffic_in_central_Makati%2C_Philippines.jpg"
           ]
-        },
-        {
-          "tieuDe": "More Than 20 Electric Models Were Canceled or Paused in the US in 2026 as the Market Reset",
-          "baiViet": [
-            "## A year of pruning after the tax credit ended",
-            "The American electric-car market spent 2026 cutting models rather than adding them. A running tally published on 27 December counts more than 20 electric vehicles canceled, paused or delayed in the United States since 1 January, extending a shake-out that began after the federal $7,500 tax credit for US-made EVs ended in September 2025. With that subsidy gone, a smaller share of shoppers chose a battery-powered car, and slow-selling nameplates became much harder to defend.",
-            "The cull did not start from a standing start. By the end of 2025 Ford had already ended F-150 Lightning production, Nissan had dropped the Ariya, Acura had stopped building the ZDX and Volkswagen had paused the ID. Buzz until 2027. Analysts quoted in the year-end reporting describe 2026 less as a wholesale retreat than as legacy makers retooling: discontinuing unprofitable EVs and promising more affordable, longer-range replacements instead.",
-            "## Sedans, imports and halo cars all took hits",
-            "The list cuts across price bands. Hyundai confirmed it will stop selling the Korean-built standard Ioniq 6 in the US after selling just 229 in February, its final full month, while keeping a limited run of the high-performance Ioniq 6 N and leaving 2025 cars on dealer lots; it also paused 2026 Kona Electric imports, with a possible return for 2027. Kia delayed the GT versions of the EV6 and EV9 until further notice, citing changing market conditions, and Volvo confirmed the EX30 and EX40 are being discontinued in the US as it focuses on the EX60.",
-            "At the expensive end, Tesla is ending the Model S and Model X, BMW will finish i4 production after the 2026 model year ahead of its Neue Klasse replacements, and Porsche is dropping the Taycan Cross Turismo and Sport Turismo wagons from its 2027 refresh. Polestar faces a different problem altogether: denied authorisation under the federal Connected Vehicle Rule, it cannot sell new 2027-model vehicles in the US, though existing inventory and servicing continue. Tariffs on foreign-built cars run through many of these decisions, inflating prices precisely where buyers are most price-sensitive.",
-            "## What replaces the deleted models matters more",
-            "For shoppers, the immediate effect is fewer cheap choices. The Volvo EX30 was pitched below $35,000, the standard Ioniq 6 sat under $40,000 and the Kona Electric was among the least expensive EVs on sale in 2025 at around $33,000. Removing entry-level cars while the tax credit is gone risks making electric motoring look like a premium-only proposition in the short term, even as hybrids absorb buyers who want lower fuel bills without charging.",
-            "The longer-term bet is that the replacements will be better: new platforms promising more range, faster charging and lower build costs, from BMW's Neue Klasse cars to Volvo's EX60 with up to about 400 miles of range. Whether that trade pays off depends on timing and price. If the next generation arrives late or still costs too much, 2026 will be remembered not as a reset but as the year America's EV line-up simply shrank."
-          ],
-          "nguon": [
-            {
-              "ten": "Business Insider (via DNYUZ)",
-              "link": "https://dnyuz.com/2026/12/27/the-ev-graveyard-claimed-over-20-electric-vehicles-in-the-us-this-year/"
-            },
-            {
-              "ten": "Digital Trends",
-              "link": "https://www.digitaltrends.com/cars/nearly-20-evs-are-disappearing-from-us-showrooms-this-year-but-the-next-generation-could-be-better/"
-            },
-            {
-              "ten": "Automotive Mag",
-              "link": "https://automotive-mag.com/rip-to-these-25-evs/"
-            }
-          ],
-          "anh": [
-            "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/eb/Hyundai_Ioniq_6_1X7A7083.jpg/1280px-Hyundai_Ioniq_6_1X7A7083.jpg",
-            "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/37/Volvo_EX30_1X7A1945.jpg/1280px-Volvo_EX30_1X7A1945.jpg",
-            "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ed/Hyundai_Kona_Electric_%28SX2%29_1X7A1554.jpg/1280px-Hyundai_Kona_Electric_%28SX2%29_1X7A1554.jpg",
-            "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b5/Hyundai_Ioniq_6_1X7A7258.jpg/1280px-Hyundai_Ioniq_6_1X7A7258.jpg",
-            "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/60/Volvo_EX30_1X7A1947.jpg/1280px-Volvo_EX30_1X7A1947.jpg"
-          ]
-        },
-        {
-          "anh": [
-            "https://upload.wikimedia.org/wikipedia/commons/8/83/Tvs_i_qube.jpg",
-            "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9b/Honda_EM1_e_Electric_Scooter_2025.jpg/1280px-Honda_EM1_e_Electric_Scooter_2025.jpg",
-            "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/80/Niu_Smart_Electric_Scooter_Showroom_Brickell%2C_Miami_FL_Oct_2022_-_01.jpg/1280px-Niu_Smart_Electric_Scooter_Showroom_Brickell%2C_Miami_FL_Oct_2022_-_01.jpg",
-            "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/38/Delhi%2C_India%2C_City_traffic%2C_Motion.jpg/1280px-Delhi%2C_India%2C_City_traffic%2C_Motion.jpg",
-            "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c1/Hyderabad_motorcycle_traffic.jpg/1280px-Hyderabad_motorcycle_traffic.jpg"
-          ],
-          "baiViet": [
-            "## A new legal tier for young electric riders",
-            "India is preparing a distinct place in traffic law for small electric two-wheelers. On 25 December 2026, a senior government official told reporters that the Union Cabinet had approved amendments to the Motor Vehicles Act and that the Motor Vehicles Amendment Bill was likely to be introduced in Parliament the following week. The proposal would allow people aged 16 and above to drive electric vehicles with motor power of up to 1,500 watts and a maximum speed of 40 km/h.",
-            "The change matters because the existing age-16 exception is tied to the petrol era, covering motorcycles of no more than 50cc. A 1,500-watt, 40 km/h electric class would give manufacturers a clear target for school, college and short urban trips, while keeping these machines well below the performance of full-size electric motorcycles. For families, it could turn a low-speed electric scooter into a lawful first vehicle rather than a grey-area purchase.",
-            "## Safety rules tighten at the same time",
-            "The youth EV provision is not a stand-alone relaxation. The same package introduces accumulated penalty points for traffic violations, with suspension or cancellation of a driving licence once a prescribed threshold is crossed, and mandatory driving tests for drivers with a history of violations. It also proposes raising the age at which a medical certificate becomes mandatory for a new licence or renewal from 40 to 60, while requiring tests for drivers aged 75 and above.",
-            "That pairing is important for how the market should read the reform. India is not simply opening the road to younger riders; it is trying to make enforcement more graduated and data-driven at the same time. If the final bill links the new electric class to a specific licence category, helmet rule, registration requirement and insurance obligation, parents and insurers will have a much clearer framework than they do today. Those details had not been published in the reports available on 25 December, so they remain the key unknowns.",
-            "## What it could mean for the electric two-wheeler market",
-            "A defined 1,500-watt ceiling could reshape product planning. Brands that now sell either licence-free low-speed scooters or faster registered models would have an incentive to offer a middle product: enough power for hills and a passenger, a capped 40 km/h top speed, and equipment aimed at young riders. Battery size, braking, lighting and anti-theft features would become selling points alongside price, because the buyer would often be a parent rather than the rider.",
-            "The proposal is still not law. Cabinet approval is a major step, but the bill must be introduced and passed, and the detailed rules will decide how attractive the category becomes. Even so, the direction is clear: as electric two-wheelers become normal transport in India, licensing law is being rewritten around watts and speed limits instead of engine displacement alone."
-          ],
-          "nguon": [
-            {
-              "link": "https://www.thehindubusinessline.com/news/repeat-traffic-offenders-may-face-cancellation-of-driving-licences-under-revised-motor-vehicles-act/article71855813.ece",
-              "ten": "The Hindu BusinessLine"
-            },
-            {
-              "link": "https://www.business-standard.com/india-news/repeat-traffic-offenders-may-lose-dl-under-revised-motor-vehicles-act-126122500248_1.html",
-              "ten": "Business Standard"
-            },
-            {
-              "link": "https://www.deccanherald.com/india/govt-proposes-major-amendments-to-motor-vehicles-act-repeat-traffic-offenders-may-face-cancellation-of-driving-licences-4267570",
-              "ten": "Deccan Herald"
-            }
-          ],
-          "tieuDe": "India Moves to Let 16-Year-Olds Ride 1,500-Watt Electric Two-Wheelers"
         }
       ]
     },
@@ -134,6 +134,41 @@ window.TIN_TUC = {
       "id": "cong-nghe-mau-moi",
       "ten": "🔋 Technology & New Models",
       "tin": [
+        {
+          "anh": [
+            "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/60/2022_BYD_Seal.jpg/1280px-2022_BYD_Seal.jpg",
+            "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3e/BYD_Atto_3_1X7A6491.jpg/1280px-BYD_Atto_3_1X7A6491.jpg",
+            "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2c/BYD_Seal_IAA_2023_1X7A0505.jpg/1280px-BYD_Seal_IAA_2023_1X7A0505.jpg",
+            "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9c/BYD_Atto_3_1X7A6493.jpg/1280px-BYD_Atto_3_1X7A6493.jpg",
+            "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/94/The_interior_of_BYD_SEAL.jpg/1280px-The_interior_of_BYD_SEAL.jpg"
+          ],
+          "baiViet": [
+            "## City streets for the entry-level system",
+            "BYD began rolling out city navigation assistance for God's Eye C, the entry tier of its driver-assistance range, on 27 December, covering about 3 million users in China in three batches and free for life. The South China Morning Post reported that the over-the-air update would be completed in about three months across more than 30 models under brands including BYD, Denza and Fang Cheng Bao, with both the update and use of the system free of charge. Senior vice-president Yang Dongsheng called it the largest driver-assistance roll-out in the industry's history.",
+            "The significance is where the feature lands. God's Eye C has until now focused on highway navigation and parking, and it reaches down to the second-generation Seagull compact electric car, which starts at 65,900 yuan, about 9,835 dollars. Notebookcheck noted that BYD stresses this is full mapless city navigation, not the memorised-route function it had originally planned for this tier, and that more than 500 test engineers logged over 3.5 million kilometres across more than 100 Chinese cities before release, validating manoeuvres such as unprotected left turns and passing oncoming traffic on narrow streets.",
+            "## Three batches through February 2027",
+            "Owners will not all switch on at once. The first batch, from 27 December, covers the Fang Cheng Bao Ti 7, the Han and Song Pro, and the Dolphin and Sealion 06. The second, at the end of January 2027, adds the Seagull, Yuan Up, Qin L and Seal 06 series among others, while the third, at the end of February, reaches the Denza D9 and N7, the Seal EV, the Yuan Plus sold abroad as the Atto 3, and more Dynasty and Ocean models. No overseas timing for the LiDAR-free city navigation has been announced.",
+            "The hardware explains both the reach and the limits. A typical God's Eye C installation pairs 12 cameras with five millimetre-wave radars and 12 ultrasonic sensors, with no LiDAR, running a 7-billion-parameter mixture-of-experts model on 100 TOPS-class computing power. BYD's LiDAR-equipped God's Eye B and A tiers use 300 and 600 TOPS-class compute and a 30-billion-parameter model, so the free update is a deliberate exercise in squeezing city capability onto cheaper sensors already fitted to millions of cars.",
+            "## Free, but still Level 2",
+            "Free does not include every perk. Notebookcheck reported that God's Eye C owners miss out on the one-year city-navigation liability cover given to A and B users, although all three tiers keep lifetime cover for smart parking. BYD also acknowledges the camera-and-radar system is less capable in heavy rain and very low light than its LiDAR tiers, and the system remains Level 2, so drivers must keep their hands on the wheel and be ready to take over, as Chinese law requires.",
+            "The longer timeline is equally explicit. Yang said BYD expects to be mass-producing hands-off vehicles in 2028, when private buyers may first be able to register Level 3 cars once traffic law, local road rules and insurance frameworks catch up with China's automated-driving safety standard taking effect on 1 July 2027. Until then, the competitive message is simpler: while rivals treat advanced assistance as a paid extra, BYD is giving city navigation away on a 65,900-yuan car, and that resets what buyers in China will expect as standard."
+          ],
+          "nguon": [
+            {
+              "link": "https://www.scmp.com/business/china-evs/article/3379532/byd-software-update-gives-3-million-cars-independent-navigation-chinese-streets",
+              "ten": "South China Morning Post"
+            },
+            {
+              "link": "https://www.notebookcheck.net/BYD-makes-its-Tesla-FSD-competitor-free-for-life-in-largest-OTA-update-in-industry.1489386.0.html",
+              "ten": "Notebookcheck"
+            },
+            {
+              "link": "https://www.motorquant.com/news/byd-rolls-out-free-gods-eye-c-city-navigation-to-3-million-cars/",
+              "ten": "MotorQuant"
+            }
+          ],
+          "tieuDe": "BYD Is Giving Free City Navigation to About 3 Million Cars Without LiDAR"
+        },
         {
           "tieuDe": "2027 Zeekr 001 Opens Pre-Sales With 900-Volt Megawatt Charging and a 5.5-Minute Charge Claim",
           "baiViet": [
@@ -167,41 +202,6 @@ window.TIN_TUC = {
             "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/38/Moscow%2C_Zeekr_001%2C_Aug_2025_32.jpg/1280px-Moscow%2C_Zeekr_001%2C_Aug_2025_32.jpg",
             "https://carnewschina.com/wp-content/uploads/2026/12/zeekr_001_batman-5-800x450.jpg",
             "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/47/Moscow%2C_Zeekr_001%2C_Aug_2025_30.jpg/1280px-Moscow%2C_Zeekr_001%2C_Aug_2025_30.jpg"
-          ]
-        },
-        {
-          "tieuDe": "Volkswagen ID. Tiguan to Add a 90 kWh Battery With a Provisional 713 km WLTP Range",
-          "baiViet": [
-            "## A bigger battery before the first deliveries",
-            "Volkswagen is extending the electric ID. Tiguan line-up before European customers have even taken delivery. Electrek reported on 22 December, citing Volkswagen's UK website, that a larger 90 kWh battery will arrive in 2027 for the upcoming R-Line trim, with provisional WLTP range of up to 443 miles, about 713 km. Orders for the launch versions are already open in Germany and several other European markets from 42,695 euros, ahead of an early-2027 market launch.",
-            "The ID. Tiguan replaces both the ID.4 and the coupe-style ID.5 as Volkswagen returns to familiar model names for its electric cars. Launch versions offer Trend, Life and Style trims with 58 kWh or 77 kWh batteries; the 77 kWh car is quoted at up to 377 miles, or 607 km, WLTP. The 90 kWh R-Line would therefore add roughly 106 km of laboratory range over the best launch version, if the provisional figure survives homologation.",
-            "## Faster charging is promised, with caveats",
-            "Volkswagen also quotes a 10% to 80% DC charge in as little as 20 minutes for the 90 kWh version, compared with about 29 minutes and up to 165 kW for the current European car. That would be a meaningful improvement on long journeys, because it cuts the stop despite the larger battery. However, the company has not published the new pack's peak charging power, usable capacity, motor output, weight or price, and it stresses that range and charging figures remain provisional.",
-            "Buyers should also keep test cycles in perspective. WLTP numbers are generally more generous than US EPA estimates, so a 443-mile WLTP claim does not mean a 443-mile window-sticker rating in America. Volkswagen has confirmed the ID. Tiguan will replace the ID.4 in North America during 2027, but US pricing, specifications, timing and whether the 90 kWh battery will be offered there remain undecided in the reports available this week.",
-            "## Why the timing matters",
-            "Announcing a longer-range version so early cuts both ways. It answers the two objections electric SUV shoppers raise most, range and charging time, and it puts Volkswagen closer to the long-range end of the European market without waiting for a facelift. At the same time, it may persuade some early order holders to wait for a car whose price, equipment and delivery month are still unknown, especially if the R-Line bundles the big battery with a premium trim.",
-            "The deciding details will arrive with final homologation in 2027. If the production R-Line really delivers around 713 km WLTP and a 20-minute charge at a sensible premium over the 77 kWh model, the ID. Tiguan will be a substantially stronger ID.4 successor. If the certified figures slip or the price climbs too far, the announcement will look more like a headline held in reserve than a practical upgrade. For now, it is best read as a provisional European target, not a certified specification."
-          ],
-          "nguon": [
-            {
-              "ten": "Electrek",
-              "link": "https://electrek.co/2026/12/22/vw-already-upgrading-id-4-replacement-with-more-range-and-faster-charging/"
-            },
-            {
-              "ten": "Daily Volt",
-              "link": "https://dailyvolt.se/vw-90-kwh-battery-id-tiguan-713-km-wltp-range/"
-            },
-            {
-              "ten": "Latest EV News",
-              "link": "https://www.latestevnews.com/articles/vw-id-tiguan-to-offer-around-713-km-with-90-kwh"
-            }
-          ],
-          "anh": [
-            "https://electrek.co/wp-content/uploads/sites/3/2026/12/Volkswagen-ID-Tiguan-bigger-battery-range.jpeg?quality=82&strip=all&w=1400",
-            "https://electrek.co/wp-content/uploads/sites/3/2026/12/VW-ID-Tiguan-battery-range.jpeg?quality=82&strip=all",
-            "https://electrek.co/wp-content/uploads/sites/3/2026/12/VW-ID-Tiguan-interior.jpeg?quality=82&strip=all",
-            "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7b/Volkswagen_ID.4_GTX_1X7A0301.jpg/1280px-Volkswagen_ID.4_GTX_1X7A0301.jpg",
-            "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/33/Volkswagen_ID.4_1X7A0360.jpg/1280px-Volkswagen_ID.4_1X7A0360.jpg"
           ]
         }
       ]
