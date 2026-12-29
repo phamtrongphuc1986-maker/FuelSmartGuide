@@ -17,12 +17,82 @@
 // turns those lines into H2 subheadings. Articles missing anh still
 // render (placeholder cover), but new articles must not omit it.
 window.TIN_TUC = {
-  "capNhat": "Monday, December 28, 2026 — evening edition",
+  "capNhat": "Tuesday, December 29, 2026 — morning edition",
   "nhom": [
     {
       "id": "thi-truong-chinh-sach",
       "ten": "📊 Vehicle Market & Policy",
       "tin": [
+        {
+          "tieuDe": "Canada Has Paid Out C$460 Million in EV Rebates This Year, Yet Electric Cars Are Still Only About One Sale in Nine",
+          "baiViet": [
+            "## A revived subsidy, and a large bill",
+            "Canada's experiment with bringing back a federal electric-car subsidy is now big enough to measure, and the first full set of numbers tells two stories at once. Transport Canada recorded 105,451 rebate requests worth C$460.8 million through the end of November, after Ottawa reinstated the programme in February as part of a wider auto strategy. Battery-electric cars accounted for 84,423 of those requests and C$408.8 million of the value, while plug-in hybrids made up 21,028 requests worth C$52.1 million. The figures count requests received rather than money already paid, but they show how quickly buyers returned once a point-of-sale incentive was back on the table.",
+            "The revived scheme largely mirrors the one Ottawa ran from 2019 until its funds ran out in January 2025. Buyers can claim up to C$5,000 toward the purchase or lease of a battery-electric car and up to C$2,500 for a plug-in hybrid. What changed is the gatekeeping. An imported model must now come from a country that has a free-trade agreement with Canada, and its transaction price must be C$50,000 or less unless the vehicle is built in Canada. That design keeps Chinese-built models out and narrows choice at the premium end.",
+            "## Which cars Canadians actually claimed for",
+            "The claims list is a useful snapshot of the affordable end of the Canadian EV market. Toyota led all manufacturers with 25,283 requests, close to a quarter of the total, mostly for the bZ electric crossover and the Prius plug-in hybrid. Chevrolet was next with 22,356, and the single most-claimed model was the Chevrolet Bolt at 12,009 requests, ahead of the Equinox EV at 10,071 and Toyota's bZ at 10,011. Kia and Ford followed, while Tesla, once the default electric choice, ranked fifth with 8,929 requests, almost all of them for the entry-level Model Y Rear-Wheel Drive priced just under the eligibility ceiling.",
+            "Geography matters as much as brand. Quebec alone generated 53,021 requests, about half the national total, with Ontario next at 23,726 and British Columbia at 19,023. The only Canadian-built electric models appearing in the database were the Dodge Charger and Chrysler Pacifica, with just 115 and 25 claims respectively by November, a reminder that a subsidy aimed at affordability does not automatically translate into demand for domestically assembled vehicles. November alone added 14,486 claims, slightly fewer than October, suggesting the initial rush has settled into a steadier pace.",
+            "## Sales recovered, but the old target is gone",
+            "For all that spending, electric cars remain a minority taste. EVs accounted for about 11 per cent of new-car sales in Canada through 2026, even though September set a monthly record with more than 28,000 sold, according to Statistics Canada. That record month still represented only about 15 per cent of all new-vehicle sales. The contrast with the previous programme is stark: EVs had reached 18 per cent of sales in the final months before the first rebate ran out, then fell below 10 per cent once it was paused. Sales jumped nearly 80 per cent from February to March when the incentive returned, yet even then the share was only about 12 per cent.",
+            "Ottawa has already softened the policy framework around the subsidy. The government scrapped its electric-vehicle sales mandate, which would have required EVs to reach 20 per cent of automakers' 2026 sales, and in October it delayed planned tailpipe-emission standards from 2027 until at least 2029. Earlier this month it also dropped a planned C$1,000 annual reduction in the rebate, keeping the full C$5,000 in place through 2027 within a five-year, C$2.49 billion commitment, of which just over C$2 billion remained at the start of December. For policymakers, the harder question is whether C$460 million of claims buys a durable shift in buying habits, or simply subsidises the one-in-nine buyers who were already inclined to plug in."
+          ],
+          "nguon": [
+            {
+              "ten": "Drive Tesla Canada",
+              "link": "https://driveteslacanada.ca/news/canada-federal-ev-rebate-requests-460-million/"
+            },
+            {
+              "ten": "iPhone in Canada",
+              "link": "https://www.iphoneincanada.ca/2026/12/26/canada-ev-rebate-money-spent-november-2026/"
+            },
+            {
+              "ten": "EVXL",
+              "link": "https://evxl.co/2026/12/27/canada-ev-rebate-105451-claims-11-7-percent-sales/"
+            }
+          ],
+          "anh": [
+            "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7b/0_Chevrolet_Bolt_EV_0.jpg/1280px-0_Chevrolet_Bolt_EV_0.jpg",
+            "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6c/Chevrolet_Equinox_EV_in_City_of_Windsor_livery%2C_Windsor%2C_Ontario%2C_2026-05-09.jpg/1280px-Chevrolet_Equinox_EV_in_City_of_Windsor_livery%2C_Windsor%2C_Ontario%2C_2026-05-09.jpg",
+            "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b8/2022_GAC-Toyota_bZ4X_%28front%29.jpg/1280px-2022_GAC-Toyota_bZ4X_%28front%29.jpg",
+            "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/05/Electric_Vehicle_Charging_in_Liberty_Village%2C_June_24_2025.jpg/1280px-Electric_Vehicle_Charging_in_Liberty_Village%2C_June_24_2025.jpg",
+            "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bd/Tesla_Model_Y_Standard_front_view_dllu.jpg/1280px-Tesla_Model_Y_Standard_front_view_dllu.jpg"
+          ]
+        },
+        {
+          "tieuDe": "Congress Votes to Lock Chinese Cars Out of the United States for at Least 15 Years, With Only a Signature Left",
+          "baiViet": [
+            "## A bipartisan vote with an unusual margin",
+            "The United States Congress has given final approval to the Connected Vehicle Security Act of 2026, a bill that would ban vehicles and key connected-car technology linked to China, Russia, Iran and North Korea from the American market for at least 15 years. The Senate passed an amended version unanimously on 16 December, and the House agreed to those amendments the following day by 405 votes to seven. The measure now awaits President Donald Trump's signature. Senator Bernie Moreno, a lead sponsor, said the president planned to sign it and that supporters hoped for a ceremony on 21 December, although no signing had been reported in the days that followed.",
+            "The bill, known in the House as H.R. 8730, was built by an unusually broad coalition. Its sponsors include Moreno, a Republican from Ohio, Senator Elissa Slotkin, a Michigan Democrat, and Michigan Representatives John Moolenaar and Debbie Dingell. Supporters present it as both a national-security measure and a shield for American automakers and auto workers. It writes into law, and widens, Commerce Department restrictions finalised in January 2025.",
+            "## What would be banned, and from when",
+            "The core prohibition covers the import, manufacture and sale in the United States of motor vehicles linked to the four named countries, including through subsidiaries, joint ventures and dealers. That closes the route by which a Chinese automaker might build cars on American soil: even a locally assembled vehicle would be barred if its maker is controlled from a covered country. Whole-vehicle restrictions are dated from 1 January 2027. Separate provisions target the software used for vehicle connectivity and automated driving in model-year 2027 and later vehicles, while connectivity hardware such as telematics units and cellular modems follows from 1 January 2030. Heavy vehicles above 10,000 pounds get a much longer runway, with most provisions deferred until the end of 2032.",
+            "Ownership is where the final compromise was struck. After Senator Rand Paul held up the bill, the threshold that triggers the ban was set at more than 25 per cent equity, voting interest, board representation or other indicia of control through the end of 2029, tightening to more than 20 per cent from 2030. That calibration matters for established Western brands with significant Chinese shareholders, which negotiators worked to spare from an immediate ban. The Commerce Department would also be able to exempt a product or company it judges not to threaten national security, provided it reports the decision to Congress, and the prohibitions would run for 15 years after enactment unless the Commerce Secretary certifies they are still needed, extending them five years at a time.",
+            "## What it means for buyers and rival carmakers",
+            "For American shoppers, the effect is less about cars disappearing, since Chinese brands barely sell there today, and more about cars that will never arrive. Companies such as BYD and Geely, which have expanded rapidly in Europe, Latin America and Southeast Asia, would be shut out of the world's second-largest auto market until at least the early 2040s, whether they import or build locally. That protects domestic manufacturers from the price competition Chinese electric cars have brought elsewhere, but it also removes a potential source of cheaper EVs at a moment when affordability is the central problem in the American market.",
+            "The timing adds a final layer of uncertainty. Trump has previously indicated he could welcome Chinese carmakers if they built plants in the United States, and he had not publicly committed to signing when Congress finished its work. If he signs, the 2027 start dates begin almost immediately and automakers must audit software and hardware supply chains against the new thresholds. If he does not, the existing Commerce Department rule stays in force, but the statutory wall Congress has built would remain only a signature away from becoming the defining trade barrier in the global car industry."
+          ],
+          "nguon": [
+            {
+              "ten": "Associated Press via The Japan News",
+              "link": "https://japannews.yomiuri.co.jp/news-services/ap/20261218-364596"
+            },
+            {
+              "ten": "Detroit Free Press",
+              "link": "https://www.freep.com/story/news/politics/2026/12/17/congress-passes-bill-banning-chinese-cars-linked-software/93278629007/"
+            },
+            {
+              "ten": "Electrek",
+              "link": "https://electrek.co/2026/12/07/house-vote-chinese-car-ban-connected-vehicle-security-act/"
+            }
+          ],
+          "anh": [
+            "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/78/BYD_Atto_3_1X7A6495.jpg/1280px-BYD_Atto_3_1X7A6495.jpg",
+            "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4f/US_Capitol_west_side.JPG/1280px-US_Capitol_west_side.JPG",
+            "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/10/BYD_Atto_3_Evo_IMG_7851.jpg/1280px-BYD_Atto_3_Evo_IMG_7851.jpg",
+            "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c8/Moscow%2C_Geely_EX5_at_charger%2C_Balchug_Street%2C_Aug_2026_01.jpg/1280px-Moscow%2C_Geely_EX5_at_charger%2C_Balchug_Street%2C_Aug_2026_01.jpg",
+            "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/60/BYD_Auto%2C_IAA_Summit_2023%2C_Munich_%28P1110783%29.jpg/1280px-BYD_Auto%2C_IAA_Summit_2023%2C_Munich_%28P1110783%29.jpg"
+          ]
+        },
         {
           "anh": [
             "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/94/Leapmotor_C10_EREV_Classic-Gala_2025_DSC_0779.jpg/1280px-Leapmotor_C10_EREV_Classic-Gala_2025_DSC_0779.jpg",
@@ -57,76 +127,6 @@ window.TIN_TUC = {
             }
           ],
           "tieuDe": "Leapmotor Passes 1 Million Sales in 2026 and Targets 1.4 Million in 2027"
-        },
-        {
-          "anh": [
-            "https://commons.wikimedia.org/wiki/Special:FilePath/BYD_Seagull_EV_2025_(1).jpg?width=1280",
-            "https://commons.wikimedia.org/wiki/Special:FilePath/NIO_Battery_Swap_station_in_Oslo,_Norway.jpg?width=1280",
-            "https://commons.wikimedia.org/wiki/Special:FilePath/Close-up_of_an_electric_car_charging_station_with_a_car_plugged_in.jpg?width=1280",
-            "https://commons.wikimedia.org/wiki/Special:FilePath/Leapmotor_T03_Auto_Zuerich_2024_DSC_6327.jpg?width=1280",
-            "https://commons.wikimedia.org/wiki/Special:FilePath/2018_Nissan_Leaf_Tekna_(Chraging).jpg?width=1280"
-          ],
-          "baiViet": [
-            "## A record share, with plug-in hybrids on top",
-            "Battery-electric cars accounted for 25.6% of new-car sales worldwide in November 2026, passing one in four for the first time, according to preliminary estimates from the energy think tank Ember reported by InsideEVs. The share beat the previous record of about 23% set in September. In volume terms, roughly 1.67 million battery-electric cars were registered in the month, up about 23% from a year earlier, while plug-in hybrids added 558,741 registrations, or 8.56% of the market, taking all plug-in cars to roughly 34% of global sales.",
-            "The figures should be read as estimates rather than a complete world census. EV.com, reporting Ember's tracker updated on 20 December, noted that the dataset covers 59 countries and that published figures can be revised as more countries report. Even with that caution, the direction is hard to miss: battery-electric share rose from 18.68% in November 2025, and for January to November 2026 it stood at 19.51%, so November was an acceleration rather than a statistical blip.",
-            "## China passed half, helped by a shrinking market",
-            "China was central to the milestone. Ember's figures, based on China Passenger Car Association retail data, put battery-electric sales at about 900,936 cars in November, or 52.45% of new-car sales, the first month above half. Aju Press reported the same crossing, with sales up 8.2% year on year to 899,000 units. Battery-electric cars and plug-in hybrids together reached about 72.6% of the Chinese market.",
-            "Part of the jump, though, reflects a shrinking denominator. China's overall passenger-car market contracted about 22.9% year on year in November, so combustion sales fell far faster than electric sales grew. That distinction matters for manufacturers: the share record signals where Chinese demand is heading, but it arrived in a weak overall market, which helps explain why Chinese makers are pushing exports and why price competition at home remains so intense.",
-            "## Europe surged while the United States lagged",
-            "Europe supplied the other engine. Aju Press, citing the European Automobile Manufacturers' Association, reported battery-electric registrations up 52.9% year on year to 388,133 in November, with registrations across the European Union, Britain and EFTA countries up 44.5% to 3.29 million in the first 11 months. InsideEVs added that electric cars outsold purely petrol cars in Europe over a 12-month period for the first time this year, and that Norway remained the share leader, at 97.9% over the 12 months to November.",
-            "The United States is the outlier. InsideEVs put the US battery-electric share at just 6.18% over the 12 months from December 2025 to November 2026, ranking 51st, against China's 40.5% over the same period. November's record therefore does not describe a uniform global transition: it describes China and Europe pulling the world average past one in four while the largest Western market moves much more slowly, a split that will shape where carmakers invest, which models they prioritise and how hard they fight on price in 2027."
-          ],
-          "nguon": [
-            {
-              "link": "https://insideevs.com/news/819654/ev-sales-record-global-november",
-              "ten": "InsideEVs"
-            },
-            {
-              "link": "https://ev.com/news/battery-electric-cars-record-25-6-percent-global-registrations-november-ember",
-              "ten": "EV.com"
-            },
-            {
-              "link": "https://m.ajupress.com/view/20261226094058836",
-              "ten": "Aju Press"
-            }
-          ],
-          "tieuDe": "Fully Electric Cars Passed One in Four Global Sales in November for the First Time"
-        },
-        {
-          "tieuDe": "Philippines EV Factory Incentives Start in January, With Electric Motorcycles Still on the Table",
-          "baiViet": [
-            "## A January start for factory-scale support",
-            "The Philippines is about to switch on its Electric Vehicle Incentive Strategy, known as EVIS, after Trade Secretary Maria Cristina A. Roque signed the implementing rules. BusinessWorld reported on 27 December that the regime will be in force by January, while BusinessMirror said applications are expected to open that month once the guidelines are published. The programme operationalises Executive Order 121 and puts up to 60 billion pesos of performance-based fiscal support behind local electric and hybrid vehicle manufacturing.",
-            "This is industrial policy rather than a showroom discount. The Department of Trade and Industry frames EVIS as a way to attract investment, build domestic supply chains and create jobs, with the Board of Investments administering registration of manufacturers, enrolment of eligible models and monitoring of commitments. That distinction matters for buyers: no approved model, price cut or purchase subsidy has been announced, so any benefit at retail level would come indirectly if local production lowers costs over time.",
-            "## Two incentives, with demanding entry conditions",
-            "The rules contain two main tools. Fixed Investment Support covers the equivalent of 40% of eligible capital spending for battery-electric vehicle and related parts production, and 30% for other hybrid and electric technologies. A Production Volume Incentive then adds up to 12% of the ex-factory price of each eligible locally made vehicle, capped at 200,000 pesos per unit, with total support limited to 15 billion pesos for each enrolled model.",
-            "Qualifying will not be cheap. A vehicle manufacturer must commit at least 5 billion pesos and build annual capacity of at least 10,000 electric vehicles for enrolled models, while raising local sourcing from at least 15% at the start to 35% by the end of the programme. BusinessMirror noted that Mitsubishi Motors Philippines, Francisco Motors and VinFast have shown interest, and that interest so far has centred on four-wheel vehicles rather than smaller categories.",
-            "## Motorcycles and public transport are the open questions",
-            "The most consequential uncertainty is whether two-wheelers will be admitted. Roque told reporters on 27 December that more deliberation is needed before incentives apply to motorcycles, citing considerations for large investors, and said the government will also explore support for public utility vehicles. In a country where motorcycles, jeepneys and buses move huge numbers of people, excluding them would make EVIS mainly a car-factory bet; including them could turn it into mass-mobility policy.",
-            "VinFast illustrates both the promise and the timescale. It has an agreement for a 500-hectare plant site in New Clark City, starting with 200 hectares, and Roque said construction could finish in 2027 with operations possible late that year or in early 2028. EVIS therefore starts in January, but locally built cars, any motorcycle extension and any effect on prices will be decided by who actually applies, invests and reaches production."
-          ],
-          "nguon": [
-            {
-              "ten": "BusinessWorld",
-              "link": "https://bworldonline.com/economy/2026/12/27/803355/evis-perks-to-kick-in-by-january-two-wheelers-could-be-admitted/"
-            },
-            {
-              "ten": "BusinessMirror",
-              "link": "https://businessmirror.com.ph/2026/12/22/dti-wraps-up-ev-incentive-rules-mos-behind-sept-goal/"
-            },
-            {
-              "ten": "Department of Trade and Industry Philippines",
-              "link": "https://www.dti.gov.ph/dti-latest-news/dti-secretary-roque-signs-evis-incentive-guidelines-accelerate-philippine-electric-vehicle-manufacturing"
-            }
-          ],
-          "anh": [
-            "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a9/11_Traffic_congestion_in_Makati_city%2C_Manila%2C_Philippines.jpg/1280px-11_Traffic_congestion_in_Makati_city%2C_Manila%2C_Philippines.jpg",
-            "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/91/Mitsubishi_Plant_%28Ortigas_Ext.%2C_Cainta%2C_Rizal%29%282013-02-17%29.jpg/1280px-Mitsubishi_Plant_%28Ortigas_Ext.%2C_Cainta%2C_Rizal%29%282013-02-17%29.jpg",
-            "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/59/Roxas_Boulevard_traffic_%28Manila%29%282019-02-21%29.JPG/1280px-Roxas_Boulevard_traffic_%28Manila%29%282019-02-21%29.JPG",
-            "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/03/Moscow%2C_Soco_TC_1.9kW_electric_moped_June_2022.jpg/1280px-Moscow%2C_Soco_TC_1.9kW_electric_moped_June_2022.jpg",
-            "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ef/Manila%2C_Car_traffic_in_central_Makati%2C_Philippines.jpg/1280px-Manila%2C_Car_traffic_in_central_Makati%2C_Philippines.jpg"
-          ]
         }
       ]
     },
@@ -134,6 +134,41 @@ window.TIN_TUC = {
       "id": "cong-nghe-mau-moi",
       "ten": "🔋 Technology & New Models",
       "tin": [
+        {
+          "tieuDe": "Tesla Delivers Its First Cybercab to a Private Buyer: $29,990, No Steering Wheel, and a $299 Monthly Catch",
+          "baiViet": [
+            "## A robotaxi you can buy, sort of",
+            "Tesla has delivered its first Cybercab to an external customer, chief executive Elon Musk announced on 23 December. The gold two-seater went to Matt Holm, president of the Tesla Owners Club of Austin, Texas, and reportedly drove itself to him on a residential street. The handover is the first sale of Tesla's purpose-built robotaxi, a car with no steering wheel and no pedals, to a private buyer rather than to Tesla's own ride-hailing fleet. It also lands just inside the company's promise to begin customer sales by the end of 2026, starting small while it learns from delivery, ownership and fleet management.",
+            "The Cybercab was unveiled in 2024 and began commercial operations in Austin in September this year, so the vehicle itself is no longer a concept. What is new is the ownership model. Selected, invited buyers in the United States are being offered the car for $29,990 before taxes and fees, a price Musk has long promoted as the point at which a driverless car undercuts conventional ownership. But the sticker is only part of the deal, and the conditions attached to this first private sale make it unlike buying any other electric car on the market.",
+            "## The subscription and the geofence",
+            "Every private Cybercab requires a $299 monthly subscription for its autonomous-driving capability, and the car will not drive without it. Over five years that subscription alone adds close to $18,000 to the cost of ownership, transforming a sub-$30,000 headline price into something much closer to a conventional car payment. Tesla's terms also limit use to areas where its robotaxi service is enabled, reported to include Austin, Dallas and Miami, and those areas can change as the company expands or adjusts the service. Owners are restricted to personal, non-commercial use unless Tesla expressly authorises other activities, so buying a Cybercab to run your own taxi or delivery business is off the table without written approval.",
+            "Even moving the car a few metres is a software exercise. With no wheel or pedals, the first owner reportedly shifted his Cybercab from the street to his driveway using a touchscreen joystick limited to about 2 mph and not intended for public roads. Orders are by invitation only and generally limited to one vehicle per customer. In effect, the buyer owns the hardware while Tesla retains control over where it may go, what it may be used for and whether it moves at all, a model closer to a licensed appliance than to the traditional idea of car ownership.",
+            "## A federal safety audit is still open",
+            "The delivery also arrives while American regulators are examining whether the Cybercab should be on the road in this form at all. The National Highway Traffic Safety Administration opened an investigation in September into how Tesla certified that a vehicle without a steering wheel, brake pedal or mirrors complies with federal motor vehicle safety standards. The agency is examining the process and technical data behind that self-certification, including whether standards written around human controls apply to a car designed to operate without a human driver. The probe covers an estimated 1,000 vehicles and, importantly, is not a finding that Tesla has broken any rule.",
+            "That unresolved audit is what makes this first private delivery more than a publicity milestone. Selling driverless cars to individuals moves the regulatory question out of Tesla's own fleet and into customers' driveways, before the regulator has published any conclusion. If NHTSA ultimately accepts Tesla's reading of the standards, the Cybercab could become the template for a new category of privately owned autonomous vehicle, sold cheaply and monetised monthly. If it does not, Tesla may face changes to a car that, by design, has no fallback controls to retrofit. For now, that buyer must keep paying, stay inside the map, and wait for Washington's answer."
+          ],
+          "nguon": [
+            {
+              "ten": "TechCrunch",
+              "link": "https://techcrunch.com/2026/12/23/tesla-delivers-its-first-cybercab-to-a-private-customer/"
+            },
+            {
+              "ten": "Channel News Asia",
+              "link": "https://www.channelnewsasia.com/business/tesla-delivers-first-cybercab-private-customer-amid-us-scrutiny-6734741"
+            },
+            {
+              "ten": "The Economic Times",
+              "link": "https://economictimes.indiatimes.com/world/business/teslas-first-private-cybercab-delivery-comes-amid-nhtsa-safety-probe-but-theres-a-catch-with-ownership/articleshow/136996007.cms"
+            }
+          ],
+          "anh": [
+            "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e0/Tesla_Cybercab%2C_Auto_2026%2C_Zurich_%2820261105-P1110030%29.jpg/1280px-Tesla_Cybercab%2C_Auto_2026%2C_Zurich_%2820261105-P1110030%29.jpg",
+            "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4b/Tesla_Cybercab_001.jpg/1280px-Tesla_Cybercab_001.jpg",
+            "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/32/Tesla_Cybercab_004.jpg/1280px-Tesla_Cybercab_004.jpg",
+            "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1e/Tesla_Cybercab_in_Miami_-_2026.jpg/1280px-Tesla_Cybercab_in_Miami_-_2026.jpg",
+            "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0e/Tesla_Cybercab_at_Santana_Row_side_view_dllu.jpg/1280px-Tesla_Cybercab_at_Santana_Row_side_view_dllu.jpg"
+          ]
+        },
         {
           "anh": [
             "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/60/2022_BYD_Seal.jpg/1280px-2022_BYD_Seal.jpg",
@@ -168,41 +203,6 @@ window.TIN_TUC = {
             }
           ],
           "tieuDe": "BYD Is Giving Free City Navigation to About 3 Million Cars Without LiDAR"
-        },
-        {
-          "tieuDe": "2027 Zeekr 001 Opens Pre-Sales With 900-Volt Megawatt Charging and a 5.5-Minute Charge Claim",
-          "baiViet": [
-            "## Pre-sales first, deliveries on launch day",
-            "Zeekr opened pre-sales in China on 24 December for the refreshed 2027 Zeekr 001 shooting brake, with show cars reaching stores the same day and official launch plus immediate deliveries set for 8 January 2027. CnEVPost reported that timing gives Geely's premium electric brand roughly a three-month head start over Nio's new ET5 Touring, unveiled on 19 December but not due to reach customers until early April. Final prices have not been disclosed; a 2,000-yuan deposit earns a 7,000-yuan credit.",
-            "The speed of the refresh is itself the story. The outgoing 001 was launched in October 2025 from 269,800 yuan, yet deliveries fell to 1,369 units in November 2026, down more than 73% year on year according to data compiled by CnEVPost. Zeekr is therefore updating its flagship estate again, adding Max, Ultra and Ultra+ trims, limited-time wheel and Brembo brake packages, and even a black-and-yellow Batman edition developed with DC.",
-            "## Megawatt charging becomes the headline",
-            "Every 2027 version uses a 900-volt architecture and silicon-carbide electric drive. Reports of the pre-sale specification put a 95 kWh lithium iron phosphate Golden Battery in every trim as standard, rated for 12C peak charging and up to 1.32 megawatts, with a claimed 10% to 80% charge in as little as 5.5 minutes and up to 760 km of CLTC range. An optional 103 kWh CATL Qilin pack charges at 6C, needs about 10 minutes for the same window and stretches CLTC range to 810 km.",
-            "Those figures need their conditions attached. CLTC laboratory range is not directly comparable with European WLTP ratings, and a 1.32-megawatt peak requires a megawatt-class charger that most public stations cannot match. Earlier Geely Smart Charging demonstrations showed a 001 climbing from 10% to 70% in 4 minutes 30 seconds and to 97% in 8 minutes 40 seconds at room temperature, which supports the direction of the claim without proving every driver will repeat it.",
-            "## Performance stays extreme, value is unproven",
-            "Performance remains firmly in sports-car territory. The rear-drive Max is reported at 370 kW, while dual-motor Ultra versions reach 680 kW, with 0-100 km/h times around three seconds for the all-wheel-drive cars and a 280 km/h top speed in pre-sale reporting. China's regulatory filing had already shown the 370 kW rear-drive variant, LFP batteries from Geely's Energee unit and dimensions of roughly five metres long with a 3,005 mm wheelbase.",
-            "What Zeekr has not yet given buyers is the number that decides the contest: price. Without final pricing, European availability or WLTP figures, the 2027 001 is a China-market technology statement rather than a global launch. If January pricing holds close to the outgoing car while delivering the charging upgrade, Zeekr will have reset expectations for premium electric wagons; if it rises sharply, the megawatt headline may not reverse the model's sales slide."
-          ],
-          "nguon": [
-            {
-              "ten": "CnEVPost",
-              "link": "https://cnevpost.com/2026/12/21/zeekr-sets-jan-8-launch-2027-001/"
-            },
-            {
-              "ten": "CarNewsChina",
-              "link": "https://carnewschina.com/2026/12/23/updated-zeekr-001-will-get-the-batman-edition-in-collaboration-with-dc/"
-            },
-            {
-              "ten": "EV Magazine",
-              "link": "https://www.evmagazine.eu/zeekr-swiftly-refreshes-its-flagship-electric-estate-china-what-drove-fast-update"
-            }
-          ],
-          "anh": [
-            "https://cnevpost.com/wp-content/uploads/2026/12/2026122102232822.jpg",
-            "https://carnewschina.com/wp-content/uploads/2026/12/zeekr_001_batman-2-800x450.jpg",
-            "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/38/Moscow%2C_Zeekr_001%2C_Aug_2025_32.jpg/1280px-Moscow%2C_Zeekr_001%2C_Aug_2025_32.jpg",
-            "https://carnewschina.com/wp-content/uploads/2026/12/zeekr_001_batman-5-800x450.jpg",
-            "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/47/Moscow%2C_Zeekr_001%2C_Aug_2025_30.jpg/1280px-Moscow%2C_Zeekr_001%2C_Aug_2025_30.jpg"
-          ]
         }
       ]
     }
