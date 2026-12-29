@@ -17,12 +17,82 @@
 // turns those lines into H2 subheadings. Articles missing anh still
 // render (placeholder cover), but new articles must not omit it.
 window.TIN_TUC = {
-  "capNhat": "Tuesday, December 29, 2026 — morning edition",
+  "capNhat": "Tuesday, December 29, 2026 — evening edition",
   "nhom": [
     {
       "id": "thi-truong-chinh-sach",
       "ten": "📊 Vehicle Market & Policy",
       "tin": [
+        {
+          "anh": [
+            "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7c/2026_Nissan_Sentra_front_view.jpg/1280px-2026_Nissan_Sentra_front_view.jpg",
+            "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/32/2026_Nissan_Kicks_-_01.jpg/1280px-2026_Nissan_Kicks_-_01.jpg",
+            "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/49/2026_Nissan_Sentra_rear_view.jpg/1280px-2026_Nissan_Sentra_rear_view.jpg",
+            "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/74/2026_Nissan_Kicks_-_02.jpg/1280px-2026_Nissan_Kicks_-_02.jpg",
+            "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/59/2026_Nissan_Sentra_interior.jpg/1280px-2026_Nissan_Sentra_interior.jpg"
+          ],
+          "baiViet": [
+            "## A software fault in two of Nissan's cheapest cars",
+            "Nissan is recalling 196,617 vehicles in the United States because a software error can make the rear-view camera intermittently show a blank or distorted image, the National Highway Traffic Safety Administration said on Tuesday, 29 December, in a recall reported by Reuters and Channel News Asia. The campaign covers certain 2026 Nissan Sentra sedans and certain 2026 Nissan Kicks crossovers — two of the most affordable models in the company's American line-up, and exactly the kind of cars whose buyers are least likely to have a second vehicle to fall back on while a repair is arranged.",
+            "The detail behind the headline number comes from the regulator's filing. AutoMotor News, summarising the NHTSA record, puts the split at 98,967 Kicks and 97,650 Sentra vehicles, all fitted with the LG DA2.0 audio display system and built at Nissan's Aguascalientes plants in Mexico. Nissan decided to conduct the recall on 15 December, the report reached NHTSA on 17 December, and dealers were to be notified the following day. The fault is described as a software logic error inside the audio display controller rather than a failure of the camera itself.",
+            "## Why a blank screen is a safety recall, not a glitch",
+            "A reversing camera is no longer a convenience feature in the United States; it is mandated safety equipment. The NHTSA record says the affected cars fail to comply with Federal Motor Vehicle Safety Standard No. 111 on rear visibility, and Nissan's own report says they may not meet its S5.5 requirements. That legal framing is why a fault that appears only intermittently still triggers a formal recall of nearly two hundred thousand cars: a driver who shifts into reverse expecting a picture of what is behind the car, and instead gets a blank or distorted screen, may not notice a child, a cyclist or a low obstacle in the blind zone the camera was required to cover.",
+            "The remedy is a software update, but not one owners can download at home. Reuters and Channel News Asia both report that dealers will update the AV Controller Assembly software, which controls the audio and video display, free of charge. AutoMotor News notes there is no do-not-drive or park-outside warning attached to the campaign, which is listed by NHTSA as 26V-833 and by Nissan as R26B9. Owner notification letters are expected to be mailed on 29 January 2027, so many drivers will learn about the recall from the news weeks before a letter reaches them, and can check their vehicle identification number on the regulator's website in the meantime.",
+            "## What it says about the modern entry-level car",
+            "There is an irony in the timing. The Sentra and Kicks are sold on value, yet both now depend on a central display for a legally required safety function, which means a line of faulty code in an entertainment controller can ground the safety case for the whole car. Nissan says no other Nissan or Infiniti vehicles are affected, and the supplier named in its report is LG Magna e-Powertrain México as a Tier 2 supplier. That narrow scope is good news for owners of other models, but it also shows how a single shared component can pull two unrelated nameplates into one very large campaign.",
+            "For buyers, the practical advice is simple: if you own a 2026 Sentra or Kicks, check the VIN rather than assuming your car is included or excluded, treat a blank reversing screen as a reason to stop and look rather than to keep reversing, and book the free dealer update once notified. For Nissan, the cost is a dealer visit for up to 196,617 cars. For the industry, the recall is one more reminder that as cameras and screens replace mirrors and switches, software quality has become a safety discipline — and regulators will treat it that way."
+          ],
+          "nguon": [
+            {
+              "link": "https://www.reuters.com/legal/litigation/nissan-recall-over-196000-us-vehicles-over-rear-view-camera-glitch-2026-12-29/",
+              "ten": "Reuters"
+            },
+            {
+              "link": "https://www.channelnewsasia.com/business/nissan-recall-more-196000-us-vehicles-over-rearview-camera-glitch-nhtsa-says-6741001",
+              "ten": "Channel News Asia"
+            },
+            {
+              "link": "https://automotor.news/news/nissan-kicks-sentra-rearview-camera-recall-26v833/",
+              "ten": "AutoMotor News"
+            }
+          ],
+          "tieuDe": "Nissan Recalls 196,617 New Sentra and Kicks Cars in the US Because the Rear-View Camera Can Go Blank"
+        },
+        {
+          "anh": [
+            "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/98/2023_BYD_Seagull_%28front%29.jpg/1280px-2023_BYD_Seagull_%28front%29.jpg",
+            "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/ff/BYD_Seagull_011.jpg/1280px-BYD_Seagull_011.jpg",
+            "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a7/2023_BYD_Seagull_%28rear%29.jpg/1280px-2023_BYD_Seagull_%28rear%29.jpg",
+            "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/16/BYD_Seagull_009.jpg/1280px-BYD_Seagull_009.jpg",
+            "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e6/BYD_Seagull_facelift_001.jpg/1280px-BYD_Seagull_facelift_001.jpg"
+          ],
+          "baiViet": [
+            "## An offer Washington is about to make illegal",
+            "BYD executive vice president Stella Li has used a CBS News 60 Minutes interview, broadcast on Sunday and reported on 28 December by InsideEVs, TradingView and the Times of India, to make a direct pitch to the United States: welcome the Chinese electric-car giant, invite it to invest, and let it build cars on American soil. \"U.S. should welcome BYD and then invite us to invest in U.S.,\" she said, arguing that building in America is what every president, especially President Donald Trump, wants. The timing could hardly be sharper. Congress has just passed the Connected Vehicle Security Act of 2026, which would ban the sale or manufacture of Chinese-linked vehicles in the United States until at least 2042, and the bill is awaiting Trump's signature.",
+            "Li's argument is that protection is the problem, not the answer. InsideEVs quoted her warning that tariff protection and political play will never make American carmakers strong, and that they need to join the competition instead. Asked whether US automakers are competitive globally, she answered no, especially on electric cars, according to TradingView's summary of the interview. She said she felt sad for the American consumer, who cannot buy the cheaper Chinese electric cars sold across Europe, Latin America and Asia, and suggested rivals raise national-security concerns when their products cannot compete strongly.",
+            "## The barriers she is arguing against",
+            "The wall Li is pushing on is already high. Chinese electric vehicles face US tariffs of more than 125 per cent, which effectively block imports of cars such as BYD's Seagull, priced from around $10,000 in China. The new legislation would go further by covering manufacture as well as imports, closing the local-plant route she is proposing, with whole-vehicle restrictions scheduled to start on 1 January 2027. Lawmakers backing the ban cite the data collected by camera-laden connected vehicles and the risk that vehicle software could be exploited by an adversary, concerns Li downplayed in the interview. The Pentagon also added BYD to its list of Chinese military companies in June, a designation she rejected by saying BYD has zero business with the army.",
+            "Her comments are a notable change of tone. In October, Li told a conference in Singapore that BYD would not sell passenger cars in the United States for now, calling the situation complicated and lacking clarity and stability. No site, investment amount or timetable accompanied the new offer, so it reads less as a factory announcement than as a public argument aimed over the heads of Congress at American buyers and at a president who has previously said he would be comfortable with Chinese carmakers opening plants in the United States if they hire American workers. InsideEVs noted that such an arrangement would still be an extremely tough sell in the current political climate, where a hard line on Chinese cars is one of the few positions with broad bipartisan support.",
+            "## Why the argument matters even if BYD never builds there",
+            "The scale behind the pitch is what makes it hard to dismiss. BYD sold about 4.6 million vehicles worldwide last year and now outsells Tesla in battery-electric cars, and Li pointed to flash-charging technology she said can take a compatible car from 10 to 70 per cent in about five minutes. Ford chief executive Jim Farley has described Chinese electric vehicles as an existential threat to the US industry and argued they should be kept out; Li's interview was in part a reply to that warning. The two positions frame the choice facing American policy: shield domestic makers while they catch up, or expose them to the competition that forced improvement in other markets, at the risk of the damage Farley predicts.",
+            "For American shoppers, the immediate outcome is unchanged. No BYD showroom is opening, tariffs above 125 per cent remain, and if the president signs the bill, even a BYD factory employing American workers would be barred for at least 15 years. But Li's intervention keeps a question in front of US buyers that Congress would rather settle quietly: if the world's largest electric-car maker is willing to build in America, hire in America and compete on price, who exactly is the ban protecting — national security, domestic manufacturers, or consumers from cheaper cars? The answer Washington gives will shape the American electric market well into the 2040s."
+          ],
+          "nguon": [
+            {
+              "link": "https://insideevs.com/news/820219/byd-us-needs-more-ev-competition",
+              "ten": "InsideEVs"
+            },
+            {
+              "link": "https://www.tradingview.com/news/seekingalpha:a1235351e094b:0-byd-pushes-back-against-ford-s-chinese-ev-warning-urges-u-s-to-open-its-market/",
+              "ten": "TradingView"
+            },
+            {
+              "link": "https://timesofindia.indiatimes.com/technology/tech-news/elon-musk-once-said-byd-should-focus-on-making-sure-they-dont-die-in-china-15-years-later-it-outsells-tesla-globally-and-its-top-executive-says-i-dont-/articleshow/137134694.cms",
+              "ten": "Times of India"
+            }
+          ],
+          "tieuDe": "BYD Tells America to Invite It In and Build Cars There, Days After Congress Voted to Ban Them"
+        },
         {
           "tieuDe": "Canada Has Paid Out C$460 Million in EV Rebates This Year, Yet Electric Cars Are Still Only About One Sale in Nine",
           "baiViet": [
@@ -57,76 +127,6 @@ window.TIN_TUC = {
             "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/05/Electric_Vehicle_Charging_in_Liberty_Village%2C_June_24_2025.jpg/1280px-Electric_Vehicle_Charging_in_Liberty_Village%2C_June_24_2025.jpg",
             "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bd/Tesla_Model_Y_Standard_front_view_dllu.jpg/1280px-Tesla_Model_Y_Standard_front_view_dllu.jpg"
           ]
-        },
-        {
-          "tieuDe": "Congress Votes to Lock Chinese Cars Out of the United States for at Least 15 Years, With Only a Signature Left",
-          "baiViet": [
-            "## A bipartisan vote with an unusual margin",
-            "The United States Congress has given final approval to the Connected Vehicle Security Act of 2026, a bill that would ban vehicles and key connected-car technology linked to China, Russia, Iran and North Korea from the American market for at least 15 years. The Senate passed an amended version unanimously on 16 December, and the House agreed to those amendments the following day by 405 votes to seven. The measure now awaits President Donald Trump's signature. Senator Bernie Moreno, a lead sponsor, said the president planned to sign it and that supporters hoped for a ceremony on 21 December, although no signing had been reported in the days that followed.",
-            "The bill, known in the House as H.R. 8730, was built by an unusually broad coalition. Its sponsors include Moreno, a Republican from Ohio, Senator Elissa Slotkin, a Michigan Democrat, and Michigan Representatives John Moolenaar and Debbie Dingell. Supporters present it as both a national-security measure and a shield for American automakers and auto workers. It writes into law, and widens, Commerce Department restrictions finalised in January 2025.",
-            "## What would be banned, and from when",
-            "The core prohibition covers the import, manufacture and sale in the United States of motor vehicles linked to the four named countries, including through subsidiaries, joint ventures and dealers. That closes the route by which a Chinese automaker might build cars on American soil: even a locally assembled vehicle would be barred if its maker is controlled from a covered country. Whole-vehicle restrictions are dated from 1 January 2027. Separate provisions target the software used for vehicle connectivity and automated driving in model-year 2027 and later vehicles, while connectivity hardware such as telematics units and cellular modems follows from 1 January 2030. Heavy vehicles above 10,000 pounds get a much longer runway, with most provisions deferred until the end of 2032.",
-            "Ownership is where the final compromise was struck. After Senator Rand Paul held up the bill, the threshold that triggers the ban was set at more than 25 per cent equity, voting interest, board representation or other indicia of control through the end of 2029, tightening to more than 20 per cent from 2030. That calibration matters for established Western brands with significant Chinese shareholders, which negotiators worked to spare from an immediate ban. The Commerce Department would also be able to exempt a product or company it judges not to threaten national security, provided it reports the decision to Congress, and the prohibitions would run for 15 years after enactment unless the Commerce Secretary certifies they are still needed, extending them five years at a time.",
-            "## What it means for buyers and rival carmakers",
-            "For American shoppers, the effect is less about cars disappearing, since Chinese brands barely sell there today, and more about cars that will never arrive. Companies such as BYD and Geely, which have expanded rapidly in Europe, Latin America and Southeast Asia, would be shut out of the world's second-largest auto market until at least the early 2040s, whether they import or build locally. That protects domestic manufacturers from the price competition Chinese electric cars have brought elsewhere, but it also removes a potential source of cheaper EVs at a moment when affordability is the central problem in the American market.",
-            "The timing adds a final layer of uncertainty. Trump has previously indicated he could welcome Chinese carmakers if they built plants in the United States, and he had not publicly committed to signing when Congress finished its work. If he signs, the 2027 start dates begin almost immediately and automakers must audit software and hardware supply chains against the new thresholds. If he does not, the existing Commerce Department rule stays in force, but the statutory wall Congress has built would remain only a signature away from becoming the defining trade barrier in the global car industry."
-          ],
-          "nguon": [
-            {
-              "ten": "Associated Press via The Japan News",
-              "link": "https://japannews.yomiuri.co.jp/news-services/ap/20261218-364596"
-            },
-            {
-              "ten": "Detroit Free Press",
-              "link": "https://www.freep.com/story/news/politics/2026/12/17/congress-passes-bill-banning-chinese-cars-linked-software/93278629007/"
-            },
-            {
-              "ten": "Electrek",
-              "link": "https://electrek.co/2026/12/07/house-vote-chinese-car-ban-connected-vehicle-security-act/"
-            }
-          ],
-          "anh": [
-            "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/78/BYD_Atto_3_1X7A6495.jpg/1280px-BYD_Atto_3_1X7A6495.jpg",
-            "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4f/US_Capitol_west_side.JPG/1280px-US_Capitol_west_side.JPG",
-            "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/10/BYD_Atto_3_Evo_IMG_7851.jpg/1280px-BYD_Atto_3_Evo_IMG_7851.jpg",
-            "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c8/Moscow%2C_Geely_EX5_at_charger%2C_Balchug_Street%2C_Aug_2026_01.jpg/1280px-Moscow%2C_Geely_EX5_at_charger%2C_Balchug_Street%2C_Aug_2026_01.jpg",
-            "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/60/BYD_Auto%2C_IAA_Summit_2023%2C_Munich_%28P1110783%29.jpg/1280px-BYD_Auto%2C_IAA_Summit_2023%2C_Munich_%28P1110783%29.jpg"
-          ]
-        },
-        {
-          "anh": [
-            "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/94/Leapmotor_C10_EREV_Classic-Gala_2025_DSC_0779.jpg/1280px-Leapmotor_C10_EREV_Classic-Gala_2025_DSC_0779.jpg",
-            "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/88/Leapmotor_B10_Design_Pro_Max_%E2%80%93_f_25012026.jpg/1280px-Leapmotor_B10_Design_Pro_Max_%E2%80%93_f_25012026.jpg",
-            "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f4/Leapmotor_C10_EREV_Classic-Gala_2025_DSC_0780.jpg/1280px-Leapmotor_C10_EREV_Classic-Gala_2025_DSC_0780.jpg",
-            "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2f/Leapmotor_B10_Design_Pro_Max_%E2%80%93_h_25012026.jpg/1280px-Leapmotor_B10_Design_Pro_Max_%E2%80%93_h_25012026.jpg",
-            "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/79/Leapmotor_C10_003.jpg/1280px-Leapmotor_C10_003.jpg"
-          ],
-          "baiViet": [
-            "## A million cars, reached before the year ended",
-            "Leapmotor said on 28 December that its 2026 sales had passed 1 million vehicles, meeting its annual target ahead of schedule. Reuters reported that the Stellantis-backed Chinese maker now aims to sell 1.4 million cars in 2027, while CnEVPost said founder, chairman and chief executive Zhu Jiangming announced the milestone in an internal letter to employees, the third consecutive year the company has exceeded its annual target. Leapmotor describes itself as the first Chinese electric-vehicle start-up, and the fastest Chinese brand, to reach 1 million sales in a single year.",
-            "The December arithmetic shows how strong the finish had to be. CnEVPost put cumulative deliveries at 884,489 vehicles in the first 11 months, so crossing 1 million by 28 December required at least 115,511 deliveries in the first 28 days of the month, a new monthly record. The longer arc is steep: annual sales rose from 1,139 vehicles in 2019 to 596,555 in 2025 and then beyond 1 million in 2026. CnEVPost also noted that models priced above 100,000 yuan accounted for more than 70% of sales, a sign the growth is no longer carried only by the cheapest cars.",
-            "## Overseas shipments are doing more of the work",
-            "Reuters reported that year-to-date domestic sales rose more than 46% from a year earlier, while overseas shipments jumped over 240%. That split matters because China's home market has become fiercely competitive, and export volume gives Leapmotor a second engine rather than leaving the 2027 target resting on domestic demand alone. The company warned, however, of uncertainty in both domestic and overseas auto markets next year and said it would rely on technological innovation to adapt.",
-            "Scale has not yet meant comfortable profits. CarNewsChina reported that third-quarter deliveries rose 78.3% to 310,052 and revenue climbed 63% to 31.7 billion yuan, yet net profit fell 73.3% to 40 million yuan. Read together, the figures describe a manufacturer winning volume in a price war while keeping only a thin margin, which is precisely why the next target is demanding: 1.4 million cars in 2027 means averaging roughly 116,667 a month, above the implied December 2026 pace.",
-            "## Intelligent driving and a rotating chief executive",
-            "Zhu used the letter to set the technology agenda as well as the sales goal. CnEVPost reported that 2027 will be Leapmotor's inaugural year of intelligent driving, with most models to be equipped with its in-house developed world-model assisted-driving system. That moves the contest from range and price toward software, where larger Chinese rivals are already pushing city navigation and end-to-end models down into affordable cars.",
-            "Management is being reshaped for the larger scale. Reuters and CnEVPost both reported the appointment of Xu Jun as Leapmotor's first rotating chief executive, responsible for strategy and overall operations, part of a wider reshuffle aimed at more refined management. The final 2026 delivery total is still to be published, and the 1.4 million figure is a target rather than confirmed orders, but the direction is clear: Leapmotor is no longer a promising start-up, it is a million-unit manufacturer that must now prove it can grow another 40% without giving the margin away."
-          ],
-          "nguon": [
-            {
-              "link": "https://www.reuters.com/world/asia-pacific/chinas-leapmotor-targets-sales-14-million-vehicles-2027-2026-12-28/",
-              "ten": "Reuters"
-            },
-            {
-              "link": "https://cnevpost.com/2026/12/28/leapmotor-hits-1-million-annual-sales-target-eyes-1-4-million-2027/",
-              "ten": "CnEVPost"
-            },
-            {
-              "link": "https://carnewschina.com/2026/12/28/leapmotor-hits-1-million-annual-sales-targets-1-4-million-in-2027/",
-              "ten": "CarNewsChina"
-            }
-          ],
-          "tieuDe": "Leapmotor Passes 1 Million Sales in 2026 and Targets 1.4 Million in 2027"
         }
       ]
     },
@@ -134,6 +134,41 @@ window.TIN_TUC = {
       "id": "cong-nghe-mau-moi",
       "ten": "🔋 Technology & New Models",
       "tin": [
+        {
+          "anh": [
+            "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/02/BMW_iX5_60_xDrive_Auto_Zuerich_2026_IMG_9154.jpg/1280px-BMW_iX5_60_xDrive_Auto_Zuerich_2026_IMG_9154.jpg",
+            "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6c/BMW_iX5_60_xDrive_Auto_Zuerich_2026_IMG_9155.jpg/1280px-BMW_iX5_60_xDrive_Auto_Zuerich_2026_IMG_9155.jpg",
+            "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f7/BMW_iX5_60_xDrive_Auto_Zuerich_2026_IMG_9253.jpg/1280px-BMW_iX5_60_xDrive_Auto_Zuerich_2026_IMG_9253.jpg",
+            "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a9/BMW_iX5_60_xDrive_Auto_Zuerich_2026_IMG_8525.jpg/1280px-BMW_iX5_60_xDrive_Auto_Zuerich_2026_IMG_8525.jpg",
+            "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/09/BMW_iX5_60_xDrive_%28G65%29_%E2%80%93_f_20082026.jpg/1280px-BMW_iX5_60_xDrive_%28G65%29_%E2%80%93_f_20082026.jpg"
+          ],
+          "baiViet": [
+            "## A second range increase before the first delivery",
+            "BMW has raised the maximum estimated range of its 2027 iX5 60 xDrive for a second time, to 456 miles on a full charge, InsideEVs reported on 28 December after the figure appeared on the company's American website. The car itself has not changed: same equipment, same dual-motor powertrain, same very large battery. What changed is the number BMW is willing to put beside it ahead of first deliveries in the first quarter of 2027. MotorQuant, reporting the same update, noted that the new figure puts the electric X5 some 119 miles ahead of the entry-level Lucid Gravity Touring, its most direct American rival.",
+            "That comparison is the heart of BMW's pitch. The iX5 60 xDrive is currently the only version American buyers can order, with a base price of $79,800 before destination charges, and InsideEVs put its starting price including destination at $81,250 — $500 less than the Lucid Gravity Touring at $81,750, while offering those 119 extra miles and 570 horsepower from its two motors. Autoblog's specification summary lists a 144 kWh battery for the American car and describes the iX5 as bringing an all-electric powertrain to one of BMW's most successful nameplates. On paper, at least, the German newcomer beats the Californian specialist at the game Lucid built its reputation on: range per dollar.",
+            "## Read the small print on wheels and tyres",
+            "The headline number comes with conditions that buyers should understand before ordering. BMW quotes a range span of 418 to 456 miles depending on configuration, and the 456-mile figure belongs to the car on 21-inch wheels with summer tyres, a no-cost option. On the standard all-season tyres the estimate falls to 447 miles, while the optional 22-inch wheels cut it to 426 miles on summer tyres and 418 miles on all-seasons. In other words, the version most owners will actually drive through an American winter is a 447-mile car at best, and a heavily optioned one on big wheels gives back 38 miles — roughly the range of a small city electric car — for appearance.",
+            "There is also a labelling question. BMW's American site describes the figures as preliminary estimates based on its own testing to EPA procedures, rather than final certified ratings, even though the same 456-mile number has appeared in EPA database reporting for the summer-tyre configuration. That distinction matters because range estimates have a habit of moving again once official testing, production specification and final tyre choices are locked in. A second upward revision before launch is encouraging, but the number that counts is the one on the window sticker of the car a buyer actually collects.",
+            "## Why 456 miles still matters",
+            "Even with those caveats, the iX5's range claim resets expectations in the luxury electric SUV class. A large, heavy, all-wheel-drive family vehicle that can credibly travel more than 400 miles between charges removes the most common objection to electric ownership for buyers who tow, drive long rural distances or simply refuse to plan journeys around chargers. It also pressures rivals: Lucid's Gravity Touring, at 337 miles, now looks short-legged by comparison, and every premium maker with a big electric SUV in development must either match BMW's battery size or explain why efficiency and charging speed matter more than outright range.",
+            "The trade-off is weight, cost and charging time. A 144 kWh battery is enormous, and filling it from empty will take far longer and cost far more than filling a smaller pack, however fast the car's 800-volt charging system can accept power. BMW is betting that luxury buyers would rather carry that battery every day than stop more often on the days they travel far. Deliveries begin in the first quarter of 2027, and only then will independent testing show how close the 456-mile claim comes to real roads, real weather and real tyres. Until then, the honest summary is this: the iX5 is a 418-to-456-mile electric SUV, and which of those numbers you get is a choice you make on the options list."
+          ],
+          "nguon": [
+            {
+              "link": "https://insideevs.com/news/820137/2027-bmw-ix5-range-increase-before-us-deliveries",
+              "ten": "InsideEVs"
+            },
+            {
+              "link": "https://www.motorquant.com/news/2027-bmw-ix5-range-rises-456-miles-ahead-us-deliveries/",
+              "ten": "MotorQuant"
+            },
+            {
+              "link": "https://www.autoblog.com/cars/bmw/ix5/2027",
+              "ten": "Autoblog"
+            }
+          ],
+          "tieuDe": "The 2027 BMW iX5 Now Claims 456 Miles of Range, but Only on the Right Wheels and Tyres"
+        },
         {
           "tieuDe": "Tesla Delivers Its First Cybercab to a Private Buyer: $29,990, No Steering Wheel, and a $299 Monthly Catch",
           "baiViet": [
@@ -168,41 +203,6 @@ window.TIN_TUC = {
             "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1e/Tesla_Cybercab_in_Miami_-_2026.jpg/1280px-Tesla_Cybercab_in_Miami_-_2026.jpg",
             "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0e/Tesla_Cybercab_at_Santana_Row_side_view_dllu.jpg/1280px-Tesla_Cybercab_at_Santana_Row_side_view_dllu.jpg"
           ]
-        },
-        {
-          "anh": [
-            "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/60/2022_BYD_Seal.jpg/1280px-2022_BYD_Seal.jpg",
-            "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3e/BYD_Atto_3_1X7A6491.jpg/1280px-BYD_Atto_3_1X7A6491.jpg",
-            "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2c/BYD_Seal_IAA_2023_1X7A0505.jpg/1280px-BYD_Seal_IAA_2023_1X7A0505.jpg",
-            "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9c/BYD_Atto_3_1X7A6493.jpg/1280px-BYD_Atto_3_1X7A6493.jpg",
-            "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/94/The_interior_of_BYD_SEAL.jpg/1280px-The_interior_of_BYD_SEAL.jpg"
-          ],
-          "baiViet": [
-            "## City streets for the entry-level system",
-            "BYD began rolling out city navigation assistance for God's Eye C, the entry tier of its driver-assistance range, on 27 December, covering about 3 million users in China in three batches and free for life. The South China Morning Post reported that the over-the-air update would be completed in about three months across more than 30 models under brands including BYD, Denza and Fang Cheng Bao, with both the update and use of the system free of charge. Senior vice-president Yang Dongsheng called it the largest driver-assistance roll-out in the industry's history.",
-            "The significance is where the feature lands. God's Eye C has until now focused on highway navigation and parking, and it reaches down to the second-generation Seagull compact electric car, which starts at 65,900 yuan, about 9,835 dollars. Notebookcheck noted that BYD stresses this is full mapless city navigation, not the memorised-route function it had originally planned for this tier, and that more than 500 test engineers logged over 3.5 million kilometres across more than 100 Chinese cities before release, validating manoeuvres such as unprotected left turns and passing oncoming traffic on narrow streets.",
-            "## Three batches through February 2027",
-            "Owners will not all switch on at once. The first batch, from 27 December, covers the Fang Cheng Bao Ti 7, the Han and Song Pro, and the Dolphin and Sealion 06. The second, at the end of January 2027, adds the Seagull, Yuan Up, Qin L and Seal 06 series among others, while the third, at the end of February, reaches the Denza D9 and N7, the Seal EV, the Yuan Plus sold abroad as the Atto 3, and more Dynasty and Ocean models. No overseas timing for the LiDAR-free city navigation has been announced.",
-            "The hardware explains both the reach and the limits. A typical God's Eye C installation pairs 12 cameras with five millimetre-wave radars and 12 ultrasonic sensors, with no LiDAR, running a 7-billion-parameter mixture-of-experts model on 100 TOPS-class computing power. BYD's LiDAR-equipped God's Eye B and A tiers use 300 and 600 TOPS-class compute and a 30-billion-parameter model, so the free update is a deliberate exercise in squeezing city capability onto cheaper sensors already fitted to millions of cars.",
-            "## Free, but still Level 2",
-            "Free does not include every perk. Notebookcheck reported that God's Eye C owners miss out on the one-year city-navigation liability cover given to A and B users, although all three tiers keep lifetime cover for smart parking. BYD also acknowledges the camera-and-radar system is less capable in heavy rain and very low light than its LiDAR tiers, and the system remains Level 2, so drivers must keep their hands on the wheel and be ready to take over, as Chinese law requires.",
-            "The longer timeline is equally explicit. Yang said BYD expects to be mass-producing hands-off vehicles in 2028, when private buyers may first be able to register Level 3 cars once traffic law, local road rules and insurance frameworks catch up with China's automated-driving safety standard taking effect on 1 July 2027. Until then, the competitive message is simpler: while rivals treat advanced assistance as a paid extra, BYD is giving city navigation away on a 65,900-yuan car, and that resets what buyers in China will expect as standard."
-          ],
-          "nguon": [
-            {
-              "link": "https://www.scmp.com/business/china-evs/article/3379532/byd-software-update-gives-3-million-cars-independent-navigation-chinese-streets",
-              "ten": "South China Morning Post"
-            },
-            {
-              "link": "https://www.notebookcheck.net/BYD-makes-its-Tesla-FSD-competitor-free-for-life-in-largest-OTA-update-in-industry.1489386.0.html",
-              "ten": "Notebookcheck"
-            },
-            {
-              "link": "https://www.motorquant.com/news/byd-rolls-out-free-gods-eye-c-city-navigation-to-3-million-cars/",
-              "ten": "MotorQuant"
-            }
-          ],
-          "tieuDe": "BYD Is Giving Free City Navigation to About 3 Million Cars Without LiDAR"
         }
       ]
     }
