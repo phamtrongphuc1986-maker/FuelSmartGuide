@@ -17,12 +17,80 @@
 // turns those lines into H2 subheadings. Articles missing anh still
 // render (placeholder cover), but new articles must not omit it.
 window.TIN_TUC = {
-  "capNhat": "Wednesday, December 30, 2026 — morning edition",
+  "capNhat": "Wednesday, December 30, 2026 — evening edition",
   "nhom": [
     {
       "id": "thi-truong-chinh-sach",
       "ten": "📊 Vehicle Market & Policy",
       "tin": [
+        {
+          "anh": [
+            "https://commons.wikimedia.org/wiki/Special:FilePath/Kia%20Soul%20%28SK3%29%20X-Line%20IMG%208182.jpg?width=1200",
+            "https://commons.wikimedia.org/wiki/Special:FilePath/2023%20Kia%20Soul%20GT-Line%20Limited%20in%20Snow%20White%20Pearl%2C%20Front%20Right%2C%2009-05-2022.jpg?width=1200",
+            "https://commons.wikimedia.org/wiki/Special:FilePath/2023%20Kia%20Telluride%20front%20end%20%28cropped%29.jpg?width=1200",
+            "https://commons.wikimedia.org/wiki/Special:FilePath/2022%20Kia%20Telluride%20EX%20%28facelift%29%2C%20front%204.16.23.jpg?width=1200",
+            "https://commons.wikimedia.org/wiki/Special:FilePath/2022%20Kia%20Telluride%20DSC%202922.jpg?width=1200"
+          ],
+          "baiViet": [
+            "## Speedometer and warnings can disappear",
+            "Kia America is recalling 92,940 vehicles in the United States because an instrument-panel defect can stop drivers from seeing critical safety information, including vehicle speed, the US National Highway Traffic Safety Administration said on Wednesday, December 30. The affected models are the 2024–2025 Soul and the 2024 Telluride, according to the recall filing details reported by automotive outlets.",
+            "The panel may fail to display the speedometer, tyre-pressure information and other safety-system warning lights, which raises the risk of a crash because the driver loses the car's most basic feedback at a glance. The recall is registered with NHTSA as campaign 26V-844 and with Kia as SC391, and it was reported to the regulator on December 23.",
+            "## A software fix, free at dealers",
+            "The remedy is a software update rather than new hardware: dealers will update the instrument-panel software free of charge. Owners can check their vehicle identification number on the NHTSA recalls site from January 6, 2027, and owner notification letters are expected to be mailed by February 19, 2027.",
+            "For owners, the practical point is timing. Until the update is applied, a blank cluster means no speed reading and no warning lights, so any Soul or Telluride that shows the symptom should be booked in promptly rather than driven on assumption — especially on long holiday trips when speeds and tyre pressures matter most.",
+            "## Screens are now safety equipment",
+            "The recall underlines how central displays have become to basic driving safety: a software fault in the cluster is treated with the same seriousness as a brake or steering defect. It also follows a similar camera-display recall by Nissan announced days earlier, a sign that regulators are scrutinising screen reliability across brands as digital cockpits replace analogue dials."
+          ],
+          "nguon": [
+            {
+              "link": "https://www.reuters.com/legal/litigation/kia-recall-about-93000-us-vehicles-over-instrument-panel-display-failure-2026-12-30/",
+              "ten": "Reuters"
+            },
+            {
+              "link": "https://driveedition.com/articles/kia-recalls-92940-soul-telluride-vehicles-instrument-panel",
+              "ten": "Drive Edition"
+            },
+            {
+              "link": "https://www.brecorder.com/news/amp/40456010",
+              "ten": "Business Recorder (dẫn Reuters)"
+            }
+          ],
+          "tieuDe": "Kia Recalls 92,940 Soul and Telluride Cars in the US Because the Instrument Panel Can Go Blank"
+        },
+        {
+          "anh": [
+            "https://commons.wikimedia.org/wiki/Special:FilePath/Geely%20EX5%20EM-i%201.5%20Max%20PHEV%202026.jpg?width=1200",
+            "https://commons.wikimedia.org/wiki/Special:FilePath/2024%20Geely%20EX5%202.jpg?width=1200",
+            "https://commons.wikimedia.org/wiki/Special:FilePath/Geely%20Galaxy%20E5%20001.jpg?width=1200",
+            "https://commons.wikimedia.org/wiki/Special:FilePath/Geely%20Galaxy%20E5%20003%20%28cropped%29.jpg?width=1200",
+            "https://commons.wikimedia.org/wiki/Special:FilePath/2025%20Geely%20EX5%20Inspire%20rear.jpg?width=1200"
+          ],
+          "baiViet": [
+            "## A million exports, then a change of direction",
+            "Geely Auto exported 1,012,118 vehicles in the first eleven months of 2026, up 166.5% year on year and already past its full-year export target of 920,000. Yet in his 2027 New Year address released on December 30, Geely Holding chairman Eric Li said the phase of simple, volume-driven exports for China's car industry has ended, and the next stage is integration into global markets through local production, operations and services.",
+            "Li warned that relying on a single market or a single technology leaves carmakers exposed, and that short-term tactics cannot support long-term growth. In 2027 Geely plans to arrange capacity, supply chains and sales and service networks around local demand and rules in each market, coordinating its domestic and international operations rather than treating exports as an overflow channel.",
+            "## Plants on four continents",
+            "The shift is already visible. The first locally built Geely has rolled off a line in Brazil through its partnership with Renault; a joint venture with Ford Europe shares plant capacity in Spain; and on December 18 Geely and Volvo Cars agreed to jointly run the Ghent plant in Belgium as a multi-brand hub. In Asia, Geely signed a local assembly deal with Thailand's Thonburi Group on December 7, and its first Canadian-specification E5 electric SUVs have reached Vancouver ahead of a 2027 launch.",
+            "The contrast at home is sharp: Geely Auto's sales in China fell 23.35% in the same eleven months to 1,845,783 units, so overseas business now cushions domestic pressure and accounts for more than half as many vehicles as it sells at home.",
+            "## What it means for buyers",
+            "For buyers outside China, local production usually means steadier supply, parts and service support, and models tuned to local rules — but also that prices will reflect local costs and trade barriers rather than China export pricing. As tariffs on Chinese-built electric cars tighten in Europe and the US, building inside the market is becoming the price of staying in it."
+          ],
+          "nguon": [
+            {
+              "link": "https://cnevpost.com/2026/12/30/geely-chairman-deepening-global-footprint-new-year-address/",
+              "ten": "CnEVPost"
+            },
+            {
+              "link": "https://www.motorquant.com/news/geely-exports-top-1-million-as-chairman-shifts-to-local-plants/",
+              "ten": "MotorQuant"
+            },
+            {
+              "link": "https://chinadrivev.com/news/geely-new-year-address-localization-2026-12-30",
+              "ten": "China Drive"
+            }
+          ],
+          "tieuDe": "Geely Exports Pass One Million Cars, but Its Chairman Says the Era of Fast Export Growth Is Over"
+        },
         {
           "anh": [
             "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1f/BYD_Seal_U_IAA_2023_1X7A0045.jpg/1280px-BYD_Seal_U_IAA_2023_1X7A0045.jpg",
@@ -57,76 +125,6 @@ window.TIN_TUC = {
             }
           ],
           "tieuDe": "China Brings Back Direct EV Subsidies for 2027 and Drops Petrol Cars From the Programme Entirely"
-        },
-        {
-          "anh": [
-            "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/36/Leapmotor_C10_IAA_2023_1X7A0248.jpg/1280px-Leapmotor_C10_IAA_2023_1X7A0248.jpg",
-            "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/ba/Leapmotor_C10_IAA_2023_1X7A0247.jpg/1280px-Leapmotor_C10_IAA_2023_1X7A0247.jpg",
-            "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/af/Leapmotor_C10_EV_DSC_8756.jpg/1280px-Leapmotor_C10_EV_DSC_8756.jpg",
-            "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3f/Leapmotor_C10_EV_DSC_9325.jpg/1280px-Leapmotor_C10_EV_DSC_9325.jpg",
-            "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b3/Leapmotor_C10_Leonberg_2026_IMG_8600.jpg/1280px-Leapmotor_C10_Leonberg_2026_IMG_8600.jpg"
-          ],
-          "baiViet": [
-            "## A million cars with days to spare",
-            "Leapmotor has become the first Chinese electric vehicle start-up to sell more than one million cars in a single calendar year. Founder, chairman and chief executive Zhu Jiangming confirmed the milestone in an internal letter to staff on December 28, calling Leapmotor the fastest Chinese brand ever to reach one million annual sales and noting it is the third consecutive year the company has beaten its full-year target. Audited full-year figures are due on January 1, but the arithmetic already tells the story: after 884,489 deliveries in the first eleven months, including a then-record 111,823 in November, crossing one million by December 28 implies at least 115,511 handovers in the first four weeks of December, another monthly high.",
-            "The growth curve behind the headline is steep. Leapmotor sold just 1,139 cars in 2019, then 293,724 in 2024 and 596,555 in 2025, so 2026 represents an increase of roughly 68% on last year. Domestic sales grew more than 46% during 2026, and models priced above 100,000 yuan accounted for more than 70% of volume, suggesting the brand is moving upmarket even as it chases volume. For scale, however, one million cars is still only about a quarter of BYD's roughly 4.6 million global sales.",
-            "## Exports and the Stellantis connection",
-            "The fastest growth came from abroad. Overseas deliveries surged more than 240% in 2026 to beyond 220,000 units, and Leapmotor now operates more than 2,900 sales and service outlets worldwide, including over 1,200 outside China. That expansion runs through Leapmotor International, the joint venture majority-owned by Stellantis, which bought 20% of Leapmotor and 51% of its export business in 2023. Local assembly of the B10 crossover began at Stellantis's Zaragoza plant in Spain in October, helping the brand sidestep European Union tariffs on China-built electric cars.",
-            "The partnership is deepening beyond distribution. Stellantis and Leapmotor have announced moves to intertwine product development, aiming to combine the competitiveness of China's new energy vehicle ecosystem with European supply chains to speed up new models. For Stellantis, whose core business has been under pressure, Leapmotor is a clear bright spot; for Leapmotor, the tie-up provides factories, dealer reach and credibility in markets a young Chinese brand would struggle to enter alone.",
-            "## A 1.4 million target, and a profit warning sign",
-            "Zhu has set a 2027 delivery target of 1.4 million vehicles, 40% above this year's goal. That requires an average pace of about 116,700 cars a month — a run rate Leapmotor only matched for the first time this December — at a moment when China's domestic electric vehicle market is softening. The company also named Xu Jun as its first rotating chief executive, a governance change presented as part of the transition from fast-growing start-up to million-unit global manufacturer.",
-            "Volume is not the whole story. Third-quarter deliveries rose 78.3% to 310,052 and revenue climbed 63% to 31.7 billion yuan, yet net profit fell 73.3% to just 40 million yuan, and Leapmotor cut its full-year profit ambition from about 5 billion yuan to 3 billion yuan back in August. Hitting 1.4 million cars in 2027 would cement Leapmotor's place among China's global champions, but the numbers show the harder test is making those cars pay."
-          ],
-          "nguon": [
-            {
-              "link": "https://insideevs.com/news/820235/sales-leapmotor-one-million-china/",
-              "ten": "InsideEVs"
-            },
-            {
-              "link": "https://www.fleetpoint.org/fleet-industry-news/news-by-date/leapmotor-breaks-one-million-annual-deliveries-and-targets-1-4-million-in-2027/",
-              "ten": "FleetPoint"
-            },
-            {
-              "link": "https://motorquant.com/news/leapmotor-crosses-1-million-annual-ev-sales-targets-1-4-million-in-2027/",
-              "ten": "MotorQuant"
-            }
-          ],
-          "tieuDe": "Leapmotor Passes One Million Annual Sales, the First Chinese EV Start-Up to Do So, and Targets 1.4 Million in 2027"
-        },
-        {
-          "anh": [
-            "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7c/2026_Nissan_Sentra_front_view.jpg/1280px-2026_Nissan_Sentra_front_view.jpg",
-            "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/32/2026_Nissan_Kicks_-_01.jpg/1280px-2026_Nissan_Kicks_-_01.jpg",
-            "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/49/2026_Nissan_Sentra_rear_view.jpg/1280px-2026_Nissan_Sentra_rear_view.jpg",
-            "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/74/2026_Nissan_Kicks_-_02.jpg/1280px-2026_Nissan_Kicks_-_02.jpg",
-            "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/59/2026_Nissan_Sentra_interior.jpg/1280px-2026_Nissan_Sentra_interior.jpg"
-          ],
-          "baiViet": [
-            "## A software fault in two of Nissan's cheapest cars",
-            "Nissan is recalling 196,617 vehicles in the United States because a software error can make the rear-view camera intermittently show a blank or distorted image, the National Highway Traffic Safety Administration said on Tuesday, 29 December, in a recall reported by Reuters and Channel News Asia. The campaign covers certain 2026 Nissan Sentra sedans and certain 2026 Nissan Kicks crossovers — two of the most affordable models in the company's American line-up, and exactly the kind of cars whose buyers are least likely to have a second vehicle to fall back on while a repair is arranged.",
-            "The detail behind the headline number comes from the regulator's filing. AutoMotor News, summarising the NHTSA record, puts the split at 98,967 Kicks and 97,650 Sentra vehicles, all fitted with the LG DA2.0 audio display system and built at Nissan's Aguascalientes plants in Mexico. Nissan decided to conduct the recall on 15 December, the report reached NHTSA on 17 December, and dealers were to be notified the following day. The fault is described as a software logic error inside the audio display controller rather than a failure of the camera itself.",
-            "## Why a blank screen is a safety recall, not a glitch",
-            "A reversing camera is no longer a convenience feature in the United States; it is mandated safety equipment. The NHTSA record says the affected cars fail to comply with Federal Motor Vehicle Safety Standard No. 111 on rear visibility, and Nissan's own report says they may not meet its S5.5 requirements. That legal framing is why a fault that appears only intermittently still triggers a formal recall of nearly two hundred thousand cars: a driver who shifts into reverse expecting a picture of what is behind the car, and instead gets a blank or distorted screen, may not notice a child, a cyclist or a low obstacle in the blind zone the camera was required to cover.",
-            "The remedy is a software update, but not one owners can download at home. Reuters and Channel News Asia both report that dealers will update the AV Controller Assembly software, which controls the audio and video display, free of charge. AutoMotor News notes there is no do-not-drive or park-outside warning attached to the campaign, which is listed by NHTSA as 26V-833 and by Nissan as R26B9. Owner notification letters are expected to be mailed on 29 January 2027, so many drivers will learn about the recall from the news weeks before a letter reaches them, and can check their vehicle identification number on the regulator's website in the meantime.",
-            "## What it says about the modern entry-level car",
-            "There is an irony in the timing. The Sentra and Kicks are sold on value, yet both now depend on a central display for a legally required safety function, which means a line of faulty code in an entertainment controller can ground the safety case for the whole car. Nissan says no other Nissan or Infiniti vehicles are affected, and the supplier named in its report is LG Magna e-Powertrain México as a Tier 2 supplier. That narrow scope is good news for owners of other models, but it also shows how a single shared component can pull two unrelated nameplates into one very large campaign.",
-            "For buyers, the practical advice is simple: if you own a 2026 Sentra or Kicks, check the VIN rather than assuming your car is included or excluded, treat a blank reversing screen as a reason to stop and look rather than to keep reversing, and book the free dealer update once notified. For Nissan, the cost is a dealer visit for up to 196,617 cars. For the industry, the recall is one more reminder that as cameras and screens replace mirrors and switches, software quality has become a safety discipline — and regulators will treat it that way."
-          ],
-          "nguon": [
-            {
-              "link": "https://www.reuters.com/legal/litigation/nissan-recall-over-196000-us-vehicles-over-rear-view-camera-glitch-2026-12-29/",
-              "ten": "Reuters"
-            },
-            {
-              "link": "https://www.channelnewsasia.com/business/nissan-recall-more-196000-us-vehicles-over-rearview-camera-glitch-nhtsa-says-6741001",
-              "ten": "Channel News Asia"
-            },
-            {
-              "link": "https://automotor.news/news/nissan-kicks-sentra-rearview-camera-recall-26v833/",
-              "ten": "AutoMotor News"
-            }
-          ],
-          "tieuDe": "Nissan Recalls 196,617 New Sentra and Kicks Cars in the US Because the Rear-View Camera Can Go Blank"
         }
       ]
     },
@@ -134,6 +132,40 @@ window.TIN_TUC = {
       "id": "cong-nghe-mau-moi",
       "ten": "🔋 Technology & New Models",
       "tin": [
+        {
+          "anh": [
+            "https://commons.wikimedia.org/wiki/Special:FilePath/XPeng%20G9%20%282025%29%20IAA%202025%20DSC%201805.jpg?width=1200",
+            "https://commons.wikimedia.org/wiki/Special:FilePath/XPeng%20G9%20IAA%202023%201X7A0606.jpg?width=1200",
+            "https://commons.wikimedia.org/wiki/Special:FilePath/2022%20XPeng%20G9%20%28front%29.jpg?width=1200",
+            "https://commons.wikimedia.org/wiki/Special:FilePath/2022%20XPeng%20G9%20%28rear%29.jpg?width=1200",
+            "https://commons.wikimedia.org/wiki/Special:FilePath/XPeng%20G9L%2C%20Auto%202026%2C%20Zurich%20%2820261105-P1109965%29.jpg?width=1200"
+          ],
+          "baiViet": [
+            "## Qiqihar to Mohe without stopping",
+            "XPeng says its GX, a full-size six-seat SUV with a range extender, drove 1,010.7 km from Qiqihar in Heilongjiang province to Mohe, China's northernmost city, crossing the Greater Khingan mountains without refuelling or recharging. Outside temperatures stayed between −20°C and −35°C, two people were on board, the cabin was held at 24°C, and the car ran on 22-inch wheels with Michelin winter tyres.",
+            "About 60% of the route was snow-covered national road, 25% expressway and 15% icy or broken road, according to the company. The result equals 63.8% of the GX's 1,585 km combined range rating on China's CLTC cycle — a test known for generous figures — which makes the winter number a more realistic guide to cold-weather capability than the laboratory rating.",
+            "## Battery, generator and heat pump",
+            "The GX pairs a 63.3 kWh LFP battery with a 1.5-litre petrol engine that only generates electricity and a 60-litre fuel tank; its two motors deliver 370 kW and 695 Nm. XPeng credits its X-HP 3.5 thermal management system, which it says cuts air-conditioning energy use by 20% and adds 15% of winter range, with a heat pump that can warm the cabin in 12 minutes even when the gap between inside and outside approaches 60 degrees.",
+            "The figures are the manufacturer's own: XPeng has not published an average speed or fuel consumption for the run, so the test should be read as a demonstration rather than an independent measurement. In China the GX is priced from 279,800 to 359,800 yuan, roughly $41,800 to $53,800.",
+            "## Why it matters beyond China",
+            "The same battery, tank and generator hardware is shared with the range-extender version of the G9L that Europe may receive, so the Mohe run is also a cold-climate data point for export markets. For drivers in cold regions, the lesson is that a large battery plus a generator can hold four-figure range in deep frost — provided heating, not just propulsion, is engineered for it."
+          ],
+          "nguon": [
+            {
+              "link": "https://carnewschina.com/2026/12/29/range-rover-resembling-xpeng-gx-erev-crossover-reaches-1010-km-of-range-at-35c/",
+              "ten": "CarNewsChina"
+            },
+            {
+              "link": "https://www.autonext.co/news/xpeng-gx-range-extender-winter-test-mohe",
+              "ten": "AutoNext"
+            },
+            {
+              "link": "https://chinadrivev.com/news/xpeng-gx-winter-range-test-2026-12-30",
+              "ten": "China Drive"
+            }
+          ],
+          "tieuDe": "XPeng's Range-Extended GX Drives 1,010 km at Down to −35°C on One Tank and One Charge"
+        },
         {
           "anh": [
             "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/71/VW_e-up%21_Style_%E2%80%93_h_08052021.jpg/1280px-VW_e-up%21_Style_%E2%80%93_h_08052021.jpg",
@@ -168,41 +200,6 @@ window.TIN_TUC = {
             }
           ],
           "tieuDe": "Volkswagen Names Its €20,000 Entry EV the ID. Up, With Rivian Software Under the Skin"
-        },
-        {
-          "anh": [
-            "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/02/BMW_iX5_60_xDrive_Auto_Zuerich_2026_IMG_9154.jpg/1280px-BMW_iX5_60_xDrive_Auto_Zuerich_2026_IMG_9154.jpg",
-            "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6c/BMW_iX5_60_xDrive_Auto_Zuerich_2026_IMG_9155.jpg/1280px-BMW_iX5_60_xDrive_Auto_Zuerich_2026_IMG_9155.jpg",
-            "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f7/BMW_iX5_60_xDrive_Auto_Zuerich_2026_IMG_9253.jpg/1280px-BMW_iX5_60_xDrive_Auto_Zuerich_2026_IMG_9253.jpg",
-            "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a9/BMW_iX5_60_xDrive_Auto_Zuerich_2026_IMG_8525.jpg/1280px-BMW_iX5_60_xDrive_Auto_Zuerich_2026_IMG_8525.jpg",
-            "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/09/BMW_iX5_60_xDrive_%28G65%29_%E2%80%93_f_20082026.jpg/1280px-BMW_iX5_60_xDrive_%28G65%29_%E2%80%93_f_20082026.jpg"
-          ],
-          "baiViet": [
-            "## A second range increase before the first delivery",
-            "BMW has raised the maximum estimated range of its 2027 iX5 60 xDrive for a second time, to 456 miles on a full charge, InsideEVs reported on 28 December after the figure appeared on the company's American website. The car itself has not changed: same equipment, same dual-motor powertrain, same very large battery. What changed is the number BMW is willing to put beside it ahead of first deliveries in the first quarter of 2027. MotorQuant, reporting the same update, noted that the new figure puts the electric X5 some 119 miles ahead of the entry-level Lucid Gravity Touring, its most direct American rival.",
-            "That comparison is the heart of BMW's pitch. The iX5 60 xDrive is currently the only version American buyers can order, with a base price of $79,800 before destination charges, and InsideEVs put its starting price including destination at $81,250 — $500 less than the Lucid Gravity Touring at $81,750, while offering those 119 extra miles and 570 horsepower from its two motors. Autoblog's specification summary lists a 144 kWh battery for the American car and describes the iX5 as bringing an all-electric powertrain to one of BMW's most successful nameplates. On paper, at least, the German newcomer beats the Californian specialist at the game Lucid built its reputation on: range per dollar.",
-            "## Read the small print on wheels and tyres",
-            "The headline number comes with conditions that buyers should understand before ordering. BMW quotes a range span of 418 to 456 miles depending on configuration, and the 456-mile figure belongs to the car on 21-inch wheels with summer tyres, a no-cost option. On the standard all-season tyres the estimate falls to 447 miles, while the optional 22-inch wheels cut it to 426 miles on summer tyres and 418 miles on all-seasons. In other words, the version most owners will actually drive through an American winter is a 447-mile car at best, and a heavily optioned one on big wheels gives back 38 miles — roughly the range of a small city electric car — for appearance.",
-            "There is also a labelling question. BMW's American site describes the figures as preliminary estimates based on its own testing to EPA procedures, rather than final certified ratings, even though the same 456-mile number has appeared in EPA database reporting for the summer-tyre configuration. That distinction matters because range estimates have a habit of moving again once official testing, production specification and final tyre choices are locked in. A second upward revision before launch is encouraging, but the number that counts is the one on the window sticker of the car a buyer actually collects.",
-            "## Why 456 miles still matters",
-            "Even with those caveats, the iX5's range claim resets expectations in the luxury electric SUV class. A large, heavy, all-wheel-drive family vehicle that can credibly travel more than 400 miles between charges removes the most common objection to electric ownership for buyers who tow, drive long rural distances or simply refuse to plan journeys around chargers. It also pressures rivals: Lucid's Gravity Touring, at 337 miles, now looks short-legged by comparison, and every premium maker with a big electric SUV in development must either match BMW's battery size or explain why efficiency and charging speed matter more than outright range.",
-            "The trade-off is weight, cost and charging time. A 144 kWh battery is enormous, and filling it from empty will take far longer and cost far more than filling a smaller pack, however fast the car's 800-volt charging system can accept power. BMW is betting that luxury buyers would rather carry that battery every day than stop more often on the days they travel far. Deliveries begin in the first quarter of 2027, and only then will independent testing show how close the 456-mile claim comes to real roads, real weather and real tyres. Until then, the honest summary is this: the iX5 is a 418-to-456-mile electric SUV, and which of those numbers you get is a choice you make on the options list."
-          ],
-          "nguon": [
-            {
-              "link": "https://insideevs.com/news/820137/2027-bmw-ix5-range-increase-before-us-deliveries",
-              "ten": "InsideEVs"
-            },
-            {
-              "link": "https://www.motorquant.com/news/2027-bmw-ix5-range-rises-456-miles-ahead-us-deliveries/",
-              "ten": "MotorQuant"
-            },
-            {
-              "link": "https://www.autoblog.com/cars/bmw/ix5/2027",
-              "ten": "Autoblog"
-            }
-          ],
-          "tieuDe": "The 2027 BMW iX5 Now Claims 456 Miles of Range, but Only on the Right Wheels and Tyres"
         }
       ]
     }
