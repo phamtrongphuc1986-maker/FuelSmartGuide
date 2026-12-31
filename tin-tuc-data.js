@@ -17,12 +17,80 @@
 // turns those lines into H2 subheadings. Articles missing anh still
 // render (placeholder cover), but new articles must not omit it.
 window.TIN_TUC = {
-  "capNhat": "Thursday, December 31, 2026 — afternoon edition",
+  "capNhat": "Friday, January 1, 2027 — morning edition",
   "nhom": [
     {
       "id": "thi-truong-chinh-sach",
       "ten": "📊 Vehicle Market & Policy",
       "tin": [
+        {
+          "anh": [
+            "https://commons.wikimedia.org/wiki/Special:FilePath/Toyota%20RAV4%20Hybrid%2C%20GIMS%202019%2C%20Le%20Grand-Saconnex%20%28GIMS0518%29.jpg?width=1200",
+            "https://commons.wikimedia.org/wiki/Special:FilePath/Honda%20CR-V%2C%20Auto%202024%2C%20Zurich%20%28PANA0740%29.jpg?width=1200",
+            "https://commons.wikimedia.org/wiki/Special:FilePath/Toyota%20RAV4%20Plug-in%20Hybrid%20GR%20Sport%20IMG%209891.jpg?width=1200",
+            "https://commons.wikimedia.org/wiki/Special:FilePath/Honda%20CR-V%20%286th%20generation%29%20hybrid%201X7A0866.jpg?width=1200",
+            "https://commons.wikimedia.org/wiki/Special:FilePath/2021%20Toyota%20RAV4%20PHV.jpg?width=1200"
+          ],
+          "baiViet": [
+            "## From 25% to 35%, signed on December 31",
+            "US President Donald Trump signed a proclamation on Thursday, December 31 raising tariffs on Canadian passenger vehicles to 35% ad valorem from 25%, with Canadian core automobile parts also facing a 35% tariff, the White House said. The move reignites a simmering trade war with Canada but stops short of the doubling Trump had previously threatened. For vehicles and parts that qualify for preferential treatment under the US-Mexico-Canada Agreement, the tariff applies only to the value of the non-US content in the vehicle or part.",
+            "The White House fact sheet framed the increase as a response to actions by Canada that undermine the national security of the American automotive industry, pointing at Canada's retaliatory tariffs on American vehicles. The higher rate takes effect within one week of details being published by the Commerce Department in the Federal Register, so nothing changed at the border at midnight — but the clock is now in Washington's hands, and the order carries no end date.",
+            "## Who is exposed",
+            "The most exposed automakers are Toyota and Honda, both of which export popular SUVs to the United States from factories in Canada — the RAV4 and CR-V class of vehicle that anchors North American family-car sales. Industry officials had warned ahead of the announcement that the increase may pressure the North American auto industry, potentially trigger job losses and erode the competitiveness of one of the world's most integrated supply chains, where parts can cross the border several times before a car is finished.",
+            "Former senior White House official Kelly Ann Shaw said the 35% rate, while less than the threatened 50%, will still be meaningful for a Canadian automotive and parts industry already under stress. Flavio Volpe, president of Canada's Automotive Parts Manufacturers' Association, had called higher tariffs mutually assured destruction for the auto sectors on both sides of the border. The announcement also landed hours after China extended duty-free treatment for Canadian seafood and certain agricultural products as Ottawa and Beijing deepen relations — a juxtaposition trade lawyers say makes a US-Canada settlement harder, not easier.",
+            "## What buyers should watch",
+            "For car buyers, the tariff is a cost looking for a home: on a US$40,000 vehicle that is half American content, the duty rises from about US$5,000 to US$7,000, and parts such as engines, transmissions, axles and lithium-ion batteries now face the same 35% on their non-US share. Whether automakers absorb that, shift production, or pass it into sticker prices during 2027 will decide how much of this New Year's Eve proclamation ends up in showroom prices."
+          ],
+          "nguon": [
+            {
+              "link": "https://www.reuters.com/world/us-raises-tariff-canadian-passenger-vehicles-35-25-2026-12-31/",
+              "ten": "Reuters"
+            },
+            {
+              "link": "https://www.whitehouse.gov/fact-sheets/2026/12/fact-sheet-president-donald-j-trump-takes-action-to-bolster-the-american-automobile-sector-by-increasing-tariffs-on-canadian-passenger-vehicles-and-core-automobile-parts/",
+              "ten": "The White House (fact sheet)"
+            },
+            {
+              "link": "https://wtbx.com/2026/12/31/us-raises-tariff-on-canadian-passenger-vehicles-to-35-from-25/",
+              "ten": "Reuters (via WTBX)"
+            }
+          ],
+          "tieuDe": "US Raises Tariff on Canadian Passenger Vehicles to 35%, Parts Included, in New Year's Eve Proclamation"
+        },
+        {
+          "anh": [
+            "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d4/BYD_Sealion_07_EV_DSC_8259.jpg/1280px-BYD_Sealion_07_EV_DSC_8259.jpg",
+            "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/35/BYD_Sealion_07_EV_DSC_8263.jpg/1280px-BYD_Sealion_07_EV_DSC_8263.jpg",
+            "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/08/BYD_Sealion_07_EV_DSC_8264.jpg/1280px-BYD_Sealion_07_EV_DSC_8264.jpg",
+            "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/51/BYD_Sealion_07_EV_DSC_8760.jpg/1280px-BYD_Sealion_07_EV_DSC_8760.jpg",
+            "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/be/BYD_Sealion_7_Classic-Gala_2025_DSC_0775.jpg/1280px-BYD_Sealion_7_Classic-Gala_2025_DSC_0775.jpg"
+          ],
+          "baiViet": [
+            "## One lakh rupees more for the base car",
+            "BYD India raised the base price of the Sealion 7 electric SUV by Rs 1 lakh from January 1, 2027, ending the introductory pricing of the entry-level Dynamic trim. The Dynamic now costs Rs 42.90 lakh ex-showroom, up from Rs 41.90 lakh, while the Premium at Rs 49.90 lakh and Performance at Rs 55.90 lakh are unchanged. The revision was first announced on December 1 and reiterated on December 31, and BYD said no other model or variant in its Indian electric passenger-vehicle portfolio is affected.",
+            "The Dynamic was launched in August 2026 as the new entry point to the Sealion 7 range, undercutting the previous base Premium by Rs 8 lakh; BYD extended the introductory price through December 31, and the January increase narrows the gap between Dynamic and Premium to Rs 7 lakh. Deliveries of the Dynamic on or after January 1 face the higher ex-showroom price.",
+            "## What the entry car offers",
+            "The Dynamic uses a 71.8 kWh Blade battery and a single rear electric motor producing 231 hp and 380 Nm, with a claimed range of 520 km on the NEDC cycle. The Premium and Performance step up to an 82.56 kWh battery. In India the Sealion 7 competes in the premium electric SUV bracket against rivals such as the Tesla Model Y, whose base version is priced around Rs 50.89 lakh ex-showroom with a 64 kWh battery and 500 km WLTP range — so even after the hike, BYD's entry car undercuts it by roughly Rs 8 lakh.",
+            "The Sealion 7 has been one of BYD's stronger sellers in India, passing a 5,000-unit delivery milestone almost two years after its February 2025 launch, according to Indian motoring press. That context matters: this is a price correction on a single trim after an introductory push, not a range-wide increase, and it follows an earlier signal of a hike of up to 5% for the Dynamic.",
+            "## The wider signal",
+            "For EV buyers watching 2027 pricing, the lesson is that introductory prices in fast-growing markets like India are temporary by design, and the real price of a model is the one that survives January 1. BYD holding the rest of its Indian range steady suggests confidence in demand at current levels — but it also shows Chinese makers testing how much pricing power their premium electric SUVs now command outside China."
+          ],
+          "nguon": [
+            {
+              "link": "https://www.autocarindia.com/car-news/byd-sealion-7-base-price-rises-by-rs-1-lakh-from-january-1-441731",
+              "ten": "Autocar India"
+            },
+            {
+              "link": "https://auto.economictimes.indiatimes.com/news/passenger-vehicle/byd-india-hikes-sealion-7-dynamic-price-by-1-lakh-from-january-1/137190196",
+              "ten": "ETAuto (Economic Times)"
+            },
+            {
+              "link": "https://www.wiondrive.com/news/byds-tesla-model-y-rival-to-become-costlier-by-%e2%82%b91-lakh-from-january-1-2027-37871/",
+              "ten": "WION Drive"
+            }
+          ],
+          "tieuDe": "BYD Sealion 7 Entry Price Rises in India From January 1 as Introductory Offer Ends"
+        },
         {
           "anh": [
             "https://commons.wikimedia.org/wiki/Special:FilePath/Geely%20EX5%20EM-i%201.5%20Max%20PHEV%202026.jpg?width=1200",
@@ -56,74 +124,6 @@ window.TIN_TUC = {
             }
           ],
           "tieuDe": "China's 2027 Subsidies Pay Only for New-Energy Cars — and Now Even Without a Trade-In"
-        },
-        {
-          "anh": [
-            "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/88/Oil_Tanker_in_North_Sea_3928.jpg/1280px-Oil_Tanker_in_North_Sea_3928.jpg",
-            "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/55/Oil_tanker_off_of_the_Yemen_coast_%28oil-tanker-yemen-coast%29.jpg/1280px-Oil_tanker_off_of_the_Yemen_coast_%28oil-tanker-yemen-coast%29.jpg",
-            "https://upload.wikimedia.org/wikipedia/commons/1/1d/Mina-Al-Ahmadi_oil_refinery_night.jpg",
-            "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2b/Gas_Prices_on_Easter_Sunday_%282026%29.jpg/1280px-Gas_Prices_on_Easter_Sunday_%282026%29.jpg",
-            "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b9/Fuel_pumps_at_a_Pilot_Flying_J_gas_station_in_Cleveland%2C_Tennessee.jpg/1280px-Fuel_pumps_at_a_Pilot_Flying_J_gas_station_in_Cleveland%2C_Tennessee.jpg"
-          ],
-          "baiViet": [
-            "## A year that rewrote the motive",
-            "The defining energy story of 2026 may be that countries pursued clean energy not simply to cut emissions but to strengthen national resilience, reduce import dependence and limit exposure to geopolitical shocks, according to a year-end Reuters column. The Iran conflict, begun with US-Israeli strikes in February and the disruption around the Strait of Hormuz, changed the calculation the way Russia's invasion of Ukraine first pushed energy security to the top of European agendas in 2022.",
-            "Before 2026, governments promoted wind, solar, electric vehicles and low-carbon technologies primarily as tools for reducing greenhouse-gas emissions. This year, security moved to the front: investment in renewables, power grids, batteries and electrification kept climbing even as climate politics stalled, because every domestic electron is also one less barrel exposed to a mined strait or a sanctioned supplier.",
-            "## Electricity demand is the other driver",
-            "Demand reinforced the shift. Electricity use has accelerated across many major economies as data centres, electrified transport and industrial activity increase consumption, with China, Germany and the US recording remarkably similar growth of roughly 3% in 2026, according to Ember data cited by Reuters. Battery-electric vehicles now account for more than one-quarter of passenger-vehicle registrations across two dozen countries, spreading well beyond Norway and a handful of wealthy European markets.",
-            "Oil, meanwhile, ends the year far higher — Brent up roughly 43% in 2026, its biggest annual rise in five years — even as EV adoption accelerates and China's crude imports rebound. That combination is the security era in one line: electrification no longer needs cheap oil to justify itself, and expensive oil no longer stops it.",
-            "## What it means for car buyers",
-            "For drivers, the practical consequence is that EV incentives, charging investment and grid upgrades are increasingly defended as security policy, which tends to survive election cycles better than climate policy. The risk is the mirror image: supply chains for batteries and rare earths are concentrated, so the contest of 2027 will be as much about where magnets and cells are made as about how many cars are sold."
-          ],
-          "nguon": [
-            {
-              "link": "https://www.reuters.com/commentary/reuters-open-interest/year-security-trumped-climate-energy-transition-2026-12-31/",
-              "ten": "Reuters Open Interest"
-            },
-            {
-              "link": "https://www.reuters.com/commentary/reuters-open-interest/six-charts-key-global-energy-trends-2026-2026-11-24/",
-              "ten": "Reuters (six charts on 2026 energy trends)"
-            },
-            {
-              "link": "https://www.reuters.com/world/china/wars-hacks-ai-race-top-investors-2027-geopolitical-risk-watchlist-2026-12-31/",
-              "ten": "Reuters (investors' 2027 risk watchlist)"
-            }
-          ],
-          "tieuDe": "In 2026 Security Trumped Climate: Energy Independence, Not Emissions, Drove the EV and Renewables Push"
-        },
-        {
-          "anh": [
-            "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5c/Tesla_Model_Y_%282025%29_MYLE_Festival_2025_DSC_9565.jpg/1280px-Tesla_Model_Y_%282025%29_MYLE_Festival_2025_DSC_9565.jpg",
-            "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/97/Tesla_Model_3%2C_EMS_2024%2C_Essen_%28P1032260%29.jpg/1280px-Tesla_Model_3%2C_EMS_2024%2C_Essen_%28P1032260%29.jpg",
-            "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5c/Tesla_Model_Y_1X7A6211.jpg/1280px-Tesla_Model_Y_1X7A6211.jpg",
-            "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c6/Tesla_Model_3_charging%2C_Windsor%2C_Ontario%2C_2025-05-31.jpg/1280px-Tesla_Model_3_charging%2C_Windsor%2C_Ontario%2C_2025-05-31.jpg",
-            "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e2/Tesla_Model_Y_2025_at_Santana_Row_dllu_02.jpg/1280px-Tesla_Model_Y_2025_at_Santana_Row_dllu_02.jpg"
-          ],
-          "baiViet": [
-            "## First annual rise in three years expected",
-            "Tesla's car business, which the company played down through 2026 in favour of self-driving vehicles and humanoid robots, is expected to report its first annual rise in deliveries in three years, helped by a recovery in Europe. Wall Street analysts tracked by Visible Alpha expect about 479,000 deliveries in the fourth quarter, up 14.6% from a year earlier, which would lift 2026 to about 1.8 million vehicles, a 9.8% increase.",
-            "The arithmetic shows both the recovery and its limits. Tesla needs only about 311,000 deliveries in the quarter to beat its 2025 tally, but matching the 2023 record of 1.81 million would take about 484,000 — slightly above the consensus. The official figures are due on Saturday, January 2, and most other automakers report year-end sales on January 5, so the numbers remain estimates until Tesla publishes them.",
-            "## Europe returns, China and the US lag",
-            "Europe has been the bright spot: buyers who shunned Tesla there a year ago are returning, registrations are running well ahead of 2025 and accelerated in the fourth quarter, helped by higher fuel prices and a weak comparison base. Analysts caution that part of the rebound simply reflects how low the base was after dissatisfaction with Elon Musk's political stance pushed European buyers to other brands.",
-            "China tells the opposite story, with Tesla's domestic sales falling for most of the year and the Shanghai plant now shipping more cars abroad than it sells at home. In the United States, the first full year without the $7,500 federal tax credit has put Tesla on course for lower sales, according to Cox Automotive, though the fourth quarter is expected to edge up as comparisons ease.",
-            "## Software is the real bet",
-            "Investors remain more focused on whether Tesla can perfect the self-driving technology behind its robotaxi service and Full Self-Driving software — which EU member states backed this month and which began rolling out to some cars in China on December 4 — and then scale Cybercab production. The first Cybercab, a two-seater with no steering wheel or pedals, was delivered to an external customer last week. For buyers, the delivery rebound says the cars still sell; the valuation, however, now rides on software."
-          ],
-          "nguon": [
-            {
-              "link": "https://www.reuters.com/business/autos-transportation/musks-tesla-set-end-delivery-slump-europe-gains-offset-china-us-declines-2026-12-30/",
-              "ten": "Reuters"
-            },
-            {
-              "link": "https://invezz.com/news/2026/12/30/why-tesla-shares-are-up-on-wednesday/",
-              "ten": "Invezz"
-            },
-            {
-              "link": "https://www.globalbankingandfinance.com/musks-tesla-set-end-delivery-slump-europe-gains-offset-china/",
-              "ten": "Global Banking & Finance Review (dẫn Reuters)"
-            }
-          ],
-          "tieuDe": "Tesla Is Set to End Its Delivery Slump as Europe's Recovery Offsets Declines in China and the US"
         }
       ]
     },
@@ -131,6 +131,40 @@ window.TIN_TUC = {
       "id": "cong-nghe-mau-moi",
       "ten": "🔋 Technology & New Models",
       "tin": [
+        {
+          "anh": [
+            "https://commons.wikimedia.org/wiki/Special:FilePath/Denza%20Store%20at%20Suyue%20Square-20250104.jpg?width=1200",
+            "https://commons.wikimedia.org/wiki/Special:FilePath/Moscow%2C%20Denza%20N9%2C%20Sept%202025%2003.jpg?width=1200",
+            "https://commons.wikimedia.org/wiki/Special:FilePath/Moscow%2C%20Denza%20N9%2C%20Sept%202025%2002.jpg?width=1200",
+            "https://commons.wikimedia.org/wiki/Special:FilePath/Moscow%2C%20Denza%20Z9%20GT%2C%20Sept%202025%2003.jpg?width=1200",
+            "https://commons.wikimedia.org/wiki/Special:FilePath/Denza%20D9%20IAA%202023%201X7A0031.jpg?width=1200"
+          ],
+          "baiViet": [
+            "## A production milestone, then the flagship arrives",
+            "BYD's premium brand Denza announced on December 26 that its second-generation N8 electric SUV reached 10,000 production units just 44 days after launching in China on November 12, 2026. Customer handovers began on November 15 with the long-range flagship, the three-motor versions start delivering in early January 2027, and plug-in hybrid variants follow around the end of February. Prices run from 269,900 to 329,900 yuan, roughly US$40,400 to US$49,400.",
+            "The N8 is a five-seat, full-size SUV, 5.15 metres long, offered in four battery-electric versions and two plug-in hybrids. Rear-wheel-drive models use a single motor of 320 kW (429 hp) or 370 kW (496 hp); the tri-motor e3 flagship combines a 270 kW front motor with two 310 kW rear motors for 890 kW — 1,193 hp — and a claimed 0–100 km/h time of 2.98 seconds, in a family SUV priced below many Western compact premium cars.",
+            "## Range and charging claims, with caveats",
+            "Second-generation Blade batteries of about 105.8 and 130.15 kWh deliver claimed CLTC ranges of 800, 840, 970 and up to 1,003 km, the longest figure Denza calls the most of any mass-produced electric SUV. Those are Chinese-cycle numbers: a WLTP rating would be far lower, and the plug-in hybrid's 435 km electric-only and 1,567 km combined claims are CLTC figures too. The charging claim is equally conditional — 10% to 70% in about five minutes and 10% to 97% in nine minutes requires BYD's megawatt-class Flash Charging stations, a network that reached 3,000 expressway stations in China on December 26 but does not exist in that form elsewhere.",
+            "That combination is the real story: the car, the battery and the charger are being sold as one system, and the production pace — 10,000 units in 44 days — shows the system can be built at volume, not just demonstrated. Denza plans to sell its cars in 30 markets outside China, but has not confirmed the N8 for any of them, so for now the benchmark stays a China-only one.",
+            "## Why it matters",
+            "For the global EV market entering 2027, the N8 resets expectations on two axes at once: four-figure claimed range and single-digit-minute charging at a US$40,000 starting price. Rivals do not need to match the CLTC headline to compete, but they do need an answer on charging speed and battery cost — because that, more than horsepower, is what 10,000 buyers in 44 days were paying for."
+          ],
+          "nguon": [
+            {
+              "link": "https://electrek.co/2026/11/12/byds-new-luxury-suv-brings-big-screens-big-range-starts-at-40000/",
+              "ten": "Electrek"
+            },
+            {
+              "link": "https://tech-ish.com/2026/12/31/byd-denza-n8-1193-horsepower-suv/",
+              "ten": "Tech-ish"
+            },
+            {
+              "link": "https://nihaocar.com/news/byd-denza-n8-10000-units-built-44-days",
+              "ten": "NihaoCar"
+            }
+          ],
+          "tieuDe": "Denza N8 Hits 10,000 Built in 44 Days: 1,003 km Claimed Range, Nine-Minute Flash Charging, Tri-Motor Deliveries Start in January"
+        },
         {
           "anh": [
             "https://www.carscoops.com/wp-content/uploads/2018/11/c1971e7c-vw-e-up-pricing-1-1024x790.jpg",
@@ -164,40 +198,6 @@ window.TIN_TUC = {
             }
           ],
           "tieuDe": "Volkswagen's €20,000 Entry EV Gets Its Name: ID. Up, With Rivian Software, Arriving in 2027"
-        },
-        {
-          "anh": [
-            "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8a/Denza_Z_001.jpg/1280px-Denza_Z_001.jpg",
-            "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e7/Denza_Z_002.jpg/1280px-Denza_Z_002.jpg",
-            "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/45/Denza_Z_003.jpg/1280px-Denza_Z_003.jpg",
-            "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/52/Denza_Z_004.jpg/1280px-Denza_Z_004.jpg",
-            "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/40/Denza_Z_concept_front_view.png/1280px-Denza_Z_concept_front_view.png"
-          ],
-          "baiViet": [
-            "## A Nürburgring record, then a price cut",
-            "Denza, BYD's premium brand, officially launched the Z electric supercar in China on December 29, in Coupe, Spider and Racing versions priced from 539,900 yuan, about $80,580. That is 140,100 yuan below the Coupe's July pre-sale price, while the Spider at 609,900 yuan and the Racing at 1,009,900 yuan are each 170,100 yuan below their pre-sale figures — a striking cut for a car that had drawn more than 1,000 pre-orders within a day of pre-sales opening.",
-            "The launch follows the Nürburgring's confirmation on December 17 that the Z Racing lapped the Nordschleife in 6 minutes 50.964 seconds on September 23, a record for production electric cars, beating the Porsche Taycan Turbo GT by about 4.6 seconds. The Racing edition is limited to 65 units a year in China, so the record holder is also the scarcest version.",
-            "## Three motors, 1,180 kW",
-            "All versions share a tri-motor all-wheel-drive system — one 500 kW front motor and two 340 kW rear motors — for a combined 1,180 kW, about 1,582 horsepower, and 1,240 Nm of torque, with BYD's e3 control system and DiSus-M magnetorheological damping. The battery is a 76 kWh second-generation LFP Blade pack; range is rated at 540 km for the Coupe on China's generous CLTC cycle, or about 409 km on the stricter WLTP cycle, figures that should not be mixed.",
-            "Performance claims need the same care: Denza quotes 0–100 km/h in 2.25 seconds for the Coupe, while the Racing's 1.96-second figure and 350 km/h top speed apply with an optional track package and semi-slick tyres, against 2.25 seconds and 300 km/h on standard tyres, according to specification sheets compiled by outlets covering the launch.",
-            "## Why it matters",
-            "The Z gives Denza a halo car at a moment when its D9 MPV, once the brand's main seller, saw sales fall 32.57% in the first eleven months of 2026 even as overall Denza sales rose 8.01%. UK prices announced in July start at £142,900, far above the Chinese price, underlining how differently the same car is positioned at home and abroad. For the wider market, a Chinese brand holding the Nürburgring production-EV record — and then cutting the launch price — shows how fast the top end of the EV world is being repriced."
-          ],
-          "nguon": [
-            {
-              "link": "https://carnewschina.com/2026/12/29/byds-denza-z-launches-in-china-from-80580-usd-racing-capped-at-65-units/",
-              "ten": "CarNewsChina"
-            },
-            {
-              "link": "https://paultan.org/2026/12/30/denza-z-launched-in-china-fastest-ev-on-nurburgring-1604-ps-up-to-409-km-wltp-range-rm335k-to-rm844k/",
-              "ten": "Paul Tan's Automotive News"
-            },
-            {
-              "link": "https://autonews.gasgoo.com/articles/news/denza-z-officially-launched-starting-at-539900-yuan-2138255730347970560",
-              "ten": "Gasgoo"
-            }
-          ],
-          "tieuDe": "BYD's Denza Z Electric Supercar Launches in China From 539,900 Yuan, Far Below Its Pre-Sale Price"
         }
       ]
     }
