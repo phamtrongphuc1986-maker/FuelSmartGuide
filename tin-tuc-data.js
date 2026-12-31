@@ -17,12 +17,80 @@
 // turns those lines into H2 subheadings. Articles missing anh still
 // render (placeholder cover), but new articles must not omit it.
 window.TIN_TUC = {
-  "capNhat": "Thursday, December 31, 2026 — morning edition",
+  "capNhat": "Thursday, December 31, 2026 — afternoon edition",
   "nhom": [
     {
       "id": "thi-truong-chinh-sach",
       "ten": "📊 Vehicle Market & Policy",
       "tin": [
+        {
+          "anh": [
+            "https://commons.wikimedia.org/wiki/Special:FilePath/Geely%20EX5%20EM-i%201.5%20Max%20PHEV%202026.jpg?width=1200",
+            "https://commons.wikimedia.org/wiki/Special:FilePath/2024%20Geely%20EX5%202.jpg?width=1200",
+            "https://commons.wikimedia.org/wiki/Special:FilePath/Geely%20Galaxy%20E5%20001.jpg?width=1200",
+            "https://commons.wikimedia.org/wiki/Special:FilePath/Geely%20Galaxy%20E5%20003%20%28cropped%29.jpg?width=1200",
+            "https://commons.wikimedia.org/wiki/Special:FilePath/2025%20Geely%20EX5%20Inspire%20rear.jpg?width=1200"
+          ],
+          "baiViet": [
+            "## Petrol cars lose their subsidy",
+            "China will extend its consumer trade-in programme into 2027 but remove conventional household appliances, smartphones and petrol-fuelled cars from the eligible list, the National Development and Reform Commission and the Ministry of Finance announced on December 29. For cars, that leaves only new-energy passenger vehicles and, for the first time in the central programme, new-energy pickups. In 2026 a buyer who scrapped an old car for a petrol model of 2.0 litres or less could still claim up to 15,000 yuan; that payment disappears in 2027.",
+            "The rates themselves reward scrapping most: 12% of the new car's price, capped at 20,000 yuan, for scrapping a car or pickup registered in the buyer's name; 8%, capped at 15,000 yuan, for trading one in; and — the genuinely new element — 6%, capped at 13,000 yuan, for buying a new-energy car with no old vehicle to give up at all. That revives direct purchase support for the first time since China's national new-energy purchase subsidy ended on December 31, 2022.",
+            "## A smaller, narrower stimulus",
+            "The money is shrinking even as the targeting sharpens. Beijing has not disclosed the 2027 budget; Barclays analysts forecast funding falling to about 200 billion yuan, after a 17% cut to 250 billion yuan in 2026, with an initial 89 billion yuan allocated to local governments ahead of the Lunar New Year shopping season. The programme generated more than 2.6 trillion yuan in sales in 2025 and over 2.4 trillion yuan by December 22 this year, yet retail sales grew just 0.5% year on year in November and car sales fell 20.5%.",
+            "Shares of BYD and other Chinese EV makers rallied on the announcement, but analysts warn that excluding petrol cars could weigh on total auto sales, and makers with strong petrol line-ups — SAIC's MG5 and MG7 among them — lose support their electric models keep. Funding again comes from ultra-long special treasury bonds, with the central government covering 85% of the cost in eastern provinces, 90% in central ones and 95% in the west; unused central funds return after December 31, 2027.",
+            "## What it means for buyers",
+            "For a buyer in China in 2027 the arithmetic is simple: only electric and plug-in hybrid models qualify, the subsidy reaches its ceiling at roughly 166,700 yuan for scrappage, 187,500 yuan for trade-in and 216,700 yuan for a direct purchase, and local quotas can run out before the year does. For the global industry, Beijing is signalling that state money now exists to accelerate the shift to new-energy vehicles, not to sustain the petrol market alongside it."
+          ],
+          "nguon": [
+            {
+              "link": "https://www.reuters.com/business/autos-transportation/chinas-consumer-subsidy-boom-fades-leaving-demand-problem-unsolved-2026-12-31/",
+              "ten": "Reuters"
+            },
+            {
+              "link": "https://asia.nikkei.com/spotlight/electric-cars-in-china/byd-and-chinese-ev-stocks-rally-on-beijing-s-new-subsidies",
+              "ten": "Nikkei Asia"
+            },
+            {
+              "link": "https://www.zaobao.com.sg/en/news/china/china-revise-trade-scheme-next-year-offering-13000-rmb-new-energy-vehicle-purchases-without-trade",
+              "ten": "Lianhe Zaobao"
+            }
+          ],
+          "tieuDe": "China's 2027 Subsidies Pay Only for New-Energy Cars — and Now Even Without a Trade-In"
+        },
+        {
+          "anh": [
+            "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/88/Oil_Tanker_in_North_Sea_3928.jpg/1280px-Oil_Tanker_in_North_Sea_3928.jpg",
+            "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/55/Oil_tanker_off_of_the_Yemen_coast_%28oil-tanker-yemen-coast%29.jpg/1280px-Oil_tanker_off_of_the_Yemen_coast_%28oil-tanker-yemen-coast%29.jpg",
+            "https://upload.wikimedia.org/wikipedia/commons/1/1d/Mina-Al-Ahmadi_oil_refinery_night.jpg",
+            "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2b/Gas_Prices_on_Easter_Sunday_%282026%29.jpg/1280px-Gas_Prices_on_Easter_Sunday_%282026%29.jpg",
+            "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b9/Fuel_pumps_at_a_Pilot_Flying_J_gas_station_in_Cleveland%2C_Tennessee.jpg/1280px-Fuel_pumps_at_a_Pilot_Flying_J_gas_station_in_Cleveland%2C_Tennessee.jpg"
+          ],
+          "baiViet": [
+            "## A year that rewrote the motive",
+            "The defining energy story of 2026 may be that countries pursued clean energy not simply to cut emissions but to strengthen national resilience, reduce import dependence and limit exposure to geopolitical shocks, according to a year-end Reuters column. The Iran conflict, begun with US-Israeli strikes in February and the disruption around the Strait of Hormuz, changed the calculation the way Russia's invasion of Ukraine first pushed energy security to the top of European agendas in 2022.",
+            "Before 2026, governments promoted wind, solar, electric vehicles and low-carbon technologies primarily as tools for reducing greenhouse-gas emissions. This year, security moved to the front: investment in renewables, power grids, batteries and electrification kept climbing even as climate politics stalled, because every domestic electron is also one less barrel exposed to a mined strait or a sanctioned supplier.",
+            "## Electricity demand is the other driver",
+            "Demand reinforced the shift. Electricity use has accelerated across many major economies as data centres, electrified transport and industrial activity increase consumption, with China, Germany and the US recording remarkably similar growth of roughly 3% in 2026, according to Ember data cited by Reuters. Battery-electric vehicles now account for more than one-quarter of passenger-vehicle registrations across two dozen countries, spreading well beyond Norway and a handful of wealthy European markets.",
+            "Oil, meanwhile, ends the year far higher — Brent up roughly 43% in 2026, its biggest annual rise in five years — even as EV adoption accelerates and China's crude imports rebound. That combination is the security era in one line: electrification no longer needs cheap oil to justify itself, and expensive oil no longer stops it.",
+            "## What it means for car buyers",
+            "For drivers, the practical consequence is that EV incentives, charging investment and grid upgrades are increasingly defended as security policy, which tends to survive election cycles better than climate policy. The risk is the mirror image: supply chains for batteries and rare earths are concentrated, so the contest of 2027 will be as much about where magnets and cells are made as about how many cars are sold."
+          ],
+          "nguon": [
+            {
+              "link": "https://www.reuters.com/commentary/reuters-open-interest/year-security-trumped-climate-energy-transition-2026-12-31/",
+              "ten": "Reuters Open Interest"
+            },
+            {
+              "link": "https://www.reuters.com/commentary/reuters-open-interest/six-charts-key-global-energy-trends-2026-2026-11-24/",
+              "ten": "Reuters (six charts on 2026 energy trends)"
+            },
+            {
+              "link": "https://www.reuters.com/world/china/wars-hacks-ai-race-top-investors-2027-geopolitical-risk-watchlist-2026-12-31/",
+              "ten": "Reuters (investors' 2027 risk watchlist)"
+            }
+          ],
+          "tieuDe": "In 2026 Security Trumped Climate: Energy Independence, Not Emissions, Drove the EV and Renewables Push"
+        },
         {
           "anh": [
             "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5c/Tesla_Model_Y_%282025%29_MYLE_Festival_2025_DSC_9565.jpg/1280px-Tesla_Model_Y_%282025%29_MYLE_Festival_2025_DSC_9565.jpg",
@@ -56,74 +124,6 @@ window.TIN_TUC = {
             }
           ],
           "tieuDe": "Tesla Is Set to End Its Delivery Slump as Europe's Recovery Offsets Declines in China and the US"
-        },
-        {
-          "anh": [
-            "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b8/Mountain_Pass_Rare_Earth_Mine%2C_Mountain_Pass%2C_California_%2815469739669%29.jpg/1280px-Mountain_Pass_Rare_Earth_Mine%2C_Mountain_Pass%2C_California_%2815469739669%29.jpg",
-            "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/20/MountainPassCA.jpg/1280px-MountainPassCA.jpg",
-            "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4e/Mountain_Pass_Rare_Earth_Mine_%26_Processing_Facility.jpg/1280px-Mountain_Pass_Rare_Earth_Mine_%26_Processing_Facility.jpg",
-            "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/75/202612_Stacks_of_ferrite_magnet_and_neodymium-iron-boron.jpg/1280px-202612_Stacks_of_ferrite_magnet_and_neodymium-iron-boron.jpg",
-            "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/de/Neodymium_magnet_-_19-11-2010.JPG/1280px-Neodymium_magnet_-_19-11-2010.JPG"
-          ],
-          "baiViet": [
-            "## Financing, not geology, is the bottleneck",
-            "Rare-earths miner Aclara Resources said on Wednesday, December 30, that it will delay the start of operations at its projects in the United States and Chile to 2029, from late 2028, as it works to secure financing to begin construction. Chief executive Ramon Barua told Reuters the bottleneck right now is securing the financing so construction can start, even though the company reports significant interest from potential buyers and is negotiating long-term offtake agreements.",
-            "In a letter to shareholders released the same day, Aclara said it will prioritise financing for its rare-earths separation facility in Louisiana, primarily through the US Export-Import Bank, alongside signing those offtake deals. A non-binding EXIM letter of interest covers consideration of up to $750 million — an expression of interest, not committed funding — and three principal shareholders took part in a $50 million private placement in 2026.",
-            "## Chile and Brazil timelines",
-            "In Chile, Aclara now expects to complete a feasibility study for its Penco project in the first quarter of 2027, later than the previous fourth-quarter 2026 target; construction is expected to begin in late 2027 with operations in 2029, though the company says the timeline could accelerate if financing lands earlier. Its Carina project in Brazil still targets operations in 2029, with environmental licensing steps due through 2027.",
-            "The delay lands in a market under strain. Rare earths are the 17 elements essential for the permanent magnets in electric-vehicle motors and wind turbines, supply remains overwhelmingly concentrated in China, and export restrictions have driven prices far above historical levels: Aclara's letter cites European indications for dysprosium oxide rising from about $870/kg in early January to $4,400/kg by late December, and terbium oxide from $3,250/kg to $9,000/kg.",
-            "## What it means for carmakers",
-            "For EV makers trying to build magnet supply chains outside China, Aclara's slip is a reminder that mines are only half the chain: separation, metals and alloy capacity in places like Louisiana must be financed and permitted before a single magnet is made. Every year of delay keeps Western carmakers exposed to Chinese export policy — and to the price spikes that come with it."
-          ],
-          "nguon": [
-            {
-              "link": "https://www.reuters.com/legal/transactional/aclara-delays-us-chile-rare-earths-projects-2029-2026-12-30/",
-              "ten": "Reuters"
-            },
-            {
-              "link": "https://www.thenortherncurrent.com/stories/cs-b1cf895e-a5f4-84d6-a42b-87dae7b34be9",
-              "ten": "The Northern Current"
-            },
-            {
-              "link": "https://juniorminingstocks.org/news/letter-to-shareholders/",
-              "ten": "Aclara Resources shareholder letter (qua PR Newswire)"
-            }
-          ],
-          "tieuDe": "Aclara Delays Its US and Chile Rare-Earth Projects to 2029, a Bottleneck for EV Magnets Outside China"
-        },
-        {
-          "anh": [
-            "https://commons.wikimedia.org/wiki/Special:FilePath/Kia%20Soul%20%28SK3%29%20X-Line%20IMG%208182.jpg?width=1200",
-            "https://commons.wikimedia.org/wiki/Special:FilePath/2023%20Kia%20Soul%20GT-Line%20Limited%20in%20Snow%20White%20Pearl%2C%20Front%20Right%2C%2009-05-2022.jpg?width=1200",
-            "https://commons.wikimedia.org/wiki/Special:FilePath/2023%20Kia%20Telluride%20front%20end%20%28cropped%29.jpg?width=1200",
-            "https://commons.wikimedia.org/wiki/Special:FilePath/2022%20Kia%20Telluride%20EX%20%28facelift%29%2C%20front%204.16.23.jpg?width=1200",
-            "https://commons.wikimedia.org/wiki/Special:FilePath/2022%20Kia%20Telluride%20DSC%202922.jpg?width=1200"
-          ],
-          "baiViet": [
-            "## Speedometer and warnings can disappear",
-            "Kia America is recalling 92,940 vehicles in the United States because an instrument-panel defect can stop drivers from seeing critical safety information, including vehicle speed, the US National Highway Traffic Safety Administration said on Wednesday, December 30. The affected models are the 2024–2025 Soul and the 2024 Telluride, according to the recall filing details reported by automotive outlets.",
-            "The panel may fail to display the speedometer, tyre-pressure information and other safety-system warning lights, which raises the risk of a crash because the driver loses the car's most basic feedback at a glance. The recall is registered with NHTSA as campaign 26V-844 and with Kia as SC391, and it was reported to the regulator on December 23.",
-            "## A software fix, free at dealers",
-            "The remedy is a software update rather than new hardware: dealers will update the instrument-panel software free of charge. Owners can check their vehicle identification number on the NHTSA recalls site from January 6, 2027, and owner notification letters are expected to be mailed by February 19, 2027.",
-            "For owners, the practical point is timing. Until the update is applied, a blank cluster means no speed reading and no warning lights, so any Soul or Telluride that shows the symptom should be booked in promptly rather than driven on assumption — especially on long holiday trips when speeds and tyre pressures matter most.",
-            "## Screens are now safety equipment",
-            "The recall underlines how central displays have become to basic driving safety: a software fault in the cluster is treated with the same seriousness as a brake or steering defect. It also follows a similar camera-display recall by Nissan announced days earlier, a sign that regulators are scrutinising screen reliability across brands as digital cockpits replace analogue dials."
-          ],
-          "nguon": [
-            {
-              "link": "https://www.reuters.com/legal/litigation/kia-recall-about-93000-us-vehicles-over-instrument-panel-display-failure-2026-12-30/",
-              "ten": "Reuters"
-            },
-            {
-              "link": "https://driveedition.com/articles/kia-recalls-92940-soul-telluride-vehicles-instrument-panel",
-              "ten": "Drive Edition"
-            },
-            {
-              "link": "https://www.brecorder.com/news/amp/40456010",
-              "ten": "Business Recorder (dẫn Reuters)"
-            }
-          ],
-          "tieuDe": "Kia Recalls 92,940 Soul and Telluride Cars in the US Because the Instrument Panel Can Go Blank"
         }
       ]
     },
@@ -131,6 +131,40 @@ window.TIN_TUC = {
       "id": "cong-nghe-mau-moi",
       "ten": "🔋 Technology & New Models",
       "tin": [
+        {
+          "anh": [
+            "https://www.carscoops.com/wp-content/uploads/2018/11/c1971e7c-vw-e-up-pricing-1-1024x790.jpg",
+            "https://www.energetica-india.net/images/noticias/en5C7bR7WDU4aK2wI58v5qvoXhHe1KSTxLVsnno0r92GIs4QlzAeewI.jpg",
+            "https://cdni.autocarindia.com/ExtraImages/20250306024502_5.jpg",
+            "https://images-stag.jazelc.com/uploads/theautopian-m2en/ID1_side.jpg",
+            "https://media.whatcar.com/sites/default/files/image/vw-id.1-every-front.jpg"
+          ],
+          "baiViet": [
+            "## The up! name returns, all-electric",
+            "Volkswagen confirmed on December 29 that its future all-electric entry-level model will be called the ID. Up, reviving the up! nameplate for the production version of the ID. EVERY1 concept shown in March 2025. It is the next step in VW's naming strategy after the ID. Polo, ID. Cross and ID. Tiguan: familiar names instead of numbers, with the smallest member of the ID. family arriving on the market in 2027, production set for the Palmela plant in Portugal and a premiere expected in early January 2027.",
+            "The original up! sold nearly 1.2 million units between 2010 and 2025, including the electric e-up! from 2013, and brand chief Thomas Schäfer framed the new car in the same spirit: small, clever and full of good ideas, opening up electric mobility to many people. Volkswagen has not published final production specifications or pricing in the naming announcement, so the numbers still in circulation are the concept's.",
+            "## What the concept promised",
+            "Those concept figures set the target: a starting price around €20,000, front-wheel drive on the MEB Entry platform, a 70 kW motor good for about 130 km/h, at least 250 km of WLTP range, and a body about 3,880 mm long seating four. That puts the ID. Up against the Renault Twingo, Dacia Spring and BYD Dolphin Surf in Europe's cheapest EV bracket — and at roughly $21,000–22,000 in conversion, well below the roughly $30,000 floor of affordable EVs in the United States, where the car will not be sold.",
+            "The technology story matters as much as the price. The ID. Up will be among the first production Volkswagen models to use the software-defined vehicle architecture developed with Rivian through the Rivian and Volkswagen Group Technologies joint venture — zonal electronics and software from an American EV maker inside VW's cheapest European car. In the US, VW instead launches the larger ID. Tiguan in 2027 as the ID.4's successor.",
+            "## Why it matters",
+            "A €20,000 Volkswagen with modern software is the clearest sign yet that Europe's legacy makers intend to fight Chinese brands at the bottom of the market, not only at the premium end. The open questions for 2027 are whether the production car holds the concept's price and range, and whether Rivian's architecture arrives on time in a car this cheap."
+          ],
+          "nguon": [
+            {
+              "link": "https://www.volkswagen-group.com/en/articles/id-every1-becomes-id-up-20926",
+              "ten": "Volkswagen Group"
+            },
+            {
+              "link": "https://electrek.co/2026/12/29/volkswagen-brings-back-familiar-name-for-new-affordable-ev-with-rivian-tech/",
+              "ten": "Electrek"
+            },
+            {
+              "link": "https://www.electrive.com/2026/12/29/id-up-vw-confirms-name-of-latest-compact-ev/",
+              "ten": "electrive"
+            }
+          ],
+          "tieuDe": "Volkswagen's €20,000 Entry EV Gets Its Name: ID. Up, With Rivian Software, Arriving in 2027"
+        },
         {
           "anh": [
             "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8a/Denza_Z_001.jpg/1280px-Denza_Z_001.jpg",
@@ -164,40 +198,6 @@ window.TIN_TUC = {
             }
           ],
           "tieuDe": "BYD's Denza Z Electric Supercar Launches in China From 539,900 Yuan, Far Below Its Pre-Sale Price"
-        },
-        {
-          "anh": [
-            "https://commons.wikimedia.org/wiki/Special:FilePath/XPeng%20G9%20%282025%29%20IAA%202025%20DSC%201805.jpg?width=1200",
-            "https://commons.wikimedia.org/wiki/Special:FilePath/XPeng%20G9%20IAA%202023%201X7A0606.jpg?width=1200",
-            "https://commons.wikimedia.org/wiki/Special:FilePath/2022%20XPeng%20G9%20%28front%29.jpg?width=1200",
-            "https://commons.wikimedia.org/wiki/Special:FilePath/2022%20XPeng%20G9%20%28rear%29.jpg?width=1200",
-            "https://commons.wikimedia.org/wiki/Special:FilePath/XPeng%20G9L%2C%20Auto%202026%2C%20Zurich%20%2820261105-P1109965%29.jpg?width=1200"
-          ],
-          "baiViet": [
-            "## Qiqihar to Mohe without stopping",
-            "XPeng says its GX, a full-size six-seat SUV with a range extender, drove 1,010.7 km from Qiqihar in Heilongjiang province to Mohe, China's northernmost city, crossing the Greater Khingan mountains without refuelling or recharging. Outside temperatures stayed between −20°C and −35°C, two people were on board, the cabin was held at 24°C, and the car ran on 22-inch wheels with Michelin winter tyres.",
-            "About 60% of the route was snow-covered national road, 25% expressway and 15% icy or broken road, according to the company. The result equals 63.8% of the GX's 1,585 km combined range rating on China's CLTC cycle — a test known for generous figures — which makes the winter number a more realistic guide to cold-weather capability than the laboratory rating.",
-            "## Battery, generator and heat pump",
-            "The GX pairs a 63.3 kWh LFP battery with a 1.5-litre petrol engine that only generates electricity and a 60-litre fuel tank; its two motors deliver 370 kW and 695 Nm. XPeng credits its X-HP 3.5 thermal management system, which it says cuts air-conditioning energy use by 20% and adds 15% of winter range, with a heat pump that can warm the cabin in 12 minutes even when the gap between inside and outside approaches 60 degrees.",
-            "The figures are the manufacturer's own: XPeng has not published an average speed or fuel consumption for the run, so the test should be read as a demonstration rather than an independent measurement. In China the GX is priced from 279,800 to 359,800 yuan, roughly $41,800 to $53,800.",
-            "## Why it matters beyond China",
-            "The same battery, tank and generator hardware is shared with the range-extender version of the G9L that Europe may receive, so the Mohe run is also a cold-climate data point for export markets. For drivers in cold regions, the lesson is that a large battery plus a generator can hold four-figure range in deep frost — provided heating, not just propulsion, is engineered for it."
-          ],
-          "nguon": [
-            {
-              "link": "https://carnewschina.com/2026/12/29/range-rover-resembling-xpeng-gx-erev-crossover-reaches-1010-km-of-range-at-35c/",
-              "ten": "CarNewsChina"
-            },
-            {
-              "link": "https://www.autonext.co/news/xpeng-gx-range-extender-winter-test-mohe",
-              "ten": "AutoNext"
-            },
-            {
-              "link": "https://chinadrivev.com/news/xpeng-gx-winter-range-test-2026-12-30",
-              "ten": "China Drive"
-            }
-          ],
-          "tieuDe": "XPeng's Range-Extended GX Drives 1,010 km at Down to −35°C on One Tank and One Charge"
         }
       ]
     }
