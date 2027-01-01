@@ -17,12 +17,80 @@
 // turns those lines into H2 subheadings. Articles missing anh still
 // render (placeholder cover), but new articles must not omit it.
 window.TIN_TUC = {
-  "capNhat": "Friday, January 1, 2027 — morning edition",
+  "capNhat": "Friday, January 1, 2027 — evening edition",
   "nhom": [
     {
       "id": "thi-truong-chinh-sach",
       "ten": "📊 Vehicle Market & Policy",
       "tin": [
+        {
+          "anh": [
+            "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/78/BYD_Atto_3_1X7A6495.jpg/1280px-BYD_Atto_3_1X7A6495.jpg",
+            "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/10/BYD_Atto_3_1X7A6494.jpg/1280px-BYD_Atto_3_1X7A6494.jpg",
+            "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/56/BYD_Atto_2_DSC_8763.jpg/1280px-BYD_Atto_2_DSC_8763.jpg",
+            "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/10/BYD_Atto_3_Evo_IMG_7851.jpg/1280px-BYD_Atto_3_Evo_IMG_7851.jpg",
+            "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/36/BYD_Atto_3_Evo_IMG_7846.jpg/1280px-BYD_Atto_3_Evo_IMG_7846.jpg"
+          ],
+          "baiViet": [
+            "## A 15-year ban, signed December 30",
+            "China vowed on Friday, January 1 to retaliate against a new US law banning Chinese cars from the American market until at least 2042, escalating a dispute over legislation backed by major US automakers. President Donald Trump signed the Connected Vehicle Security Act of 2026 on Wednesday, December 30; it bans the import, manufacture and sale of passenger vehicles linked to China — and to Russia, Iran and North Korea — and prohibits Chinese-linked vehicle technologies for at least 15 years, with restrictions on Chinese-linked heavy trucks and buses extended to 2032. The bill passed Congress on December 17 with overwhelming bipartisan support, and the Commerce Department may extend the ban indefinitely.",
+            "Beijing's response was unusually blunt. A Commerce Ministry spokesperson said China firmly opposed the law and would resolutely take countermeasures to safeguard national sovereignty, security and development interests, to be announced in due course, calling the US action a quintessential example of unilateralism and protectionism that severely violates World Trade Organization principles. The China Association of Automobile Manufacturers backed necessary measures to protect the industry, warning that isolation would only make US industry less competitive.",
+            "## Why Washington did it, and who pays",
+            "US lawmakers said the law is needed to protect American jobs and national security, and US automakers strongly backed it, arguing Chinese competitors could capture significant market share and threaten manufacturing jobs. China had already summoned General Motors and other US automakers last month over their support, warning it could undermine bilateral trade ties. The ban lands barely a year into a fragile trade-war truce and after Trump and Xi Jinping met in person four times during 2026.",
+            "Critics of the law make the consumer case: it denies American buyers access to affordable electric vehicles just as US automakers scale back EV models. China, the world's largest car market, increasingly relies on vehicle exports as domestic competition intensifies — but the US, the world's most profitable car market, is now closed to its brands for a generation, pushing Chinese makers harder into Europe, Southeast Asia and Latin America instead.",
+            "## What retaliation could look like",
+            "Analysts cited in Asian coverage suggest Beijing may aim not at US carmakers directly but at critical minerals, rare-earth magnets and battery materials, where China holds significant leverage over the very supply chains US automakers need. Whatever form the countermeasures take, January 1, 2027 is the day the world's two largest car industries formally decoupled — and every global launch plan written before this week now needs a footnote."
+          ],
+          "nguon": [
+            {
+              "link": "https://www.reuters.com/world/china/china-vows-countermeasures-over-us-law-banning-chinese-cars-2027-01-01/",
+              "ten": "Reuters"
+            },
+            {
+              "link": "https://www.channelnewsasia.com/east-asia/us-chinese-car-sales-ban-beijing-countermeasures-6745651",
+              "ten": "Channel News Asia"
+            },
+            {
+              "link": "https://www.cnbctv18.com/auto/beijing-vows-retaliation-after-trump-signs-law-banning-chinese-cars-from-us-market-20063936.htm",
+              "ten": "CNBC TV18"
+            }
+          ],
+          "tieuDe": "China Vows Countermeasures After US Law Bans Chinese Cars Until at Least 2042"
+        },
+        {
+          "anh": [
+            "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5c/Tesla_Model_Y_1X7A6211.jpg/1280px-Tesla_Model_Y_1X7A6211.jpg",
+            "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5c/Tesla_Model_Y_%282025%29_MYLE_Festival_2025_DSC_9565.jpg/1280px-Tesla_Model_Y_%282025%29_MYLE_Festival_2025_DSC_9565.jpg",
+            "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bd/Tesla_Model_Y_Standard_front_view_dllu.jpg/1280px-Tesla_Model_Y_Standard_front_view_dllu.jpg",
+            "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/96/Tesla_Model_Y_%282025%29_MYLE_Festival_2025_DSC_9570.jpg/1280px-Tesla_Model_Y_%282025%29_MYLE_Festival_2025_DSC_9570.jpg",
+            "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e2/Tesla_Model_Y_2025_at_Santana_Row_dllu_02.jpg/1280px-Tesla_Model_Y_2025_at_Santana_Row_dllu_02.jpg"
+          ],
+          "baiViet": [
+            "## The number to beat",
+            "Tesla is expected to publish its fourth-quarter and full-year 2026 delivery figures on Saturday, January 2, and the bar is unusually precise. The company-compiled consensus of 28 analysts, published on Tesla's investor relations site on December 29, puts Q4 deliveries at 481,871 vehicles — 475,961 of them Model 3 and Model Y, and 8,174 from all other models after the Model S and Model X were discontinued in the second quarter. That would lift full-year deliveries to about 1,805,986, up roughly 10% from 2025. Visible Alpha's consensus, reported by Reuters on December 30, is close behind at about 479,000 for the quarter, up 14.6% year on year.",
+            "Either figure ends a two-year delivery slump and gives Tesla its first annual increase since 2023. But the record itself is just out of reach on these estimates: matching the 2023 high of 1,808,581 deliveries would require about 484,000 cars in the quarter, a few thousand more than analysts expect. Tesla needs only about 311,000 Q4 deliveries to beat its 2025 total of roughly 1.64 million, so the growth story is safe; the record is the coin flip.",
+            "## Europe carries the rebound",
+            "The geography matters more than the headline. Reuters reported that stronger European demand — registrations running ahead of the prior year and accelerating in the fourth quarter — is offsetting weaker sales in China and the United States. Tesla also ended the third quarter with its biggest passenger-vehicle backlog in four years. Analysts caution that several months of improvement should not automatically be read as a sustained recovery in market share, especially as Chinese rivals, now formally banned from the US market until at least 2042, compete harder everywhere else.",
+            "The delivery report is also the first to include the Cybercab, and analysts expect about 16.8 GWh of energy storage deployments in the quarter, above the previous Q4 record of 14.2 GWh. Most other automakers report year-end sales on January 5, so Tesla's Saturday release sets the tone for the industry's first week of 2027.",
+            "## Why it matters",
+            "For EV buyers, a Tesla growing again at roughly 1.81 million cars a year — without a genuinely new mass-market model — says the market's centre of gravity is shifting to whoever can build cheaply at scale, in Europe as much as in China. Saturday's exact number will decide whether 2026 is remembered as a recovery or merely the end of a slump."
+          ],
+          "nguon": [
+            {
+              "link": "https://www.ad-hoc-news.de/boerse/news/corporate-news/tesla-stock-set-for-first-annual-delivery-rise-since-2023/70714454",
+              "ten": "Reuters (via ad-hoc-news)"
+            },
+            {
+              "link": "https://www.notateslaapp.com/news/5280/tesla-q4-2026-deliveries-what-to-expect-on-jan-2",
+              "ten": "Not a Tesla App"
+            },
+            {
+              "link": "https://xcorphub.com/en/tesla/tesla-first-annual-delivery-rise-three-years-europe-offsets-china-us/",
+              "ten": "XCorpHub (Reuters summary)"
+            }
+          ],
+          "tieuDe": "Tesla's January 2 Delivery Report: Analysts Expect About 482,000 Cars in Q4, Just Short of the 2023 Record"
+        },
         {
           "anh": [
             "https://commons.wikimedia.org/wiki/Special:FilePath/Toyota%20RAV4%20Hybrid%2C%20GIMS%202019%2C%20Le%20Grand-Saconnex%20%28GIMS0518%29.jpg?width=1200",
@@ -56,74 +124,6 @@ window.TIN_TUC = {
             }
           ],
           "tieuDe": "US Raises Tariff on Canadian Passenger Vehicles to 35%, Parts Included, in New Year's Eve Proclamation"
-        },
-        {
-          "anh": [
-            "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d4/BYD_Sealion_07_EV_DSC_8259.jpg/1280px-BYD_Sealion_07_EV_DSC_8259.jpg",
-            "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/35/BYD_Sealion_07_EV_DSC_8263.jpg/1280px-BYD_Sealion_07_EV_DSC_8263.jpg",
-            "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/08/BYD_Sealion_07_EV_DSC_8264.jpg/1280px-BYD_Sealion_07_EV_DSC_8264.jpg",
-            "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/51/BYD_Sealion_07_EV_DSC_8760.jpg/1280px-BYD_Sealion_07_EV_DSC_8760.jpg",
-            "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/be/BYD_Sealion_7_Classic-Gala_2025_DSC_0775.jpg/1280px-BYD_Sealion_7_Classic-Gala_2025_DSC_0775.jpg"
-          ],
-          "baiViet": [
-            "## One lakh rupees more for the base car",
-            "BYD India raised the base price of the Sealion 7 electric SUV by Rs 1 lakh from January 1, 2027, ending the introductory pricing of the entry-level Dynamic trim. The Dynamic now costs Rs 42.90 lakh ex-showroom, up from Rs 41.90 lakh, while the Premium at Rs 49.90 lakh and Performance at Rs 55.90 lakh are unchanged. The revision was first announced on December 1 and reiterated on December 31, and BYD said no other model or variant in its Indian electric passenger-vehicle portfolio is affected.",
-            "The Dynamic was launched in August 2026 as the new entry point to the Sealion 7 range, undercutting the previous base Premium by Rs 8 lakh; BYD extended the introductory price through December 31, and the January increase narrows the gap between Dynamic and Premium to Rs 7 lakh. Deliveries of the Dynamic on or after January 1 face the higher ex-showroom price.",
-            "## What the entry car offers",
-            "The Dynamic uses a 71.8 kWh Blade battery and a single rear electric motor producing 231 hp and 380 Nm, with a claimed range of 520 km on the NEDC cycle. The Premium and Performance step up to an 82.56 kWh battery. In India the Sealion 7 competes in the premium electric SUV bracket against rivals such as the Tesla Model Y, whose base version is priced around Rs 50.89 lakh ex-showroom with a 64 kWh battery and 500 km WLTP range — so even after the hike, BYD's entry car undercuts it by roughly Rs 8 lakh.",
-            "The Sealion 7 has been one of BYD's stronger sellers in India, passing a 5,000-unit delivery milestone almost two years after its February 2025 launch, according to Indian motoring press. That context matters: this is a price correction on a single trim after an introductory push, not a range-wide increase, and it follows an earlier signal of a hike of up to 5% for the Dynamic.",
-            "## The wider signal",
-            "For EV buyers watching 2027 pricing, the lesson is that introductory prices in fast-growing markets like India are temporary by design, and the real price of a model is the one that survives January 1. BYD holding the rest of its Indian range steady suggests confidence in demand at current levels — but it also shows Chinese makers testing how much pricing power their premium electric SUVs now command outside China."
-          ],
-          "nguon": [
-            {
-              "link": "https://www.autocarindia.com/car-news/byd-sealion-7-base-price-rises-by-rs-1-lakh-from-january-1-441731",
-              "ten": "Autocar India"
-            },
-            {
-              "link": "https://auto.economictimes.indiatimes.com/news/passenger-vehicle/byd-india-hikes-sealion-7-dynamic-price-by-1-lakh-from-january-1/137190196",
-              "ten": "ETAuto (Economic Times)"
-            },
-            {
-              "link": "https://www.wiondrive.com/news/byds-tesla-model-y-rival-to-become-costlier-by-%e2%82%b91-lakh-from-january-1-2027-37871/",
-              "ten": "WION Drive"
-            }
-          ],
-          "tieuDe": "BYD Sealion 7 Entry Price Rises in India From January 1 as Introductory Offer Ends"
-        },
-        {
-          "anh": [
-            "https://commons.wikimedia.org/wiki/Special:FilePath/Geely%20EX5%20EM-i%201.5%20Max%20PHEV%202026.jpg?width=1200",
-            "https://commons.wikimedia.org/wiki/Special:FilePath/2024%20Geely%20EX5%202.jpg?width=1200",
-            "https://commons.wikimedia.org/wiki/Special:FilePath/Geely%20Galaxy%20E5%20001.jpg?width=1200",
-            "https://commons.wikimedia.org/wiki/Special:FilePath/Geely%20Galaxy%20E5%20003%20%28cropped%29.jpg?width=1200",
-            "https://commons.wikimedia.org/wiki/Special:FilePath/2025%20Geely%20EX5%20Inspire%20rear.jpg?width=1200"
-          ],
-          "baiViet": [
-            "## Petrol cars lose their subsidy",
-            "China will extend its consumer trade-in programme into 2027 but remove conventional household appliances, smartphones and petrol-fuelled cars from the eligible list, the National Development and Reform Commission and the Ministry of Finance announced on December 29. For cars, that leaves only new-energy passenger vehicles and, for the first time in the central programme, new-energy pickups. In 2026 a buyer who scrapped an old car for a petrol model of 2.0 litres or less could still claim up to 15,000 yuan; that payment disappears in 2027.",
-            "The rates themselves reward scrapping most: 12% of the new car's price, capped at 20,000 yuan, for scrapping a car or pickup registered in the buyer's name; 8%, capped at 15,000 yuan, for trading one in; and — the genuinely new element — 6%, capped at 13,000 yuan, for buying a new-energy car with no old vehicle to give up at all. That revives direct purchase support for the first time since China's national new-energy purchase subsidy ended on December 31, 2022.",
-            "## A smaller, narrower stimulus",
-            "The money is shrinking even as the targeting sharpens. Beijing has not disclosed the 2027 budget; Barclays analysts forecast funding falling to about 200 billion yuan, after a 17% cut to 250 billion yuan in 2026, with an initial 89 billion yuan allocated to local governments ahead of the Lunar New Year shopping season. The programme generated more than 2.6 trillion yuan in sales in 2025 and over 2.4 trillion yuan by December 22 this year, yet retail sales grew just 0.5% year on year in November and car sales fell 20.5%.",
-            "Shares of BYD and other Chinese EV makers rallied on the announcement, but analysts warn that excluding petrol cars could weigh on total auto sales, and makers with strong petrol line-ups — SAIC's MG5 and MG7 among them — lose support their electric models keep. Funding again comes from ultra-long special treasury bonds, with the central government covering 85% of the cost in eastern provinces, 90% in central ones and 95% in the west; unused central funds return after December 31, 2027.",
-            "## What it means for buyers",
-            "For a buyer in China in 2027 the arithmetic is simple: only electric and plug-in hybrid models qualify, the subsidy reaches its ceiling at roughly 166,700 yuan for scrappage, 187,500 yuan for trade-in and 216,700 yuan for a direct purchase, and local quotas can run out before the year does. For the global industry, Beijing is signalling that state money now exists to accelerate the shift to new-energy vehicles, not to sustain the petrol market alongside it."
-          ],
-          "nguon": [
-            {
-              "link": "https://www.reuters.com/business/autos-transportation/chinas-consumer-subsidy-boom-fades-leaving-demand-problem-unsolved-2026-12-31/",
-              "ten": "Reuters"
-            },
-            {
-              "link": "https://asia.nikkei.com/spotlight/electric-cars-in-china/byd-and-chinese-ev-stocks-rally-on-beijing-s-new-subsidies",
-              "ten": "Nikkei Asia"
-            },
-            {
-              "link": "https://www.zaobao.com.sg/en/news/china/china-revise-trade-scheme-next-year-offering-13000-rmb-new-energy-vehicle-purchases-without-trade",
-              "ten": "Lianhe Zaobao"
-            }
-          ],
-          "tieuDe": "China's 2027 Subsidies Pay Only for New-Energy Cars — and Now Even Without a Trade-In"
         }
       ]
     },
@@ -131,6 +131,40 @@ window.TIN_TUC = {
       "id": "cong-nghe-mau-moi",
       "ten": "🔋 Technology & New Models",
       "tin": [
+        {
+          "anh": [
+            "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3e/Hyundai_Inster%2C_Auto_2024%2C_Zurich_%28PANA1030%29.jpg/1280px-Hyundai_Inster%2C_Auto_2024%2C_Zurich_%28PANA1030%29.jpg",
+            "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/94/Hyundai_Inster_Auto_Zuerich_2024_DSC_6286.jpg/1280px-Hyundai_Inster_Auto_Zuerich_2024_DSC_6286.jpg",
+            "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/19/Hyundai_Inster_DSC_8778.jpg/1280px-Hyundai_Inster_DSC_8778.jpg",
+            "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/00/Hyundai_Inster_DSC_7945.jpg/1280px-Hyundai_Inster_DSC_7945.jpg",
+            "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/47/Hyundai_Inster_DSC_8775.jpg/1280px-Hyundai_Inster_DSC_8775.jpg"
+          ],
+          "baiViet": [
+            "## Hyundai's first locally produced EV for India",
+            "Hyundai will debut its compact Ioniq P electric SUV in India on January 16, 2027, where it becomes the brand's first locally produced electric vehicle, with sales following later in early 2027 after the new Bayon. The car is an A-segment urban electric SUV developed specifically for India, part of a wider Ioniq expansion that also includes the Ioniq 3 for Europe and a new B-segment electric SUV. India is the only confirmed market so far, though Hyundai calls the country an important export hub and is investing US$15.5 billion to expand manufacturing capacity and the local supply chain there by 2032.",
+            "The key engineering point is that the Ioniq P is not an electric conversion of a petrol model. It is developed from the ground up as a dedicated EV on Hyundai's E-GMP architecture — the platform under the Ioniq 5, Ioniq 6 and Ioniq 9 — in its compact E-GMP (K) form, which also underpins the Inster sold overseas. At under four metres long, around 3,965 mm by some reports, it is far smaller than the 4,655 mm Ioniq 5, sized for India's sub-4-metre tax bracket and crowded city streets.",
+            "## What is confirmed, and what is not",
+            "Hyundai has confirmed a next-generation infotainment system — expected to be the Pleos Connect setup, with spy shots showing a wide central touchscreen and a slim driver display — and a Level 2 driver-assistance suite. What Hyundai has not announced is the battery size, range or price. Indian motoring press estimates Rs 12–17 lakh ex-showroom, positioning it below the Creta Electric as Hyundai's most affordable EV in India, with prices possibly announced around the Bharat Mobility Global Expo in early February. Some reports mention two battery options with claimed range up to 500 km, but those figures are unconfirmed and should be treated as speculation until January 16.",
+            "The competitive set is the Tata Nexon EV, Mahindra XUV 3XO EV and Kia Syros EV — and January is crowded: Mahindra's Beacon flagship electric SUV debuts January 11 and Tata's Safari EV launches in mid-January. India's EV market is where global makers now fight for volume growth while the US closes its doors to Chinese brands and Europe argues over tariffs.",
+            "## Why it matters",
+            "A dedicated-platform, locally built electric SUV under four metres is exactly the car the global EV transition has been missing outside China: small, purpose-built and priced for a mass market. If Hyundai can hold the estimated price band when orders open, the Ioniq P becomes a template other makers will copy in Southeast Asia and Latin America — markets where a sub-4-metre EV fits far better than a 4.6-metre one."
+          ],
+          "nguon": [
+            {
+              "link": "https://electrek.co/2026/12/30/hyundais-next-ioniq-electric-suv-debut/",
+              "ten": "Electrek"
+            },
+            {
+              "link": "https://www.autocarindia.com/car-news/upcoming-car-launches-and-debuts-in-january-2027-441719",
+              "ten": "Autocar India"
+            },
+            {
+              "link": "https://www.cnbctv18.com/auto/india-upcoming-ev-launches-in-2027-new-electric-suvs-and-family-cars-to-watch-20062552.htm",
+              "ten": "CNBC TV18"
+            }
+          ],
+          "tieuDe": "Hyundai Ioniq P Debuts January 16: A Sub-4-Metre Electric SUV Built in India, on a Dedicated EV Platform"
+        },
         {
           "anh": [
             "https://commons.wikimedia.org/wiki/Special:FilePath/Denza%20Store%20at%20Suyue%20Square-20250104.jpg?width=1200",
@@ -164,40 +198,6 @@ window.TIN_TUC = {
             }
           ],
           "tieuDe": "Denza N8 Hits 10,000 Built in 44 Days: 1,003 km Claimed Range, Nine-Minute Flash Charging, Tri-Motor Deliveries Start in January"
-        },
-        {
-          "anh": [
-            "https://www.carscoops.com/wp-content/uploads/2018/11/c1971e7c-vw-e-up-pricing-1-1024x790.jpg",
-            "https://www.energetica-india.net/images/noticias/en5C7bR7WDU4aK2wI58v5qvoXhHe1KSTxLVsnno0r92GIs4QlzAeewI.jpg",
-            "https://cdni.autocarindia.com/ExtraImages/20250306024502_5.jpg",
-            "https://images-stag.jazelc.com/uploads/theautopian-m2en/ID1_side.jpg",
-            "https://media.whatcar.com/sites/default/files/image/vw-id.1-every-front.jpg"
-          ],
-          "baiViet": [
-            "## The up! name returns, all-electric",
-            "Volkswagen confirmed on December 29 that its future all-electric entry-level model will be called the ID. Up, reviving the up! nameplate for the production version of the ID. EVERY1 concept shown in March 2025. It is the next step in VW's naming strategy after the ID. Polo, ID. Cross and ID. Tiguan: familiar names instead of numbers, with the smallest member of the ID. family arriving on the market in 2027, production set for the Palmela plant in Portugal and a premiere expected in early January 2027.",
-            "The original up! sold nearly 1.2 million units between 2010 and 2025, including the electric e-up! from 2013, and brand chief Thomas Schäfer framed the new car in the same spirit: small, clever and full of good ideas, opening up electric mobility to many people. Volkswagen has not published final production specifications or pricing in the naming announcement, so the numbers still in circulation are the concept's.",
-            "## What the concept promised",
-            "Those concept figures set the target: a starting price around €20,000, front-wheel drive on the MEB Entry platform, a 70 kW motor good for about 130 km/h, at least 250 km of WLTP range, and a body about 3,880 mm long seating four. That puts the ID. Up against the Renault Twingo, Dacia Spring and BYD Dolphin Surf in Europe's cheapest EV bracket — and at roughly $21,000–22,000 in conversion, well below the roughly $30,000 floor of affordable EVs in the United States, where the car will not be sold.",
-            "The technology story matters as much as the price. The ID. Up will be among the first production Volkswagen models to use the software-defined vehicle architecture developed with Rivian through the Rivian and Volkswagen Group Technologies joint venture — zonal electronics and software from an American EV maker inside VW's cheapest European car. In the US, VW instead launches the larger ID. Tiguan in 2027 as the ID.4's successor.",
-            "## Why it matters",
-            "A €20,000 Volkswagen with modern software is the clearest sign yet that Europe's legacy makers intend to fight Chinese brands at the bottom of the market, not only at the premium end. The open questions for 2027 are whether the production car holds the concept's price and range, and whether Rivian's architecture arrives on time in a car this cheap."
-          ],
-          "nguon": [
-            {
-              "link": "https://www.volkswagen-group.com/en/articles/id-every1-becomes-id-up-20926",
-              "ten": "Volkswagen Group"
-            },
-            {
-              "link": "https://electrek.co/2026/12/29/volkswagen-brings-back-familiar-name-for-new-affordable-ev-with-rivian-tech/",
-              "ten": "Electrek"
-            },
-            {
-              "link": "https://www.electrive.com/2026/12/29/id-up-vw-confirms-name-of-latest-compact-ev/",
-              "ten": "electrive"
-            }
-          ],
-          "tieuDe": "Volkswagen's €20,000 Entry EV Gets Its Name: ID. Up, With Rivian Software, Arriving in 2027"
         }
       ]
     }
