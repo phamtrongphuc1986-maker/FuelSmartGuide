@@ -17,12 +17,80 @@
 // turns those lines into H2 subheadings. Articles missing anh still
 // render (placeholder cover), but new articles must not omit it.
 window.TIN_TUC = {
-  "capNhat": "Friday, January 1, 2027 — evening edition",
+  "capNhat": "Saturday, January 2, 2027 — morning edition",
   "nhom": [
     {
       "id": "thi-truong-chinh-sach",
       "ten": "📊 Vehicle Market & Policy",
       "tin": [
+        {
+          "anh": [
+            "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/10/BYD_Atto_3_1X7A6494.jpg/1280px-BYD_Atto_3_1X7A6494.jpg",
+            "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/78/BYD_Atto_3_1X7A6495.jpg/1280px-BYD_Atto_3_1X7A6495.jpg",
+            "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/56/BYD_Atto_2_DSC_8763.jpg/1280px-BYD_Atto_2_DSC_8763.jpg",
+            "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/10/BYD_Atto_3_Evo_IMG_7851.jpg/1280px-BYD_Atto_3_Evo_IMG_7851.jpg",
+            "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/36/BYD_Atto_3_Evo_IMG_7846.jpg/1280px-BYD_Atto_3_Evo_IMG_7846.jpg"
+          ],
+          "baiViet": [
+            "## From 4.6% to 8.4% in one year",
+            "Chinese electric carmaker BYD ended 2026 as Brazil's fourth-largest automaker by sales, nearly doubling its market share to 8.4%, the company said on Friday, January 1. BYD recorded 243,972 vehicle registrations in Brazil last year, more than double the previous year, when it held a 4.6% share. It entered 2027 trailing only Fiat, Volkswagen and General Motors, and ahead of Hyundai, Toyota and Renault — a ranking that would have been unthinkable for a Chinese brand in Latin America's biggest car market a few years ago.",
+            "The market itself grew: some 2.9 million passenger cars and light commercial vehicles were registered in Brazil in 2026, up 433,784 units from the previous year, according to BYD's data. BYD grew far faster than that tide, and it did so with a local plant at Camacari in the northeastern state of Bahia anchoring its presence. The company entered 2027 with more than 451,000 vehicles on Brazilian roads, and its Brazil chief Alexandre Baldy has spoken of expanding local production capacity and aiming to become the country's top-selling brand.",
+            "## A small electric hatchback leads retail sales",
+            "The single most telling figure is at model level: BYD's Dolphin Mini, a small battery-electric hatchback, led retail car sales in Brazil in 2026 with 66,985 units, the first time an electric model topped a retail segment traditionally dominated by combustion-engine vehicles, the company said. Retail sales exclude fleet deals, so this is private buyers choosing a small EV over petrol rivals — the hardest segment for an electric car to win, because buyers there are the most price-sensitive.",
+            "That combination — fourth place overall, a retail best-seller, and a local factory — is the template Chinese makers are now repeating across Latin America and Southeast Asia: build locally to blunt tariffs and currency risk, lead with an affordable small EV, and let volume do the arguing. Brazil matters beyond its borders because it is the region's industrial hub; a brand that wins there gains supplier networks and export options across South America.",
+            "## What to watch in 2027",
+            "The questions for 2027 are whether BYD can hold an 8.4% share as established makers respond with cheaper hybrids and EVs of their own, and how much of its Brazilian volume shifts from imports to Camacari production. Either way, the direction is set: in the world's large car markets outside the United States and Europe, the contest for 2027 is no longer whether Chinese EVs belong, but which local incumbent they displace next."
+          ],
+          "nguon": [
+            {
+              "link": "https://www.reuters.com/business/autos-transportation/byd-ends-2026-brazils-fourth-largest-automaker-nearly-doubling-market-share-2027-01-01/",
+              "ten": "Reuters"
+            },
+            {
+              "link": "https://www.firstpost.com/business/byd-becomes-brazils-fourth-largest-automaker-in-2026-doubles-market-share-to-8-4-14070407.html",
+              "ten": "Firstpost"
+            },
+            {
+              "link": "https://www.brazilminute.com/news/byd-ends-2026-as-the-fourth-largest-carmaker-by-sales",
+              "ten": "Brazil Minute"
+            }
+          ],
+          "tieuDe": "BYD Ends 2026 as Brazil's Fourth-Largest Automaker, Market Share Nearly Doubling to 8.4%"
+        },
+        {
+          "anh": [
+            "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d4/BYD_Sealion_07_EV_DSC_8259.jpg/1280px-BYD_Sealion_07_EV_DSC_8259.jpg",
+            "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/35/BYD_Sealion_07_EV_DSC_8263.jpg/1280px-BYD_Sealion_07_EV_DSC_8263.jpg",
+            "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/08/BYD_Sealion_07_EV_DSC_8264.jpg/1280px-BYD_Sealion_07_EV_DSC_8264.jpg",
+            "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/51/BYD_Sealion_07_EV_DSC_8760.jpg/1280px-BYD_Sealion_07_EV_DSC_8760.jpg",
+            "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/be/BYD_Sealion_7_Classic-Gala_2025_DSC_0775.jpg/1280px-BYD_Sealion_7_Classic-Gala_2025_DSC_0775.jpg"
+          ],
+          "baiViet": [
+            "## The year the growth moved abroad",
+            "China's electric-vehicle makers published their December and full-year 2026 figures on January 1, and the headline is a changing of the guard in growth rates. BYD sold 4,605,774 new energy vehicles in 2026, up just 0.07% from 2025 — essentially flat — with December sales of 483,860 up 15.1% year on year. The growth BYD did find came from abroad: overseas sales of passenger vehicles and pickups surged 76.5% to 1,852,552 units, passing 1.8 million for the first time, including 172,662 in December alone.",
+            "Leapmotor supplied the breakthrough story. The Stellantis-backed maker delivered 118,848 vehicles in December, up 96.7% year on year and its ninth straight monthly record, taking full-year deliveries to 1,003,337, up 68.2% — the first Chinese EV start-up to pass one million annual deliveries, including more than 240,000 overseas shipments. Its founder has set a 2027 target of 1.4 million, a further 39.5% rise.",
+            "## Records and slowdowns side by side",
+            "XPeng delivered a record 60,252 vehicles in December, up about 61% year on year, its third consecutive monthly record, with fourth-quarter deliveries of 170,530 up 47% and full-year deliveries of 454,897 up 5.9%. Overseas sales passed 100,000 for the first time, and the company aims to more than double exports in 2027 from a base of 85 countries and regions. NIO delivered 35,581 in December, down 26.1% year on year, yet still beat the top of its quarterly guidance and finished 2026 at a record 404,451, up 24.1%; Li Auto delivered 41,553 in December, down 6.1%, for a full year of 409,264, up 0.7%.",
+            "Two cautions apply to the whole table. First, BYD's total covers all new energy vehicles including plug-in hybrids and 73,889 commercial vehicles, and came from a company executive's social media post ahead of the official exchange filing; Leapmotor, Li Auto and others also include range-extended and plug-in hybrid models, so these are not pure battery-electric rankings. Second, China's domestic market is cooling — forecasters expected December retail car sales to fall sharply year on year — which is precisely why every maker's 2027 plan leans on exports.",
+            "## Why it matters",
+            "For the global market, January 1's scoreboard says China's EV industry enters 2027 with a flat giant, a million-unit challenger, and record overseas volumes across the board. The competitive pressure that produced Brazil's new number four automaker is not easing; it is being exported, model by model, into every market that will take it."
+          ],
+          "nguon": [
+            {
+              "link": "https://trade-news.uk/roundup-china-ev-deliveries-in-december-2026-cnevpost/",
+              "ten": "CnEVPost (via Trade News UK)"
+            },
+            {
+              "link": "https://theevreport.com/china-ev-deliveries-december-2026-full-year",
+              "ten": "The EV Report"
+            },
+            {
+              "link": "https://evpowered.co.uk/news/china-ev-startups-december-2026-deliveries-roundup/",
+              "ten": "EV Powered"
+            }
+          ],
+          "tieuDe": "China's 2026 EV Scoreboard: Leapmotor Passes One Million, BYD Flat at 4.6 Million as Overseas Sales Jump 77%"
+        },
         {
           "anh": [
             "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/78/BYD_Atto_3_1X7A6495.jpg/1280px-BYD_Atto_3_1X7A6495.jpg",
@@ -56,74 +124,6 @@ window.TIN_TUC = {
             }
           ],
           "tieuDe": "China Vows Countermeasures After US Law Bans Chinese Cars Until at Least 2042"
-        },
-        {
-          "anh": [
-            "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5c/Tesla_Model_Y_1X7A6211.jpg/1280px-Tesla_Model_Y_1X7A6211.jpg",
-            "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5c/Tesla_Model_Y_%282025%29_MYLE_Festival_2025_DSC_9565.jpg/1280px-Tesla_Model_Y_%282025%29_MYLE_Festival_2025_DSC_9565.jpg",
-            "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bd/Tesla_Model_Y_Standard_front_view_dllu.jpg/1280px-Tesla_Model_Y_Standard_front_view_dllu.jpg",
-            "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/96/Tesla_Model_Y_%282025%29_MYLE_Festival_2025_DSC_9570.jpg/1280px-Tesla_Model_Y_%282025%29_MYLE_Festival_2025_DSC_9570.jpg",
-            "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e2/Tesla_Model_Y_2025_at_Santana_Row_dllu_02.jpg/1280px-Tesla_Model_Y_2025_at_Santana_Row_dllu_02.jpg"
-          ],
-          "baiViet": [
-            "## The number to beat",
-            "Tesla is expected to publish its fourth-quarter and full-year 2026 delivery figures on Saturday, January 2, and the bar is unusually precise. The company-compiled consensus of 28 analysts, published on Tesla's investor relations site on December 29, puts Q4 deliveries at 481,871 vehicles — 475,961 of them Model 3 and Model Y, and 8,174 from all other models after the Model S and Model X were discontinued in the second quarter. That would lift full-year deliveries to about 1,805,986, up roughly 10% from 2025. Visible Alpha's consensus, reported by Reuters on December 30, is close behind at about 479,000 for the quarter, up 14.6% year on year.",
-            "Either figure ends a two-year delivery slump and gives Tesla its first annual increase since 2023. But the record itself is just out of reach on these estimates: matching the 2023 high of 1,808,581 deliveries would require about 484,000 cars in the quarter, a few thousand more than analysts expect. Tesla needs only about 311,000 Q4 deliveries to beat its 2025 total of roughly 1.64 million, so the growth story is safe; the record is the coin flip.",
-            "## Europe carries the rebound",
-            "The geography matters more than the headline. Reuters reported that stronger European demand — registrations running ahead of the prior year and accelerating in the fourth quarter — is offsetting weaker sales in China and the United States. Tesla also ended the third quarter with its biggest passenger-vehicle backlog in four years. Analysts caution that several months of improvement should not automatically be read as a sustained recovery in market share, especially as Chinese rivals, now formally banned from the US market until at least 2042, compete harder everywhere else.",
-            "The delivery report is also the first to include the Cybercab, and analysts expect about 16.8 GWh of energy storage deployments in the quarter, above the previous Q4 record of 14.2 GWh. Most other automakers report year-end sales on January 5, so Tesla's Saturday release sets the tone for the industry's first week of 2027.",
-            "## Why it matters",
-            "For EV buyers, a Tesla growing again at roughly 1.81 million cars a year — without a genuinely new mass-market model — says the market's centre of gravity is shifting to whoever can build cheaply at scale, in Europe as much as in China. Saturday's exact number will decide whether 2026 is remembered as a recovery or merely the end of a slump."
-          ],
-          "nguon": [
-            {
-              "link": "https://www.ad-hoc-news.de/boerse/news/corporate-news/tesla-stock-set-for-first-annual-delivery-rise-since-2023/70714454",
-              "ten": "Reuters (via ad-hoc-news)"
-            },
-            {
-              "link": "https://www.notateslaapp.com/news/5280/tesla-q4-2026-deliveries-what-to-expect-on-jan-2",
-              "ten": "Not a Tesla App"
-            },
-            {
-              "link": "https://xcorphub.com/en/tesla/tesla-first-annual-delivery-rise-three-years-europe-offsets-china-us/",
-              "ten": "XCorpHub (Reuters summary)"
-            }
-          ],
-          "tieuDe": "Tesla's January 2 Delivery Report: Analysts Expect About 482,000 Cars in Q4, Just Short of the 2023 Record"
-        },
-        {
-          "anh": [
-            "https://commons.wikimedia.org/wiki/Special:FilePath/Toyota%20RAV4%20Hybrid%2C%20GIMS%202019%2C%20Le%20Grand-Saconnex%20%28GIMS0518%29.jpg?width=1200",
-            "https://commons.wikimedia.org/wiki/Special:FilePath/Honda%20CR-V%2C%20Auto%202024%2C%20Zurich%20%28PANA0740%29.jpg?width=1200",
-            "https://commons.wikimedia.org/wiki/Special:FilePath/Toyota%20RAV4%20Plug-in%20Hybrid%20GR%20Sport%20IMG%209891.jpg?width=1200",
-            "https://commons.wikimedia.org/wiki/Special:FilePath/Honda%20CR-V%20%286th%20generation%29%20hybrid%201X7A0866.jpg?width=1200",
-            "https://commons.wikimedia.org/wiki/Special:FilePath/2021%20Toyota%20RAV4%20PHV.jpg?width=1200"
-          ],
-          "baiViet": [
-            "## From 25% to 35%, signed on December 31",
-            "US President Donald Trump signed a proclamation on Thursday, December 31 raising tariffs on Canadian passenger vehicles to 35% ad valorem from 25%, with Canadian core automobile parts also facing a 35% tariff, the White House said. The move reignites a simmering trade war with Canada but stops short of the doubling Trump had previously threatened. For vehicles and parts that qualify for preferential treatment under the US-Mexico-Canada Agreement, the tariff applies only to the value of the non-US content in the vehicle or part.",
-            "The White House fact sheet framed the increase as a response to actions by Canada that undermine the national security of the American automotive industry, pointing at Canada's retaliatory tariffs on American vehicles. The higher rate takes effect within one week of details being published by the Commerce Department in the Federal Register, so nothing changed at the border at midnight — but the clock is now in Washington's hands, and the order carries no end date.",
-            "## Who is exposed",
-            "The most exposed automakers are Toyota and Honda, both of which export popular SUVs to the United States from factories in Canada — the RAV4 and CR-V class of vehicle that anchors North American family-car sales. Industry officials had warned ahead of the announcement that the increase may pressure the North American auto industry, potentially trigger job losses and erode the competitiveness of one of the world's most integrated supply chains, where parts can cross the border several times before a car is finished.",
-            "Former senior White House official Kelly Ann Shaw said the 35% rate, while less than the threatened 50%, will still be meaningful for a Canadian automotive and parts industry already under stress. Flavio Volpe, president of Canada's Automotive Parts Manufacturers' Association, had called higher tariffs mutually assured destruction for the auto sectors on both sides of the border. The announcement also landed hours after China extended duty-free treatment for Canadian seafood and certain agricultural products as Ottawa and Beijing deepen relations — a juxtaposition trade lawyers say makes a US-Canada settlement harder, not easier.",
-            "## What buyers should watch",
-            "For car buyers, the tariff is a cost looking for a home: on a US$40,000 vehicle that is half American content, the duty rises from about US$5,000 to US$7,000, and parts such as engines, transmissions, axles and lithium-ion batteries now face the same 35% on their non-US share. Whether automakers absorb that, shift production, or pass it into sticker prices during 2027 will decide how much of this New Year's Eve proclamation ends up in showroom prices."
-          ],
-          "nguon": [
-            {
-              "link": "https://www.reuters.com/world/us-raises-tariff-canadian-passenger-vehicles-35-25-2026-12-31/",
-              "ten": "Reuters"
-            },
-            {
-              "link": "https://www.whitehouse.gov/fact-sheets/2026/12/fact-sheet-president-donald-j-trump-takes-action-to-bolster-the-american-automobile-sector-by-increasing-tariffs-on-canadian-passenger-vehicles-and-core-automobile-parts/",
-              "ten": "The White House (fact sheet)"
-            },
-            {
-              "link": "https://wtbx.com/2026/12/31/us-raises-tariff-on-canadian-passenger-vehicles-to-35-from-25/",
-              "ten": "Reuters (via WTBX)"
-            }
-          ],
-          "tieuDe": "US Raises Tariff on Canadian Passenger Vehicles to 35%, Parts Included, in New Year's Eve Proclamation"
         }
       ]
     },
@@ -131,6 +131,40 @@ window.TIN_TUC = {
       "id": "cong-nghe-mau-moi",
       "ten": "🔋 Technology & New Models",
       "tin": [
+        {
+          "anh": [
+            "https://commons.wikimedia.org/wiki/Special:FilePath/Epluto%207G%203.jpg?width=1200",
+            "https://commons.wikimedia.org/wiki/Special:FilePath/ETRANCE%20NEO.jpg?width=1200",
+            "https://commons.wikimedia.org/wiki/Special:FilePath/BMW%20C%20Evolution%202014-05-25.jpg?width=1200",
+            "https://commons.wikimedia.org/wiki/Special:FilePath/Blinkee%20electric%20scooter%20in%20Burjassot.%2001.jpg?width=1200",
+            "https://commons.wikimedia.org/wiki/Special:FilePath/Chinese%20electric%20scooter.jpg?width=1200"
+          ],
+          "baiViet": [
+            "## From delivery fleets to family buyers",
+            "Indian electric two-wheeler maker e-Sprinto began customer deliveries of its G1 family electric scooter on January 1, 2027, a little under three months after launching the model on October 13, 2026. The G1 matters beyond its sub-Rs 1 lakh price: it is the first consumer scooter from a company that has so far sold almost entirely to fleet operators such as Zypp Electric and Shadowfax, and claims more than 70,000 of its two-wheelers already run on Indian roads. Deliveries start in northern India before moving west and south, with the east in a later phase.",
+            "Three variants differ by battery size: 2.0 kWh with a claimed range of up to 80 km at Rs 89,999, 2.5 kWh up to 100 km at Rs 94,999, and 3.0 kWh up to 130 km at Rs 99,999, all ex-showroom Delhi. The motor is rated at 1,500 W, top speed is 50 km/h — firmly in India's high-speed electric two-wheeler category, requiring registration, a licence, insurance and a helmet — and the removable battery is IP67-rated with a claimed full charge in about four and a half hours. Payload capacity is quoted at 150 kg, aimed at family use rather than solo commuting.",
+            "## Claims to treat carefully",
+            "The range figures are company claims with no independent road test published as of January 1, and launch coverage contains inconsistencies worth asking a dealer about: some reports list motor options of 2.0, 2.5 and 3.0 kW, figures identical to the battery capacities, which suggests the two were conflated, and the company's own brochure has been reported to quote 140 km for the top variant where its website says 130 km, without stating a test cycle. e-Sprinto says it spent about two years developing the G1 for individual commuters and families, and targets roughly 5,000 G1 sales by March 2027.",
+            "The harder test is retail infrastructure. A fleet maker sells to operators with their own workshops; a family buyer needs a dealer, spare parts and a service desk. e-Sprinto has announced a two-phase dealer rollout — more than 50 outlets by March 2027 across north, south and west India, prioritising Delhi-NCR, Jaipur, Bengaluru, Hyderabad and Pune, and more than 200 by the end of the 2027-28 financial year. March 2027 is therefore the date to watch: by then the G1 will have been in customers' hands for about three months and the first dealer wave should exist.",
+            "## Why it matters",
+            "India is the world's largest electric two-wheeler market by volume, and its sub-Rs 1 lakh family segment is where petrol scooters still rule. A fleet-proven maker entering that segment at Rs 89,999 with a 130 km claimed range is a sign of where the fight moves in 2027: not flagship performance, but a durable, serviceable electric scooter a family can buy instead of a petrol one."
+          ],
+          "nguon": [
+            {
+              "link": "https://www.meraev.com/blog/e-sprinto-g1-electric-scooter-price-specs-deliveries",
+              "ten": "MeraEV"
+            },
+            {
+              "link": "https://www.bikedekho.com/e-sprinto-electric/g-1",
+              "ten": "BikeDekho"
+            },
+            {
+              "link": "https://www.evfy.in/news/e-sprinto-two-phase-dealer-expansion-200-outlets-fy28",
+              "ten": "EVFY"
+            }
+          ],
+          "tieuDe": "e-Sprinto G1 Deliveries Begin in India: A Fleet Maker's First Family Electric Scooter, From Rs 89,999"
+        },
         {
           "anh": [
             "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3e/Hyundai_Inster%2C_Auto_2024%2C_Zurich_%28PANA1030%29.jpg/1280px-Hyundai_Inster%2C_Auto_2024%2C_Zurich_%28PANA1030%29.jpg",
@@ -164,40 +198,6 @@ window.TIN_TUC = {
             }
           ],
           "tieuDe": "Hyundai Ioniq P Debuts January 16: A Sub-4-Metre Electric SUV Built in India, on a Dedicated EV Platform"
-        },
-        {
-          "anh": [
-            "https://commons.wikimedia.org/wiki/Special:FilePath/Denza%20Store%20at%20Suyue%20Square-20250104.jpg?width=1200",
-            "https://commons.wikimedia.org/wiki/Special:FilePath/Moscow%2C%20Denza%20N9%2C%20Sept%202025%2003.jpg?width=1200",
-            "https://commons.wikimedia.org/wiki/Special:FilePath/Moscow%2C%20Denza%20N9%2C%20Sept%202025%2002.jpg?width=1200",
-            "https://commons.wikimedia.org/wiki/Special:FilePath/Moscow%2C%20Denza%20Z9%20GT%2C%20Sept%202025%2003.jpg?width=1200",
-            "https://commons.wikimedia.org/wiki/Special:FilePath/Denza%20D9%20IAA%202023%201X7A0031.jpg?width=1200"
-          ],
-          "baiViet": [
-            "## A production milestone, then the flagship arrives",
-            "BYD's premium brand Denza announced on December 26 that its second-generation N8 electric SUV reached 10,000 production units just 44 days after launching in China on November 12, 2026. Customer handovers began on November 15 with the long-range flagship, the three-motor versions start delivering in early January 2027, and plug-in hybrid variants follow around the end of February. Prices run from 269,900 to 329,900 yuan, roughly US$40,400 to US$49,400.",
-            "The N8 is a five-seat, full-size SUV, 5.15 metres long, offered in four battery-electric versions and two plug-in hybrids. Rear-wheel-drive models use a single motor of 320 kW (429 hp) or 370 kW (496 hp); the tri-motor e3 flagship combines a 270 kW front motor with two 310 kW rear motors for 890 kW — 1,193 hp — and a claimed 0–100 km/h time of 2.98 seconds, in a family SUV priced below many Western compact premium cars.",
-            "## Range and charging claims, with caveats",
-            "Second-generation Blade batteries of about 105.8 and 130.15 kWh deliver claimed CLTC ranges of 800, 840, 970 and up to 1,003 km, the longest figure Denza calls the most of any mass-produced electric SUV. Those are Chinese-cycle numbers: a WLTP rating would be far lower, and the plug-in hybrid's 435 km electric-only and 1,567 km combined claims are CLTC figures too. The charging claim is equally conditional — 10% to 70% in about five minutes and 10% to 97% in nine minutes requires BYD's megawatt-class Flash Charging stations, a network that reached 3,000 expressway stations in China on December 26 but does not exist in that form elsewhere.",
-            "That combination is the real story: the car, the battery and the charger are being sold as one system, and the production pace — 10,000 units in 44 days — shows the system can be built at volume, not just demonstrated. Denza plans to sell its cars in 30 markets outside China, but has not confirmed the N8 for any of them, so for now the benchmark stays a China-only one.",
-            "## Why it matters",
-            "For the global EV market entering 2027, the N8 resets expectations on two axes at once: four-figure claimed range and single-digit-minute charging at a US$40,000 starting price. Rivals do not need to match the CLTC headline to compete, but they do need an answer on charging speed and battery cost — because that, more than horsepower, is what 10,000 buyers in 44 days were paying for."
-          ],
-          "nguon": [
-            {
-              "link": "https://electrek.co/2026/11/12/byds-new-luxury-suv-brings-big-screens-big-range-starts-at-40000/",
-              "ten": "Electrek"
-            },
-            {
-              "link": "https://tech-ish.com/2026/12/31/byd-denza-n8-1193-horsepower-suv/",
-              "ten": "Tech-ish"
-            },
-            {
-              "link": "https://nihaocar.com/news/byd-denza-n8-10000-units-built-44-days",
-              "ten": "NihaoCar"
-            }
-          ],
-          "tieuDe": "Denza N8 Hits 10,000 Built in 44 Days: 1,003 km Claimed Range, Nine-Minute Flash Charging, Tri-Motor Deliveries Start in January"
         }
       ]
     }
